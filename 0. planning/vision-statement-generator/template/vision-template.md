@@ -2,7 +2,7 @@
 
 # {product_name} · Product Management · Status: **Draft**
 
-*{one line: what the product is, in the brief's terms, then ": the problem, the users, the product, its regulatory position, and the phased path to a measured rollout"}*
+*{one line: what the product is, in the words of the brief, then ": the problem, the users, the product, its regulatory position, and the phased path to a measured rollout"}*
 
 ---
 
@@ -44,23 +44,23 @@
 *Identity, ownership and approval of this document, and how it is organised*
 
 | Attribute | Value |
-|---|---|
+| --- | --- |
 | **Document ID** | {2-4 capital letters from the product name}-VIS-001 · version 1.0 |
 | **Document type** | Product vision |
-| **Product** | {product_name as resolved; if proposed: "{name} (proposed by agent — no product name was supplied; confirm or replace)"} |
+| **Product** | {product_name as resolved. If proposed: "{name} (proposed by agent — no product name was supplied, to be confirmed or replaced)"} |
 | **Owner** | Product Owner, {product_name} |
-| **Approver** | {a name only if the request or an upstream document gives one; else "Product Lead"} |
+| **Approver** | {a name only if the request or an upstream document gives one, otherwise "Product Lead"} |
 | **Status** | Draft |
-| **Source 1** | source agent: `L0-idea-intake`, Date: {brief's date, else Source 2's date} |
+| **Source 1** | source agent: `L0-idea-intake`, Date: {the date of the brief, else the Source 2 date} |
 | **Source 2** | source agent: `L0-regulatory-feasibility-checker`, Date: {its Generated date} |
-| **Source 3** | source agent: `L0-vision-market-analyzer`, Date: {its Generated date; delete row if not read} |
-| **Change control** | Revised at the end of each roadmap phase, or when an open risk changes the product's operating model |
+| **Source 3** | source agent: `L0-vision-market-analyzer`, Date: {its Generated date. Omit this row if no market analysis was read} |
+| **Change control** | Revised at the end of each roadmap phase, or when an open risk changes the operating model of the product |
 | **Classification** | Internal |
 
 ### Approvals
 
 | Role | Responsibility | Signature | Date |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **{the Approver}** | Approver; authorises progression to the next phase |  |  |
 | **Product Owner** | Owner of the vision |  |  |
 | **Legal and Compliance** | Reviewer; regulatory posture (Section 8) |  |  |
@@ -109,9 +109,9 @@
 ### Feasibility position
 
 | Dimension | Status | Basis |
-|---|---|---|
+| --- | --- | --- |
 | **Regulatory** | **{overall status, verbatim} · {viability_score as received} / 10** | {the binding cap or lowest component, with its OR key} |
-| **Technical** | **{Amber, Green or Not assessed}** | {dependencies named upstream, with OR/OQ keys; else "No technical assessment is available"} |
+| **Technical** | **{Amber, Green or Not assessed}** | {dependencies named upstream, with OR/OQ keys, otherwise "No technical assessment is available"} |
 | **Market and commercial** | **{Not assessed, or the market verdict}** | {"No market analysis or commercial model is yet available (Section 7)", or one line from it} |
 
 > **BOTTOM LINE**
@@ -126,12 +126,12 @@
 
 > **THE PROBLEM**
 >
-> {the brief's problem statement without drift: what happens today, where it fails, who bears the cost}
+> {the problem statement from the brief, without drift: what happens today, where it fails, who bears the cost}
 
 ### Consequences
 
 | Who | What the problem costs them |
-|---|---|
+| --- | --- |
 | **{party the brief names}** | {the cost the brief describes} |
 
 ### The opportunity
@@ -147,7 +147,7 @@
 ### Users
 
 | User | Job to be done | What {product_name} gives them | Channel |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **{target user from the brief}** | {their job} | {what they get} | {channel the brief names, or "To be confirmed (`OQ-NN`)"} |
 
 ### Customer
@@ -159,7 +159,7 @@
 ### Stakeholders
 
 | Stakeholder | Interest |
-|---|---|
+| --- | --- |
 | **{stakeholder named upstream, including each regulator}** | {their interest, with OR or CON key} |
 
 ---
@@ -170,12 +170,12 @@
 
 > **VALUE PROPOSITION**
 >
-> For {the customer} who {the problem}, **{product_name} is {what it is}** that {what it does}. Unlike {today's alternative}, it **{the differentiator the brief states}**.
+> For {the customer} who {the problem}, **{product_name} is {what it is}** that {what it does}. Unlike {the current alternative}, it **{the differentiator the brief states}**.
 
 ### Capabilities
 
 | Key | Capability | Description | Primary user |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **CAP-01** | {capability} | {what it does} | {user} |
 {one row per capability the brief describes, CAP-01 onward, no gaps}
 
@@ -214,9 +214,9 @@
 > {No market analysis: exactly "No market analysis is yet available. The product is therefore justified by the problem it solves, not by a sized opportunity. A market assessment is required before the rollout decision, and it should answer the questions below." Otherwise: its most decision-relevant insight}
 
 | Key | Question | Why it matters |
-|---|---|---|
+| --- | --- | --- |
 | **MQ-01** | {a question a market assessment must answer} | {the NSM, OQ or decision it feeds} |
-{questions only, never a figure; with a market analysis, the questions it left open, or delete the table}
+{questions only, never a figure. With a market analysis: the questions it left open, or omit this part if none}
 
 ---
 
@@ -226,46 +226,46 @@
 
 > **OVERALL POSITION · {overall status, verbatim, in capitals}**
 >
-> {two or three sentences condensing regulatory-feasibility.md's Feasibility Summary}. This posture requires confirmation by legal counsel.
+> {two or three sentences condensing the Feasibility Summary of regulatory-feasibility.md}. This posture requires confirmation by legal counsel.
 
 ### Two operating models
 
-{ONLY when the obligated party or operating model is unresolved upstream; else delete heading and table}
+{include this subsection ONLY when the obligated party or operating model is unresolved upstream, otherwise omit it}
 
 | Obligation area | If {product_name} {first model} | If {product_name} {second model} |
-|---|---|---|
+| --- | --- | --- |
 | **{obligation area}** | {who carries it} | {who carries it} |
 
 ### Obligation register
 
 | Key | Obligation | Status | How it is addressed | Phase |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | **CON-NN** | {constraint name, with its regulation} | **{Green, Amber or Red}** | {its mitigation, condensed, with its OR key} | {phase} |
 {one row per upstream constraint: same CON ids, same order, none merged or dropped}
 
 > **PERSONAL DATA IN SCOPE**
 >
-> {personal data the product processes, per upstream, and how each is handled. Delete callout if none}
+> {personal data the product processes, per upstream, and how each is handled. Omit this callout if there is none}
 
 ---
 
 ## 9. Success Measures
 
-*How {product_name}'s impact is measured, and how targets will be set* · Keys: `NSM`
+*How the impact of {product_name} is measured, and how targets will be set* · Keys: `NSM`
 
 > **NORTH-STAR METRIC**
 >
 > **NSM-01 · {metric}.** This is the outcome the vision exists for. The other measures explain how it is achieved and whether users trust the product.
 
 | Key | Measure | Type | Baseline | Target |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | **NSM-01** | {measure} | North star | {baseline source and phase} | **{upstream number, document named, or "To be baselined"}** |
 | **NSM-02** | {measure} | {Outcome or Experience} | {baseline source} | **{same rule}** |
 
 ### Leading indicators
 
 | Key | Indicator | Why it leads the outcome |
-|---|---|---|
+| --- | --- | --- |
 | **LI-01** | {indicator} | {why, with OR key if it tracks a risk} |
 
 {one sentence: when targets are set; no impact claim until then (cite the claims CON key if any)}
@@ -277,7 +277,7 @@
 *{number of phases, in words} indicative phases, each ending in a decision*
 
 | Phase | Objectives | Exit criteria | Resolves |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | **1 · {phase name}** | {objectives} | {criteria, separated by " · "} | {OR keys, then CON keys} |
 {phase 1 resolves the most severe open risk; every phase names its OR key; timing indicative}
 
@@ -290,22 +290,22 @@
 ### Open risks
 
 | Key | Risk | Severity | Response | Phase |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | **OR-01** | {risk} | **{High for a Red or score-capping constraint; Amber otherwise}** | {mitigation from regulatory-feasibility.md} | {phase} |
 {every Amber/Red CON key covered; related ones may share a row; market risks only with a market analysis}
 
 ### Assumptions
 
 | Key | Assumption |
-|---|---|
+| --- | --- |
 | **AS-01** | {stated in the brief or already relied on; never a new fact} |
 
 ### Open questions
 
 | Key | Question | Needed by |
-|---|---|---|
+| --- | --- | --- |
 | **OQ-NN** | {question} | {phase or exit point} |
-{the brief's open questions with their ids, plus regulatory open items the vision still needs}
+{the open questions from the brief, with their ids, plus regulatory open items the vision still needs}
 
 ---
 
@@ -327,7 +327,7 @@
 > Approve {product_name} to proceed to **Phase 1**, {with progression beyond it conditional on the Phase 1 exit criteria in Section 10}.
 
 | Question | Answer |
-|---|---|
+| --- | --- |
 | **What problem does {product_name} solve?** | {one line} |
 | **Who pays, and who uses it?** | {one line} |
 | **What is the biggest risk?** | {most severe open risk; the score-capping constraint if any} |
@@ -341,6 +341,6 @@
 *Terms and abbreviations used in this document*
 
 | Term | Meaning |
-|---|---|
+| --- | --- |
 | **{term}** | {meaning} |
 {every abbreviation and domain term used, alphabetical}
