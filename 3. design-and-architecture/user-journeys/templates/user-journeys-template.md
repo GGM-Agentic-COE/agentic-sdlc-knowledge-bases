@@ -1,23 +1,23 @@
-<!--
+TEMPLATE NOTES: rules for the agent, not output. The document starts at the first # heading.
 user-journeys-template.md — the Document Template for L0-design-user-journey-mapper. ONE DOCUMENT PER FEATURE.
 Read by the agent with the GitHub reader at every run (template_repo / template_branch / template_folder).
-Everything after this comment is the document skeleton. Headings, table headers and callout titles are fixed;
+Everything after these notes is the document skeleton. Headings, table headers and callout titles are fixed;
 each {…} block is a fill rule the agent must follow, not text to copy. Layout follows
 solution-architecture-template.md: status line, Purpose and Scope, Document Control and Contents, numbered
 sections with keys, Risks, Assumptions and Open Items, a closing summary, Appendix A.
 
 Per-feature rules:
   - The document covers ONE feature: the journeys, steps, paths, screens and messages that realise that
-    feature's requirements and acceptance criteria. Other features have their own documents.
+    feature’s requirements and acceptance criteria. Other features have their own documents.
   - Ids are feature-scoped: <prefix>-<feature number>-<nn>, the feature number being F-01.4 without "F-".
     P-01.4-01, J-01.4-01, J-01.4-01.S1, J-01.4-01.A1, J-01.4-01.E1, SCR-01.4-01, MSG-01.4-01, UQ-01.4-01,
     AS-01.4-01.
-  - Define once, reference later: a persona, screen or message an EARLIER feature's journeys define is
+  - Define once, reference later: a persona, screen or message an EARLIER feature’s journeys define is
     referenced with its own id ("SCR-01.1-01 Sign in · defined in F-01.1"), never redefined, renumbered or
     redrawn. A persona, screen or message no earlier feature defines is defined here.
 Ids and section numbers are a contract read by L0-design-ux-wireframe, L0-design-ui-hld, the test-case writer
-and the evaluator (Section 5 is the feature's inventory): never rename or renumber them.
--->
+and the evaluator (Section 5 is the feature’s inventory): never rename or renumber them.
+END OF TEMPLATE NOTES
 
 # {Product} User Journeys: {feature id} {feature title}
 
@@ -36,14 +36,14 @@ reasons."}
 > **PURPOSE**
 >
 > {2–3 sentences: what this feature lets which users do, in the words of
-> the feature's description; that the document maps the journeys that
+> the feature’s description; that the document maps the journeys that
 > realise it and lists the screens and messages it adds, so that its
 > wireframes, UI design, test cases and API design start from the same
 > list.}
 
 > **KEY DESIGN ASSUMPTION**
 >
-> {2–3 sentences: the feature's requirements and acceptance criteria are
+> {2–3 sentences: the feature’s requirements and acceptance criteria are
 > the scope; Section 5 is closed for this feature — its wireframes draw
 > exactly the screens and messages defined here; which personas and screens
 > are reused from earlier features, by feature id; the channel, or which
@@ -68,10 +68,10 @@ design**; **Client architecture**; **Business rules the PRD leaves open**
 > **READING THIS DOCUMENT**
 >
 > {One "**Section n** gives …" per section, joined by " · ". Then: the keys
-> minted here (P-, J-, SCR-, MSG-, UQ-, AS- with this feature's number),
-> that ids with another feature's number are defined in that feature's
+> minted here (P-, J-, SCR-, MSG-, UQ-, AS- with this feature’s number),
+> that ids with another feature’s number are defined in that feature’s
 > document, and that FR- ids refer to the PRD, F- and AC- ids to the
-> feature backlog{, RISK-/OR- ids to the PRD's or vision's risks}.}
+> feature backlog{, RISK-/OR- ids to the PRD’s or vision’s risks}.}
 
 ---
 
@@ -80,35 +80,35 @@ design**; **Client architecture**; **Business rules the PRD leaves open**
 *Identity, ownership and approval of this document, and how it is organised*
 
 | Attribute | Value |
-|---|---|
+| --- | --- |
 {Rows, in this order: **Document** ({Product} User Journeys: {feature
-id}) · **Document type** (UX design: one feature's journeys and screens) ·
+id}) · **Document type** (UX design: one feature’s journeys and screens) ·
 **Feature** ("{feature id} {title} · {Jira key, when known} · epic
 {parent epic id}") · **Requirements** (the FR ids the feature implements,
 and the Rn ids they were resolved from: "FR-004 (R4)") · **Based on**
 ("{Product} PRD ({status as read})", "feature backlog" or "Jira {key}";
 then, each only when read: "vision statement", "target architecture
 ({version})", "user-context reference") · **Earlier features read** (the
-feature ids whose journeys were read for reuse, e.g. "F-01.1"; "None —
+feature ids whose journeys were read for reuse, e.g. "F-01.1", or "None —
 first feature mapped" when none) · **Status** (Draft, for review, and what
 blocks wireframes and approval, by `UQ-…`) · **Lifecycle** (written for
 this feature; re-run when the feature, its requirements or an earlier
-feature's reused screens change; versioned by git) · **Section owners**
+feature’s reused screens change; versioned by git) · **Section owners**
 (UX Lead: 1–8 · Product Owner: coverage decisions in Section 6) ·
-**Change control** (a change to Section 5 changes this feature's wireframe
+**Change control** (a change to Section 5 changes this feature’s wireframe
 contract; a reused screen is changed only in the feature that defines it)
 · **Classification** (Internal).}
 
 ### Approvals
 | Role | Responsibility | Signature | Date |
-|---|---|---|---|
+| --- | --- | --- | --- |
 {**UX Lead** (owner: personas, journeys, inventory) · **Product Owner**
 (scope, coverage, the open items they own) · **User Research**
 (reviewer: personas and context of use) · **Frontend Lead** (reviewer:
 the inventory is buildable). Signature and Date are left blank.}
 
 ### How to read the status tags
-> **Stated** a source names this persona. **Assumed** no source names the actor; a Product Owner open item asks who it is. **Defined here** this feature's document defines the persona, screen or message. **Reused from F-…** an earlier feature's document defines it; it is used here unchanged. **Covered** a step or path realises the requirement or acceptance criterion. **Cross-cutting** the requirement applies to every screen in a channel. **No UI** the requirement or criterion has no human who sees or does something. **Unresolved** a human must act or see something the sources leave undefined; an open item carries it. **MVP** or **Phase n** the release a journey or screen ships in. **To be set** or **To be decided** a value or a choice no source states, always with its open item.
+> **Stated** a source names this persona. **Assumed** no source names the actor; a Product Owner open item asks who it is. **Defined here** this feature’s document defines the persona, screen or message. **Reused from F-…** an earlier feature’s document defines it; it is used here unchanged. **Covered** a step or path realises the requirement or acceptance criterion. **Cross-cutting** the requirement applies to every screen in a channel. **No UI** the requirement or criterion has no human who sees or does something. **Unresolved** a human must act or see something the sources leave undefined; an open item carries it. **MVP** or **Phase n** the release a journey or screen ships in. **To be set** or **To be decided** a value or a choice no source states, always with its open item.
 
 ### Contents
 {Anchor links to every numbered section and the appendix.}
@@ -120,10 +120,10 @@ the inventory is buildable). Signature and Date are left blank.}
 *Who uses this feature, what they need from it, and the conditions they use it in* · Keys: `P`
 
 | Persona | Role | Goals | Pain points | Basis |
-|---|---|---|---|---|
-{One row per persona this feature's journeys use. Defined here: "`P-…`
+| --- | --- | --- | --- | --- |
+{One row per persona this feature’s journeys use. Defined here: "`P-…`
 Role name", Stated before Assumed; goals and pain points from the
-source's words; **Basis** "**Stated** — {FR ids or PRD section}" or
+source’s words; **Basis** "**Stated** — {FR ids or PRD section}" or
 "**Assumed** — `UQ-…`". Reused: "`P-01.1-01` Role name", goals and pain
 points copied, **Basis** "**Reused from F-01.1**". Never an invented
 human name. A feature with no user interface writes "None." under the
@@ -132,7 +132,7 @@ table header.}
 ### Context of use
 
 | Persona | Device | Channel | Connectivity | Language and literacy | Accessibility | Environment |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 {One row per persona DEFINED here. A field no source states reads "Not
 stated", and one User Research open item covers all of them. Reused
 personas keep the context their defining feature gives; write one line
@@ -140,7 +140,7 @@ under the table: "`P-01.1-01`: as in F-01.1."}
 
 > **{CALLOUT TITLE, e.g. CONTEXT IS THE BIGGEST UNKNOWN}**
 >
-> {1–3 sentences: the persona fact that most shapes this feature's design,
+> {1–3 sentences: the persona fact that most shapes this feature’s design,
 > or the context gap that most risks it, citing the open item.}
 
 ---
@@ -150,9 +150,9 @@ under the table: "`P-01.1-01`: as in F-01.1."}
 *Every journey in this feature, who takes it, what starts it and what it achieves* · Keys: `J`
 
 | Journey | Persona | Trigger | Outcome | Requirements | MVP |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 {One row per journey, grouped by persona. **Journey**: "`J-…` verb-first
-title". **Requirements**: this feature's FR ids the journey realises,
+title". **Requirements**: this feature’s FR ids the journey realises,
 then " · " and the feature id. **MVP**: Yes when every FR it covers is
 MVP; No when none is; Partial otherwise.}
 
@@ -164,11 +164,11 @@ journey of an earlier feature that hands off into this one (or receives
 from it) is a node labelled with its id and feature, drawn dashed.}
 ```
 
-***FIGURE 1** · Personas, this feature's journeys and the hand-offs around them*
+***FIGURE 1** · Personas, this feature’s journeys and the hand-offs around them*
 
 > **{CALLOUT TITLE, e.g. ONE RECORD, TWO SIGNATURES}**
 >
-> {1–3 sentences on the hand-off or the journey this feature's value
+> {1–3 sentences on the hand-off or the journey this feature’s value
 > depends on.}
 
 ---
@@ -185,14 +185,14 @@ from it) is a node labelled with its id and feature, drawn dashed.}
 
 {Preconditions, only when there are any: "**Before this journey:** …",
 citing the journey that establishes them, with its feature when it is
-another feature's ("`J-01.1-01`, F-01.1").}
+another feature’s ("`J-01.1-01`, F-01.1").}
 
 ```mermaid
 flowchart LR
 {The journey flow, in detail:
  - One subgraph per stage the journey uses, in stage order, titled with the
    stage name ("Trigger", "Orient", "Act", "Confirm", "Follow-up").
- - One node per happy-path step inside its stage, id the step's short code
+ - One node per happy-path step inside its stage, id the step’s short code
    (S1, S2 …), label on three lines joined by <br/>:
      "{step id} · {user action, short}"
      "{touchpoint id and name}" — or "Off-product: {act}"; a reused
@@ -212,7 +212,7 @@ flowchart LR
      classDef err stroke:#b3261e,color:#b3261e
      classDef ext stroke-dasharray:2 4
    mot on the moment-of-truth step; alt on alternate paths; err on error
-   paths; ext on other features' journeys and on off-product steps.
+   paths; ext on other features’ journeys and on off-product steps.
  Node labels hold no colon, no quotation mark and no square bracket.}
 ```
 
@@ -230,11 +230,11 @@ order.}
 ***FIGURE {n+1}b** · {Journey title}: emotion by step*
 
 | Step | Stage | User action | System response | Touchpoint | Requirements | Emotion | Pain point or opportunity |
-|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 {One row per happy-path step. **Touchpoint**: "`SCR-…` Name", "`MSG-…`
 Name" or "Off-product: {act}"; a reused touchpoint adds " · F-01.1".
 **Requirements**: FR ids, then " · " and the feature id and the AC ids the
-step realises (AC ids only when the feature's criteria were supplied; from
+step realises (AC ids only when the feature’s criteria were supplied; from
 Jira they are not). **Emotion**: "{n} {word}". A score below 3 names its pain
 point; otherwise give the design opportunity. Unknown content reads "To be
 set (`UQ-…`)".}
@@ -242,12 +242,12 @@ set (`UQ-…`)".}
 #### Alternate and error paths
 
 | Path | From | Condition | Handling | Touchpoint | Requirements |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 {One row per path, alternates before errors. Consider: no network, not
 signed in, no permission, no data yet, consent declined, action already
-taken, the action failing. Write a path only for a condition THIS feature's
+taken, the action failing. Write a path only for a condition THIS feature’s
 requirements or acceptance criteria handle; a condition another feature
-handles is named once in Section 1's "Not attempted here", not drawn.
+handles is named once in Section 1’s "Not attempted here", not drawn.
 Handling no source defines reads "To be decided (`UQ-…`)". Touchpoint:
 where the path lands, then any touchpoint it passes through after, joined
 by " → ". Omit the table only when no path applies, and then say why in one
@@ -267,31 +267,31 @@ line.}
 ### 5.1 Screens defined here
 
 | Screen | Channels | Personas | Purpose | Data shown | Actions | States | Used by | Requirements | Release |
-|---|---|---|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 {One row per screen this feature defines, in the order its journeys first
 reach them. **Data shown**: named fields from FR statements, Usability
 conditions and acceptance criteria only; unknown → "To be set (`UQ-…`)".
 **Actions**: verbs the steps need. **States**: only those a step or path
 reaches (default, loading, empty, error, success, offline,
-no-permission). **Used by**: this feature's step and path ids.
-**Requirements**: FR ids, and AC ids when the criteria were supplied. **Release**: the later of the FRs' MVP
-flags and the channel's own release: **MVP** or **Phase n**. "None." when
+no-permission). **Used by**: this feature’s step and path ids.
+**Requirements**: FR ids, and AC ids when the criteria were supplied. **Release**: the later of the FRs’ MVP
+flags and the channel’s own release: **MVP** or **Phase n**. "None." when
 the feature defines no screen.}
 
 ### 5.2 Messages defined here
 
 | Message | Channel | Recipients | Trigger | Must include | Used by | Requirements |
-|---|---|---|---|---|---|---|
-{One row per message this feature defines. **Must include**: the FR's
+| --- | --- | --- | --- | --- | --- | --- |
+{One row per message this feature defines. **Must include**: the FR’s
 Usability boundary condition content, verbatim in meaning. Channel unknown →
 "To be decided (`UQ-…`)". "None." when the feature defines no message.}
 
 ### 5.3 Reused from earlier features
 
 | Touchpoint | Defined in | Used by here | Note |
-|---|---|---|---|
+| --- | --- | --- | --- |
 {One row per screen or message an earlier feature defines that this
-feature's steps or paths use. **Note**: "Used as defined", or the need it
+feature’s steps or paths use. **Note**: "Used as defined", or the need it
 does not meet, carried as a UX Lead open item asking the defining feature
 to extend it — never a change made here. "None." when nothing is reused.}
 
@@ -304,25 +304,25 @@ to extend it — never a change made here. "None." when nothing is reused.}
 
 ## 6. Requirements and Acceptance Coverage
 
-*How this feature's requirements and acceptance criteria reach a user, or why they do not*
+*How this feature’s requirements and acceptance criteria reach a user, or why they do not*
 
 ### 6.1 Requirements
 
 | Requirement | Title | Coverage | Where | Note |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 {One row per FR this feature implements, in FR order. **Coverage**:
 **Covered**, **Cross-cutting**, **No UI** or **Unresolved**. **Where**:
-journey and step ids, plus touchpoints; "—" for No UI. **Note**: for No
+journey and step ids, plus touchpoints, and "—" for No UI. **Note**: for No
 UI, the reason (background processing, retention, encryption, model
 logic, external report); for Unresolved, the open item.}
 
 ### 6.2 Acceptance criteria
 
 | Criterion | Statement | Coverage | Where | Note |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 {One row per acceptance criterion of the feature, in id order, the
 statement in one clause. Same coverage words and rules as 6.1. When the
-feature's criteria were not available (read from Jira without them),
+feature’s criteria were not available (read from Jira without them),
 write one line instead: "Acceptance criteria were not available for this
 feature."}
 
@@ -335,23 +335,23 @@ feature."}
 
 ## 7. Risks, Assumptions and Open Items
 
-*What could undermine this feature's journeys, what they take for granted, and what remains to be decided* · Keys: `AS`, `UQ`
+*What could undermine this feature’s journeys, what they take for granted, and what remains to be decided* · Keys: `AS`, `UQ`
 
 ### Risks
 | Key | Risk | Affects | How the journeys respond |
-|---|---|---|---|
+| --- | --- | --- | --- |
 {One row per PRD, vision or feature critical risk (RISK-, OR- ids, copied
 verbatim) that changes what a user of THIS feature sees or does. Never
 mint a risk. "None." when none applies.}
 
 ### Assumptions
 | Key | Assumption | Affects |
-|---|---|---|
+| --- | --- | --- |
 {AS-…-01 onward. "None." when there are none.}
 
 ### Open items
 | Key | Question | Raised by | Owner | Resolved when | Blocks |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 {UQ-…-01 onward, without gaps: wireframe blockers first, then approval,
 then none. **Owner**: Product Owner, UX Lead, User Research, Compliance or
 Solution Architect. **Resolved when**: a condition, never a date.
@@ -363,7 +363,7 @@ in the cell that needs it, never restated here.}
 
 ## 8. Summary and Design Implications
 
-*What these journeys settle, and what this feature's wireframes, UI design, API and tests must do because of them*
+*What these journeys settle, and what this feature’s wireframes, UI design, API and tests must do because of them*
 
 #### Design implications
 {Bold-led bullets, each restating a decision above: **Wireframes** (which
@@ -373,15 +373,15 @@ inherits); **API design** (the data the screens defined here show);
 **Tests** (the error paths and the acceptance criteria they prove).}
 
 #### What these journeys still must answer
-{Bullets grouping this feature's open items by theme, citing UQ keys.}
+{Bullets grouping this feature’s open items by theme, citing UQ keys.}
 
 > **BOTTOM-LINE POSITION**
 >
-> {2 sentences: the step this feature's value depends on, and the single
+> {2 sentences: the step this feature’s value depends on, and the single
 > gap most likely to change it.}
 
 | Question | Journey answer |
-|---|---|
+| --- | --- |
 {3–5 questions a UX or product reviewer would ask about this feature,
 each answered in one or two sentences that cite ids.}
 
@@ -392,7 +392,7 @@ each answered in one or two sentences that cite ids.}
 *Terms and abbreviations used in this document*
 
 | Term | Meaning |
-|---|---|
+| --- | --- |
 {Every app name, product term and abbreviation this document uses, from
 the PRD glossary or the source that names it; then the emotion scale (1
 Frustrated · 2 Concerned · 3 Neutral · 4 Confident · 5 Relieved or

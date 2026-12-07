@@ -2,32 +2,32 @@
 wireframes-shell-template.html — the prototype skeleton for L0-design-ux-wireframe. ONE PROTOTYPE PER PRODUCT,
 wireframes.html, with ONE TAB PER FEATURE. Read with the GitHub reader at every run, next to wireframes-template.md.
 Copy the markup; every {…} is a fill rule, never text to copy. Rules the evaluator checks:
-  - Each run owns ONE tab: its feature's <section class="wf-tab" id="{feature id}">. It adds that tab (first run of
+  - Each run owns ONE tab: its feature’s <section class="wf-tab" id="{feature id}">. It adds that tab (first run of
     the feature) or replaces it (a re-run), adds or keeps its link in the tab bar, and leaves every other tab, the
-    head, the stylesheet and the chrome byte-for-byte as it found them. The first feature's run creates the file.
+    head, the stylesheet and the chrome byte-for-byte as it found them. The first feature’s run creates the file.
   - Tabs are ordered by feature id; the tab bar lists them in the same order.
-  - A tab holds the screens and messages its feature's journeys define (DRAWN, STUB, MESSAGE, MESSAGE STUB blocks).
+  - A tab holds the screens and messages its feature’s journeys define (DRAWN, STUB, MESSAGE, MESSAGE STUB blocks).
     A screen the feature reuses gets a REUSED reference frame (id "ref-{feature id}-{SCR-…}") that links to the real
-    screen in the defining feature's tab; it is never redrawn.
+    screen in the defining feature’s tab; it is never redrawn.
   - Ids are copied from the journeys verbatim and are feature-scoped (SCR-01.4-01), so they are unique across tabs.
     A link to any screen in the file works across tabs: the tab holding the target opens.
   - Tabs need no JavaScript: a tab shows when it is the URL target or contains it (:target, :has(:target)); with no
     target the first tab shows. Needs a browser with :has() support (all current browsers).
-  - The design system's design-system.css is pasted ONCE, verbatim, where marked. Never regenerate or edit it.
+  - The design system’s design-system.css is pasted ONCE, verbatim, where marked. Never regenerate or edit it.
   - Product screens use ONLY design-system component markup and classes, and ONLY its tokens (var(--…)).
-    A raw colour value outside :root is a defect. Icons use only the design system's icon names.
+    A raw colour value outside :root is a defect. Icons use only the design system’s icon names.
   - The prototype chrome (tab bar, tabs, rail, frames, annotation strips, stubs) uses only the .wf- classes below.
-  - No JavaScript, no external requests other than the design system's stated icon source.
+  - No JavaScript, no external requests other than the design system’s stated icon source.
   - Sample data is fictional. No real names, phone numbers or ids.
   - Every frame carries its annotation strip; every blocked screen gets a stub, never a design.
-  - One <main> for the file; inside a frame the screen's landmarks are <header> and <div>; its title is an <h3>.
+  - One <main> for the file; inside a frame the screen’s landmarks are <header> and <div>; its title is an <h3>.
 Worked examples (style reference only, never a source of facts), in ../examples/harvestlink/:
   - wireframes.html: HarvestLink with two tabs. F-01.1 (design task HL-111; three screens drawn, the sign-in method a marked "To be set" placeholder) and F-01.4
-    (design task HL-123; three screens drawn, and a reference frame linking to SCR-01.1-01 Sign in in F-01.1's tab).
+    (design task HL-123; three screens drawn, and a reference frame linking to SCR-01.1-01 Sign in in F-01.1’s tab).
   - wireframes-F-01.1.md, wireframes-F-01.4.md: the per-feature summaries.
 -->
 <!doctype html>
-<html lang="{language code of the product's primary language, else en}">
+<html lang="{language code of the product’s primary language, else en}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -106,7 +106,7 @@ body.wf:not(:has(:target)) .wf-tab:first-of-type { display: block; }
       <nav class="wf-rail" aria-label="{feature id} screens">
         <strong>{feature id}</strong>
         <p>{feature title}</p>
-        {Repeat per persona of the feature's journeys (defined or reused):}
+        {Repeat per persona of the feature’s journeys (defined or reused):}
         <h2>{P-…} {Persona role}</h2>
           {Repeat per journey of that persona:}
           <h3>{J-…} {Journey title}</h3>
@@ -124,7 +124,7 @@ body.wf:not(:has(:target)) .wf-tab:first-of-type { display: block; }
             {One row per design task of the feature, as in Section 2 of wireframes-{feature id}.md:}
             <tr><td>{Jira key} · {T- id}</td><td>{task title}</td><td>{SCR-/MSG- ids}</td><td>{Drawn | Stubbed | Finding}</td></tr>
           </table>
-          <p>{"Related frontend task(s): {keys}." when any. "Reused, drawn in their own feature's tab: {SCR ids and features}." when any.}</p>
+          <p>{"Related frontend task(s): {keys}." when any. "Reused, drawn in their own feature’s tab: {SCR ids and features}." when any.}</p>
         </section>
 
         {Then one section per screen the feature defines, in inventory order, using the DRAWN or the STUB block; one
@@ -133,11 +133,11 @@ body.wf:not(:has(:target)) .wf-tab:first-of-type { display: block; }
         <!-- DRAWN screen -->
         <section class="wf-screen" id="{SCR-…}" aria-labelledby="{SCR-…}-h">
           <h2 id="{SCR-…}-h">{SCR-…} {Screen name}</h2>
-          <p class="wf-note">{SCR-…} · {Jira keys, joined by ", "} · Steps {the inventory row's Used by ids} · {FR ids} · {F- ids} · Release {MVP | Phase n} · {channel}</p>
+          <p class="wf-note">{SCR-…} · {Jira keys, joined by ", "} · Steps {the inventory row’s Used by ids} · {FR ids} · {F- ids} · Release {MVP | Phase n} · {channel}</p>
           <div class="wf-states">
             {Repeat per state in the inventory row, in the order listed:}
             <figure class="wf-state">
-              <div class="wf-frame wf-frame--{mobile | web | console, from the screen's channel}">
+              <div class="wf-frame wf-frame--{mobile | web | console, from the screen’s channel}">
                 <div class="{design system screen class}">
                   <header class="{design system app bar}">
                     {Back link to the screen the user came from, when there is one: <a href="#{SCR-…}" aria-label="Back to {name}">…icon…</a>}
@@ -146,15 +146,15 @@ body.wf:not(:has(:target)) .wf-tab:first-of-type { display: block; }
                   <div class="{design system content class}">
                     {The screen in this state, built only from design-system component markup and tokens.
                      The first state: every Data shown field and every Action of the inventory row.
-                     loading: the design system's skeleton pattern; actions shown disabled (aria-disabled="true").
-                     empty: the design system's empty-state pattern, saying what will appear here.
+                     loading: the design system’s skeleton pattern; actions shown disabled (aria-disabled="true").
+                     empty: the design system’s empty-state pattern, saying what will appear here.
                      error: the field or banner error pattern, with a message saying how to recover.
                      success: the success banner and the next action.
                      offline / no-permission: the warning banner, then what the user can still do.
                      An action leading to another touchpoint: <a href="#{SCR-… | MSG-…}">{verb}</a>; it may be in
-                     another feature's tab when that tab exists. A screen of a feature with no tab yet: plain text,
+                     another feature’s tab when that tab exists. A screen of a feature with no tab yet: plain text,
                      <span aria-disabled="true" title="Drawn in {feature id}">{verb}</span>.
-                     A "To be set" value or behaviour: the design system's placeholder, reading "To be set (UQ-…): {what}".
+                     A "To be set" value or behaviour: the design system’s placeholder, reading "To be set (UQ-…): {what}".
                      A need the design system does not cover: <div class="wf-gap">DSG-… · {need} — {why no component fits}</div>
                      Every input has a <label for>; every icon-only link has an aria-label; decorative icons are aria-hidden.}
                   </div>
@@ -169,7 +169,7 @@ body.wf:not(:has(:target)) .wf-tab:first-of-type { display: block; }
         <section class="wf-screen" id="{SCR-…}" aria-labelledby="{SCR-…}-h">
           <h2 id="{SCR-…}-h">{SCR-…} {Screen name}</h2>
           <p class="wf-note">{SCR-…} · {Jira keys} · Steps {ids} · {FR ids} · {F- ids} · Release {release} · STUB</p>
-          <div class="wf-frame wf-frame--{channel, or the product's main frame when the channel is To be decided} wf-stub">
+          <div class="wf-frame wf-frame--{channel, or the product’s main frame when the channel is To be decided} wf-stub">
             <p><strong>{Screen name}</strong></p>
             <p>{Purpose, from the inventory row}</p>
             <p>Blocked by {UQ-…}: {the open question in one clause}</p>
@@ -183,19 +183,19 @@ body.wf:not(:has(:target)) .wf-tab:first-of-type { display: block; }
           <h2 id="{MSG-…}-h">{MSG-…} {Message name}</h2>
           <p class="wf-note">{MSG-…} · {channel: push | SMS | email} · Trigger: {trigger} · Steps {ids} · {FR ids} · {Jira keys}</p>
           <div class="wf-frame wf-frame--message">
-            {The message as the design system's notification, SMS or email pattern, containing every Must include item,
+            {The message as the design system’s notification, SMS or email pattern, containing every Must include item,
              with fictional sample values. A tap target leading to a screen is <a href="#{SCR-…}">…</a>.}
           </div>
         </section>
 
-        <!-- REUSED screen or message (defined and drawn in an earlier feature's tab) -->
+        <!-- REUSED screen or message (defined and drawn in an earlier feature’s tab) -->
         <section class="wf-screen" id="ref-{feature id}-{SCR-…}" aria-labelledby="ref-{feature id}-{SCR-…}-h">
           <h2 id="ref-{feature id}-{SCR-…}-h">{SCR-…} {Screen name}</h2>
-          <p class="wf-note">{SCR-…} · Reused from {defining feature id} · Used here by {this feature's step and path ids} · REUSED</p>
+          <p class="wf-note">{SCR-…} · Reused from {defining feature id} · Used here by {this feature’s step and path ids} · REUSED</p>
           <div class="wf-frame wf-frame--{channel} wf-reused">
             <p><strong>{Screen name}</strong></p>
             <p>Defined and drawn in {defining feature id}: <a href="#{SCR-…}">open {SCR-…} {Screen name}</a></p>
-            <p>{Keeps navigation unbroken: "Continues to: <a href="#{SCR-…}">{SCR-…} {name}</a>" for each of this feature's
+            <p>{Keeps navigation unbroken: "Continues to: <a href="#{SCR-…}">{SCR-…} {name}</a>" for each of this feature’s
                 touchpoints the journeys reach next}</p>
           </div>
         </section>
