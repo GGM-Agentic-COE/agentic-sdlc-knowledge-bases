@@ -1,0 +1,452 @@
+<!--
+wireframes.html — HarvestLink's product prototype after L0-design-ux-wireframe drew F-01.4, the second feature: the run
+added the F-01.4 tab and its tab-bar link, and left the F-01.1 tab exactly as the evaluated F-01.1 run had it. Built from
+wireframes-shell-template.html. Tab F-01.4: design task HL-123 (T-01.4.1); three screens drawn, and a reference frame
+(ref-F-01.4-SCR-01.1-01) whose link opens SCR-01.1-01 Sign in in the F-01.1 tab.
+ILLUSTRATIVE: the Jira keys (HL-…) and the design system (a sample with CMP- ids). All sample data is fictional.
+-->
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframes: HarvestLink</title>
+<style>
+/* ===== design-system.css — pasted verbatim from the design system KB, version 0.1-sample ===== */
+:root {
+  --color-primary: #2E6B3F; --color-on-primary: #FFFFFF; --color-surface: #FFFFFF; --color-surface-alt: #F4F6F3;
+  --color-text: #1D2A1F; --color-text-muted: #5B6B5E; --color-border: #D3DBD4;
+  --color-danger: #B3261E; --color-danger-bg: #FCE9E8; --color-warning: #8A5A00; --color-warning-bg: #FFF3DC;
+  --color-success: #1E6B34; --color-success-bg: #E6F4EA; --color-info: #0B5C8A; --color-info-bg: #E3F1F9;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text-xs: 12px; --text-sm: 14px; --text-md: 16px; --text-lg: 20px; --text-xl: 26px;
+  --space-1: 4px; --space-2: 8px; --space-3: 12px; --space-4: 16px; --space-5: 24px; --space-6: 32px;
+  --radius-sm: 6px; --radius-md: 10px; --touch-min: 44px;
+}
+.ds-screen { font-family: var(--font-body); color: var(--color-text); background: var(--color-surface-alt); min-height: 100%; display: flex; flex-direction: column; font-size: var(--text-md); }
+.ds-page { width: 100%; max-width: 880px; margin: 0 auto; padding: var(--space-6) var(--space-5); box-sizing: border-box; display: flex; flex-direction: column; gap: var(--space-4); }
+.ds-page__title { font-size: var(--text-xl); margin: 0; font-weight: 600; }
+.ds-page__lead { margin: 0; color: var(--color-text-muted); }
+/* CMP-13 Top navigation */
+.ds-topnav { display: flex; align-items: center; gap: var(--space-5); min-height: 56px; padding: 0 var(--space-5); background: var(--color-primary); color: var(--color-on-primary); }
+.ds-topnav__brand { font-weight: 700; margin-right: auto; }
+.ds-topnav a { color: inherit; text-decoration: none; min-height: var(--touch-min); display: inline-flex; align-items: center; }
+.ds-topnav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+/* CMP-02 Banner */
+.ds-banner { padding: var(--space-3) var(--space-4); border-radius: var(--radius-sm); font-size: var(--text-sm); }
+.ds-banner--danger { background: var(--color-danger-bg); color: var(--color-danger); }
+.ds-banner--warning { background: var(--color-warning-bg); color: var(--color-warning); }
+.ds-banner--success { background: var(--color-success-bg); color: var(--color-success); }
+.ds-banner--info { background: var(--color-info-bg); color: var(--color-info); }
+/* CMP-03 Card */
+.ds-card { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: var(--space-5); }
+.ds-card__title { margin: 0 0 var(--space-3); font-size: var(--text-lg); font-weight: 600; }
+.ds-card p { margin: 0 0 var(--space-3); }
+/* CMP-04 Key-value list */
+.ds-kv { display: grid; grid-template-columns: 200px 1fr; gap: var(--space-2) var(--space-4); margin: 0; font-size: var(--text-sm); }
+.ds-kv dt { color: var(--color-text-muted); } .ds-kv dd { margin: 0; font-weight: 600; }
+/* CMP-05 Button */
+.ds-button { display: inline-flex; align-items: center; justify-content: center; min-height: var(--touch-min); padding: 0 var(--space-5); border-radius: var(--radius-sm); font: 600 var(--text-md) var(--font-body); text-decoration: none; border: 1px solid transparent; }
+.ds-button--primary { background: var(--color-primary); color: var(--color-on-primary); }
+.ds-button--secondary { background: var(--color-surface); color: var(--color-primary); border-color: var(--color-primary); }
+.ds-button--ghost { background: transparent; color: var(--color-primary); }
+.ds-button[aria-disabled="true"] { opacity: .5; }
+.ds-actions { display: flex; gap: var(--space-3); align-items: center; flex-wrap: wrap; }
+/* CMP-07 Badge */
+.ds-badge { display: inline-block; font-size: var(--text-xs); font-weight: 700; padding: 2px var(--space-2); border-radius: 999px; }
+.ds-badge--pending { background: var(--color-warning-bg); color: var(--color-warning); }
+.ds-badge--final { background: var(--color-success-bg); color: var(--color-success); }
+.ds-badge--score { background: var(--color-info-bg); color: var(--color-info); }
+/* CMP-08 Form field */
+.ds-field { display: flex; flex-direction: column; gap: var(--space-1); }
+.ds-label { font-size: var(--text-sm); font-weight: 600; }
+.ds-input, .ds-select { font: var(--text-md) var(--font-body); padding: 0 var(--space-3); border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-surface); min-height: var(--touch-min); }
+.ds-field--error .ds-input { border-color: var(--color-danger); }
+.ds-field__error { font-size: var(--text-xs); color: var(--color-danger); }
+.ds-filters { display: grid; grid-template-columns: 1fr 1fr 1fr auto; gap: var(--space-3); align-items: end; }
+/* CMP-10 Empty state */
+.ds-empty { text-align: center; padding: var(--space-6) var(--space-4); color: var(--color-text-muted); background: var(--color-surface); border: 1px dashed var(--color-border); border-radius: var(--radius-md); }
+.ds-empty__title { color: var(--color-text); font-weight: 600; margin: 0 0 var(--space-2); }
+/* CMP-12 Placeholder (To be set) */
+.ds-placeholder { border: 1px dashed var(--color-warning); background: var(--color-warning-bg); color: var(--color-warning); font-size: var(--text-sm); padding: var(--space-3); border-radius: var(--radius-sm); }
+/* CMP-14 Data table */
+.ds-table { width: 100%; border-collapse: collapse; background: var(--color-surface); font-size: var(--text-sm); border: 1px solid var(--color-border); }
+.ds-table th { text-align: left; color: var(--color-text-muted); font-weight: 600; padding: var(--space-3); border-bottom: 1px solid var(--color-border); }
+.ds-table td { padding: var(--space-3); border-bottom: 1px solid var(--color-border); }
+.ds-table a { color: var(--color-primary); font-weight: 600; }
+/* ===== end of design-system.css ===== */
+
+/* ===== Prototype chrome — fixed, do not edit ===== */
+:root {
+  --wf-rail-bg: #F4F5F7; --wf-rail-text: #1F2933; --wf-line: #CBD2D9; --wf-note-bg: #FFF8E1;
+  --wf-note-text: #5D4037; --wf-stub-bg: #ECEFF1; --wf-target: #1E88E5; --wf-page-bg: #FAFAFA;
+  --wf-frame-bg: #FFFFFF; --wf-bar-bg: #1F2933; --wf-bar-text: #FFFFFF; --wf-bar-h: 48px;
+}
+body.wf { margin: 0; min-height: 100vh; background: var(--wf-page-bg); font-family: system-ui, sans-serif; }
+.wf-tabbar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; min-height: var(--wf-bar-h); padding: 0 16px; background: var(--wf-bar-bg); color: var(--wf-bar-text); box-sizing: border-box; }
+.wf-tabbar nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.wf-tabbar nav a { color: inherit; font-size: 13px; padding: 6px 10px; border-radius: 6px; text-decoration: none; border: 1px solid transparent; }
+.wf-tabbar nav a:hover, .wf-tabbar nav a:focus { border-color: var(--wf-bar-text); }
+.wf-tabbar__meta { font-size: 12px; opacity: .8; margin-left: auto; }
+.wf-tab { display: none; scroll-margin-top: var(--wf-bar-h); }
+.wf-tab:target, .wf-tab:has(:target) { display: block; }
+body.wf:not(:has(:target)) .wf-tab:first-of-type { display: block; }
+.wf-tab__grid { display: grid; grid-template-columns: 260px 1fr; }
+.wf-tab__title { margin: 0 0 16px; font-size: 18px; font-weight: 600; }
+.wf-tab__body { padding: 24px; min-width: 0; }
+.wf-rail { background: var(--wf-rail-bg); color: var(--wf-rail-text); padding: 16px; position: sticky; top: var(--wf-bar-h); height: calc(100vh - var(--wf-bar-h)); overflow-y: auto; border-right: 1px solid var(--wf-line); box-sizing: border-box; }
+.wf-rail h2 { font-size: 14px; margin: 16px 0 4px; } .wf-rail h3 { font-size: 13px; margin: 8px 0 2px; font-weight: normal; font-style: italic; }
+.wf-rail a { display: block; font-size: 13px; padding: 2px 0; color: inherit; }
+.wf-rail .wf-stub-link::after { content: " (blocked)"; opacity: .6; }
+.wf-rail .wf-reused-link::after { content: " (reused)"; opacity: .6; }
+.wf-scope { font-size: 13px; border: 1px solid var(--wf-line); padding: 12px 16px; margin-bottom: 32px; }
+.wf-scope table { border-collapse: collapse; } .wf-scope td, .wf-scope th { border: 1px solid var(--wf-line); padding: 4px 8px; text-align: left; }
+.wf-screen { margin-bottom: 48px; padding-top: 8px; border-top: 1px solid var(--wf-line); scroll-margin-top: var(--wf-bar-h); }
+.wf-screen:target { outline: 3px solid var(--wf-target); outline-offset: 8px; }
+.wf-note { background: var(--wf-note-bg); color: var(--wf-note-text); font: 12px/1.4 monospace; padding: 6px 10px; margin: 8px 0 16px; }
+.wf-states { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.wf-state { margin: 0; }
+.wf-state figcaption { font: 12px monospace; margin-top: 6px; }
+.wf-frame { border: 1px solid var(--wf-line); overflow: hidden; background: var(--wf-frame-bg); box-sizing: border-box; }
+.wf-frame--mobile { width: 360px; min-height: 720px; border-radius: 24px; display: flex; flex-direction: column; }
+.wf-frame--web { width: 1024px; min-height: 560px; display: flex; flex-direction: column; }
+.wf-frame--mobile > *, .wf-frame--web > * { flex: 1; }
+.wf-frame--console { width: 1280px; min-height: 720px; }
+.wf-frame--message { width: 360px; padding: 12px; border-radius: 12px; }
+.wf-stub, .wf-reused { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 24px; }
+.wf-stub > *, .wf-reused > * { flex: none; }
+.wf-stub { background: var(--wf-stub-bg); }
+.wf-reused { background: var(--wf-page-bg); border-style: dashed; }
+.wf-gap { border: 2px dashed var(--wf-note-text); padding: 12px; font: 12px monospace; color: var(--wf-note-text); }
+@media (max-width: 900px) { .wf-tab__grid { grid-template-columns: 1fr; } .wf-rail { position: static; height: auto; } }
+</style>
+</head>
+<body class="wf">
+
+<header class="wf-tabbar">
+  <strong>HarvestLink · Wireframes</strong>
+  <nav aria-label="Features">
+    <a href="#F-01.1">F-01.1 · Facilitation-only role attestation</a>
+    <a href="#F-01.4">F-01.4 · Producer-attested allergen declarations</a>
+  </nav>
+  <span class="wf-tabbar__meta">Draft · Sample design system 0.1</span>
+</header>
+
+<main>
+
+  <section class="wf-tab" id="F-01.1" aria-label="F-01.1 Facilitation-only role attestation">
+    <div class="wf-tab__grid">
+
+    <nav class="wf-rail" aria-label="F-01.1 screens">
+      <strong>F-01.1</strong>
+      <p>Facilitation-only role attestation</p>
+      <h2>P-01.1-01 Producer</h2>
+        <h3>J-01.1-01 Onboard as a producer</h3>
+          <a href="#SCR-01.1-01">SCR-01.1-01 Sign in</a>
+          <a href="#SCR-01.1-02">SCR-01.1-02 Role attestation</a>
+          <a href="#SCR-01.1-03">SCR-01.1-03 Attestation recorded</a>
+      <h2>P-01.1-02 Distributor</h2>
+        <h3>J-01.1-02 Onboard as a distributor</h3>
+          <a href="#SCR-01.1-01">SCR-01.1-01 Sign in</a>
+          <a href="#SCR-01.1-02">SCR-01.1-02 Role attestation</a>
+          <a href="#SCR-01.1-03">SCR-01.1-03 Attestation recorded</a>
+    </nav>
+
+      <div class="wf-tab__body">
+        <p class="wf-tab__title">F-01.1 · Facilitation-only role attestation</p>
+
+    <section class="wf-scope" aria-label="Scope of F-01.1">
+        <strong>Scope · F-01.1 Facilitation-only role attestation</strong>
+        <table>
+          <tr><th>Jira key</th><th>Task</th><th>Screens</th><th>Outcome</th></tr>
+          <tr><td>HL-111 · T-01.1.1</td><td>Wireframes for sign-in and role attestation</td><td>SCR-01.1-01, SCR-01.1-02, SCR-01.1-03</td><td>Drawn</td></tr>
+        </table>
+        <p>Related frontend task: HL-113 · T-01.1.3. Nothing is reused: this is the first feature drawn.</p>
+      </section>
+
+      <section class="wf-screen" id="SCR-01.1-01" aria-labelledby="SCR-01.1-01-h">
+        <h2 id="SCR-01.1-01-h">SCR-01.1-01 Sign in</h2>
+        <p class="wf-note">SCR-01.1-01 · HL-111, HL-113 · Steps J-01.1-01.S1, J-01.1-01.E1, J-01.1-02.S1 · FR-001 · F-01.1 · Release MVP · Producer web app (distributor channel UQ-01.1-02)</p>
+        <div class="wf-states">
+          <figure class="wf-state">
+            <div class="wf-frame wf-frame--web">
+              <div class="ds-screen">
+                <header class="ds-topnav"><span class="ds-topnav__brand">HarvestLink · Producer</span></header>
+                <div class="ds-page">
+                  <h3 class="ds-page__title">Sign in</h3>
+                  <p class="ds-page__lead">Sign in before you confirm your role on HarvestLink.</p>
+                  <div class="ds-placeholder">Sign-in method: To be set (UQ-01.1-01)</div>
+                  <div class="ds-actions">
+                    <a class="ds-button ds-button--primary" href="#SCR-01.1-02">Sign in</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption>default</figcaption>
+          </figure>
+          <figure class="wf-state">
+            <div class="wf-frame wf-frame--web">
+              <div class="ds-screen">
+                <header class="ds-topnav"><span class="ds-topnav__brand">HarvestLink · Producer</span></header>
+                <div class="ds-page">
+                  <div class="ds-banner ds-banner--danger" role="alert">Sign-in failed. Nothing has changed. Try again.</div>
+                  <h3 class="ds-page__title">Sign in</h3>
+                  <p class="ds-page__lead">Sign in before you confirm your role on HarvestLink.</p>
+                  <div class="ds-placeholder">Sign-in method: To be set (UQ-01.1-01)</div>
+                  <div class="ds-actions">
+                    <a class="ds-button ds-button--primary" href="#SCR-01.1-02">Sign in</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption>error</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="wf-screen" id="SCR-01.1-02" aria-labelledby="SCR-01.1-02-h">
+        <h2 id="SCR-01.1-02-h">SCR-01.1-02 Role attestation</h2>
+        <p class="wf-note">SCR-01.1-02 · HL-111, HL-113 · Steps J-01.1-01.S2, J-01.1-01.S3, J-01.1-01.E2, J-01.1-02.S2, J-01.1-02.S3, J-01.1-02.E1 · FR-001 · F-01.1 · Release MVP · Producer web app (distributor channel UQ-01.1-02)</p>
+        <div class="wf-states">
+          <figure class="wf-state">
+            <div class="wf-frame wf-frame--web">
+              <div class="ds-screen">
+                <header class="ds-topnav"><span class="ds-topnav__brand">HarvestLink · Producer</span></header>
+                <div class="ds-page">
+                  <h3 class="ds-page__title">Confirm your role</h3>
+                  <p class="ds-page__lead">Before you use HarvestLink, confirm who is responsible for the food you trade.</p>
+                  <div class="ds-card">
+                    <h4 class="ds-card__title">Your attestation</h4>
+                    <p>I confirm that <strong>Fernhill Dairy</strong>, and not HarvestLink, holds Food Business Operator status for every trade facilitated on HarvestLink.</p>
+                    <dl class="ds-kv"><dt>Signed in as</dt><dd>A. Morgan, Fernhill Dairy</dd></dl>
+                  </div>
+                  <div class="ds-actions">
+                    <a class="ds-button ds-button--primary" href="#SCR-01.1-03">Attest</a>
+                    <span class="ds-button ds-button--ghost" aria-disabled="true" title="To be decided (UQ-01.1-03)">Decline · To be decided (UQ-01.1-03)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption>default</figcaption>
+          </figure>
+          <figure class="wf-state">
+            <div class="wf-frame wf-frame--web">
+              <div class="ds-screen">
+                <header class="ds-topnav"><span class="ds-topnav__brand">HarvestLink · Producer</span></header>
+                <div class="ds-page">
+                  <div class="ds-banner ds-banner--danger" role="alert">Your attestation was not recorded. Nothing has changed. Try again.</div>
+                  <h3 class="ds-page__title">Confirm your role</h3>
+                  <div class="ds-card">
+                    <h4 class="ds-card__title">Your attestation</h4>
+                    <p>I confirm that <strong>Fernhill Dairy</strong>, and not HarvestLink, holds Food Business Operator status for every trade facilitated on HarvestLink.</p>
+                    <dl class="ds-kv"><dt>Signed in as</dt><dd>A. Morgan, Fernhill Dairy</dd></dl>
+                  </div>
+                  <div class="ds-actions">
+                    <a class="ds-button ds-button--primary" href="#SCR-01.1-03">Attest</a>
+                    <span class="ds-button ds-button--ghost" aria-disabled="true" title="To be decided (UQ-01.1-03)">Decline · To be decided (UQ-01.1-03)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption>error</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="wf-screen" id="SCR-01.1-03" aria-labelledby="SCR-01.1-03-h">
+        <h2 id="SCR-01.1-03-h">SCR-01.1-03 Attestation recorded</h2>
+        <p class="wf-note">SCR-01.1-03 · HL-111, HL-113 · Steps J-01.1-01.S4, J-01.1-02.S4 · FR-001 · F-01.1 · Release MVP · Producer web app (distributor channel UQ-01.1-02)</p>
+        <div class="wf-states">
+          <figure class="wf-state">
+            <div class="wf-frame wf-frame--web">
+              <div class="ds-screen">
+                <header class="ds-topnav"><span class="ds-topnav__brand">HarvestLink · Producer</span></header>
+                <div class="ds-page">
+                  <div class="ds-banner ds-banner--success" role="status">Your attestation is recorded.</div>
+                  <div class="ds-card">
+                    <dl class="ds-kv">
+                      <dt>Attestation</dt><dd>Fernhill Dairy, not HarvestLink, holds Food Business Operator status for every trade facilitated on HarvestLink</dd>
+                      <dt>Attested by</dt><dd>A. Morgan, Fernhill Dairy</dd>
+                      <dt>Recorded</dt><dd>12 Mar 2027, 10:42</dd>
+                    </dl>
+                  </div>
+                  <div class="ds-actions"><span class="ds-button ds-button--primary" aria-disabled="true" title="Allergen declarations are drawn in F-01.4">Continue</span></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>success</figcaption>
+          </figure>
+        </div>
+      </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="wf-tab" id="F-01.4" aria-label="F-01.4 Producer-attested allergen declarations">
+    <div class="wf-tab__grid">
+
+    <nav class="wf-rail" aria-label="F-01.4 screens">
+      <strong>F-01.4</strong>
+      <p>Producer-attested allergen declarations</p>
+      <h2>P-01.1-01 Producer</h2>
+        <h3>J-01.4-01 Declare allergens for a product</h3>
+          <a href="#ref-F-01.4-SCR-01.1-01" class="wf-reused-link">SCR-01.1-01 Sign in</a>
+          <a href="#SCR-01.4-01">SCR-01.4-01 Allergen declarations</a>
+          <a href="#SCR-01.4-02">SCR-01.4-02 Allergen declaration</a>
+          <a href="#SCR-01.4-03">SCR-01.4-03 Declaration finalised</a>
+    </nav>
+
+      <div class="wf-tab__body">
+        <p class="wf-tab__title">F-01.4 · Producer-attested allergen declarations</p>
+
+    <section class="wf-scope" aria-label="Scope of F-01.4">
+        <strong>Scope · F-01.4 Producer-attested allergen declarations</strong>
+        <table>
+          <tr><th>Jira key</th><th>Task</th><th>Screens</th><th>Outcome</th></tr>
+          <tr><td>HL-123 · T-01.4.1</td><td>Wireframes for allergen declarations</td><td>SCR-01.4-01, SCR-01.4-02, SCR-01.4-03</td><td>Drawn</td></tr>
+        </table>
+        <p>Related frontend task: HL-125 · T-01.4.3. Reused, drawn in its own feature's tab: SCR-01.1-01 Sign in (F-01.1).</p>
+      </section>
+
+      <section class="wf-screen" id="SCR-01.4-01" aria-labelledby="SCR-01.4-01-h">
+        <h2 id="SCR-01.4-01-h">SCR-01.4-01 Allergen declarations</h2>
+        <p class="wf-note">SCR-01.4-01 · HL-123, HL-125 · Steps J-01.4-01.S2, J-01.4-01.A1 · FR-004 · F-01.4 · Release MVP · Producer web app</p>
+        <div class="wf-states">
+          <figure class="wf-state">
+            <div class="wf-frame wf-frame--web">
+              <div class="ds-screen">
+                <header class="ds-topnav"><span class="ds-topnav__brand">HarvestLink · Producer</span><a href="#SCR-01.4-01" aria-current="page">Allergen declarations</a><span aria-disabled="true" title="Traceability records are drawn in F-01.3">Traceability records</span></header>
+                <div class="ds-page">
+                  <h3 class="ds-page__title">Allergen declarations</h3>
+                  <table class="ds-table">
+                    <thead><tr><th scope="col">Product</th><th scope="col">State</th></tr></thead>
+                    <tbody>
+                      <tr><td><a href="#SCR-01.4-02">Oak-smoked cheddar 2 kg</a></td><td><span class="ds-badge ds-badge--final">Finalised</span></td></tr>
+                      <tr><td><a href="#SCR-01.4-02">Cultured butter 250 g</a></td><td><span class="ds-badge ds-badge--pending">Pending: not yet attested</span></td></tr>
+                      <tr><td><a href="#SCR-01.4-02">Whole milk 2 L</a></td><td><span class="ds-badge ds-badge--final">Finalised</span></td></tr>
+                    </tbody>
+                  </table>
+                  <div class="ds-actions"><a class="ds-button ds-button--primary" href="#SCR-01.4-02">Start a declaration</a></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>default</figcaption>
+          </figure>
+          <figure class="wf-state">
+            <div class="wf-frame wf-frame--web">
+              <div class="ds-screen">
+                <header class="ds-topnav"><span class="ds-topnav__brand">HarvestLink · Producer</span><a href="#SCR-01.4-01" aria-current="page">Allergen declarations</a><span aria-disabled="true" title="Traceability records are drawn in F-01.3">Traceability records</span></header>
+                <div class="ds-page">
+                  <h3 class="ds-page__title">Allergen declarations</h3>
+                  <div class="ds-empty">
+                    <p class="ds-empty__title">No allergen declarations yet</p>
+                    <p>Each product you sell needs a declaration you attest and sign off.</p>
+                  </div>
+                  <div class="ds-actions"><a class="ds-button ds-button--primary" href="#SCR-01.4-02">Start a declaration</a></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>empty</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="wf-screen" id="SCR-01.4-02" aria-labelledby="SCR-01.4-02-h">
+        <h2 id="SCR-01.4-02-h">SCR-01.4-02 Allergen declaration</h2>
+        <p class="wf-note">SCR-01.4-02 · HL-123, HL-125 · Steps J-01.4-01.S3, J-01.4-01.S4, J-01.4-01.S5, J-01.4-01.E1 · FR-004 · F-01.4 · Release MVP · Producer web app</p>
+        <div class="wf-states">
+          <figure class="wf-state">
+            <div class="wf-frame wf-frame--web">
+              <div class="ds-screen">
+                <header class="ds-topnav"><span class="ds-topnav__brand">HarvestLink · Producer</span><a href="#SCR-01.4-01" aria-current="page">Allergen declarations</a><span aria-disabled="true" title="Traceability records are drawn in F-01.3">Traceability records</span></header>
+                <div class="ds-page">
+                  <h3 class="ds-page__title">Cultured butter 250 g <span class="ds-badge ds-badge--pending">Pending</span></h3>
+                  <div class="ds-field">
+                    <label class="ds-label" for="d-prod-1">Product</label>
+                    <input class="ds-input" id="d-prod-1" value="Cultured butter 250 g">
+                  </div>
+                  <div class="ds-placeholder">Declared allergens: To be set (UQ-01.4-01) — the fields a declaration holds under Natasha's Law and EU FIC Reg. 1169/2011</div>
+                  <div class="ds-card">
+                    <h4 class="ds-card__title">What you attest</h4>
+                    <p>I attest that this allergen declaration is complete and correct, and I sign it off as the producer.</p>
+                  </div>
+                  <div class="ds-actions">
+                    <a class="ds-button ds-button--primary" href="#SCR-01.4-03">Attest and sign off</a>
+                    <a class="ds-button ds-button--secondary" href="#SCR-01.4-01">Save as pending</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption>default</figcaption>
+          </figure>
+          <figure class="wf-state">
+            <div class="wf-frame wf-frame--web">
+              <div class="ds-screen">
+                <header class="ds-topnav"><span class="ds-topnav__brand">HarvestLink · Producer</span><a href="#SCR-01.4-01" aria-current="page">Allergen declarations</a><span aria-disabled="true" title="Traceability records are drawn in F-01.3">Traceability records</span></header>
+                <div class="ds-page">
+                  <div class="ds-banner ds-banner--danger" role="alert">Your sign-off was not recorded. The declaration is still pending. Try again.</div>
+                  <h3 class="ds-page__title">Cultured butter 250 g <span class="ds-badge ds-badge--pending">Pending</span></h3>
+                  <div class="ds-field">
+                    <label class="ds-label" for="d-prod-2">Product</label>
+                    <input class="ds-input" id="d-prod-2" value="Cultured butter 250 g">
+                  </div>
+                  <div class="ds-placeholder">Declared allergens: To be set (UQ-01.4-01)</div>
+                  <div class="ds-card">
+                    <h4 class="ds-card__title">What you attest</h4>
+                    <p>I attest that this allergen declaration is complete and correct, and I sign it off as the producer.</p>
+                  </div>
+                  <div class="ds-actions">
+                    <a class="ds-button ds-button--primary" href="#SCR-01.4-03">Attest and sign off</a>
+                    <a class="ds-button ds-button--secondary" href="#SCR-01.4-01">Save as pending</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <figcaption>error</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="wf-screen" id="SCR-01.4-03" aria-labelledby="SCR-01.4-03-h">
+        <h2 id="SCR-01.4-03-h">SCR-01.4-03 Declaration finalised</h2>
+        <p class="wf-note">SCR-01.4-03 · HL-123, HL-125 · Steps J-01.4-01.S6 · FR-004 · F-01.4 · Release MVP · Producer web app</p>
+        <div class="wf-states">
+          <figure class="wf-state">
+            <div class="wf-frame wf-frame--web">
+              <div class="ds-screen">
+                <header class="ds-topnav"><span class="ds-topnav__brand">HarvestLink · Producer</span><a href="#SCR-01.4-01" aria-current="page">Allergen declarations</a><span aria-disabled="true" title="Traceability records are drawn in F-01.3">Traceability records</span></header>
+                <div class="ds-page">
+                  <div class="ds-banner ds-banner--success" role="status">The declaration is finalised.</div>
+                  <div class="ds-card">
+                    <dl class="ds-kv">
+                      <dt>Product</dt><dd>Cultured butter 250 g</dd>
+                      <dt>State</dt><dd><span class="ds-badge ds-badge--final">Finalised</span></dd>
+                      <dt>Attested by</dt><dd>A. Morgan, Fernhill Dairy</dd>
+                      <dt>Finalised</dt><dd>12 Mar 2027, 11:05</dd>
+                    </dl>
+                  </div>
+                  <div class="ds-actions"><a class="ds-button ds-button--primary" href="#SCR-01.4-01">Back to declarations</a></div>
+                </div>
+              </div>
+            </div>
+            <figcaption>success</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="wf-screen" id="ref-F-01.4-SCR-01.1-01" aria-labelledby="ref-F-01.4-SCR-01.1-01-h">
+        <h2 id="ref-F-01.4-SCR-01.1-01-h">SCR-01.1-01 Sign in</h2>
+        <p class="wf-note">SCR-01.1-01 · Reused from F-01.1 · Used here by J-01.4-01.S1 · REUSED</p>
+        <div class="wf-frame wf-frame--web wf-reused">
+          <p><strong>Sign in</strong></p>
+          <p>Defined and drawn in F-01.1: <a href="#SCR-01.1-01">open SCR-01.1-01 Sign in</a></p>
+          <p>Continues to: <a href="#SCR-01.4-01">SCR-01.4-01 Allergen declarations</a></p>
+        </div>
+      </section>
+      </div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

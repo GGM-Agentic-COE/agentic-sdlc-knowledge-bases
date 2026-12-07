@@ -1,0 +1,15 @@
+{
+  "agent_id": "L0-design-user-journey-mapper",
+  "agent_version": "2.0.0",
+  "execution_id": "exec-hl-uj-nofeat",
+  "workflow_execution_id": "wf-hl-design-nofeat-0b3e",
+  "status": "failed",
+  "failure_reason": "INSUFFICIENT_CONTEXT",
+  "content": {
+    "type": "user_journeys",
+    "schema_version": "2.0",
+    "items": {},
+    "artifacts": [],
+    "execution_summary": "• INSUFFICIENT_CONTEXT: feature_key not supplied (received '{{feature_key}}', its unfilled placeholder). This agent maps one feature per run.\n• Nothing was derived and nothing was saved. No tool was called.\n• Supply feature_key as the feature's Jira key (for example HL-101), then re-run. Run features in the order of the feature cycle plan, passing each earlier feature's journeys for reuse."
+  }
+}

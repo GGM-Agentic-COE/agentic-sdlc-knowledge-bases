@@ -1,0 +1,32 @@
+{
+  "_comment": "F-01.4, approved. A later feature that reuses P-01.1-01 and SCR-01.1-01: the F-01.1 page is read so the reuse can be verified. Every check passes; the document is published unchanged.",
+  "generator_output": {
+    "agent_id": "L0-design-user-journey-mapper",
+    "workflow_execution_id": "wf-hl-design-f014-9d21",
+    "status": "success",
+    "content": {
+      "items": "<the generator's items: L0-design-user-journey-mapper/examples/output-02-harvestlink-F-01.4.json>",
+      "artifacts": [
+        {
+          "name": "user-journeys-F-01.4.md",
+          "content": "",
+          "storage": {
+            "provider": "s3",
+            "key": "HarvestLink/wf-hl-design-f014-9d21/user-journeys-F-01.4.md",
+            "folder": "HarvestLink/wf-hl-design-f014-9d21",
+            "write_mode": "saved"
+          }
+        }
+      ]
+    }
+  },
+  "prior_journeys_page_ids": "P608214470",
+  "rubric_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
+  "rubric_branch": "main",
+  "journeys_rubric_folder": "3. design-and-architecture/user-journeys/L0-design-user-journey-mapper",
+  "journey_method_kb_page_id": "P607188205",
+  "confluence_space_key": "GGMDEMOS",
+  "uploads": [
+    "HarvestLink-prd.md"
+  ]
+}

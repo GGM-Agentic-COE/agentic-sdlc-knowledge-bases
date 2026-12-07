@@ -1,0 +1,313 @@
+{
+  "agent_id": "L0-design-ux-wireframe",
+  "agent_version": "1.0.0",
+  "execution_id": "exec-hl-wf-f-014",
+  "workflow_execution_id": "wf-hl-design-f014-9d21",
+  "status": "success",
+  "failure_reason": null,
+  "content": {
+    "type": "wireframes",
+    "schema_version": "1.0",
+    "items": {
+      "document_control": {
+        "document": "wireframes",
+        "status": "DRAFT",
+        "product": "HarvestLink",
+        "feature": {
+          "feature_id": "F-01.4",
+          "title": "Producer-attested allergen declarations",
+          "jira_key": "HL-104"
+        },
+        "journeys_source": "confluence:608214471",
+        "journeys_status_read": "Draft",
+        "tasks_source": "jira:HL-104",
+        "design_system": {
+          "name": "HarvestLink Design System (SAMPLE)",
+          "version": "0.1-sample",
+          "source": "github:GGM-Agentic-COE/agent-factory@main/greenfield-sdlc/greenfield-sdlc-kbs/usecase-specific-kbs/Harvestlink/kb-L0-design-system-sample/content"
+        },
+        "prototype": {
+          "file": "wireframes.html",
+          "tab": "F-01.4",
+          "action": "added",
+          "source_key": "HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html",
+          "tabs": [
+            "F-01.1",
+            "F-01.4"
+          ]
+        },
+        "no_ui_feature": false,
+        "gate_ready": false,
+        "all_drawn": true
+      },
+      "tasks_in_scope": [
+        {
+          "jira_key": "HL-123",
+          "task_id": "T-01.4.1",
+          "title": "Wireframes for allergen declarations",
+          "screen_refs": [
+            "SCR-01.4-01",
+            "SCR-01.4-02",
+            "SCR-01.4-03"
+          ],
+          "outcome": "drawn"
+        }
+      ],
+      "related_frontend_tasks": [
+        {
+          "jira_key": "HL-125",
+          "task_id": "T-01.4.3",
+          "title": "Allergen declaration screens",
+          "screen_refs": [
+            "SCR-01.4-01",
+            "SCR-01.4-02",
+            "SCR-01.4-03"
+          ]
+        }
+      ],
+      "screens_rendered": [
+        {
+          "screen_id": "SCR-01.4-01",
+          "kind": "screen",
+          "status": "drawn",
+          "frame": "web",
+          "states_rendered": [
+            "default",
+            "empty"
+          ],
+          "components": [
+            "CMP-05",
+            "CMP-07",
+            "CMP-10",
+            "CMP-13",
+            "CMP-14"
+          ],
+          "nav_links": [
+            {
+              "action": "Allergen declarations",
+              "target": "SCR-01.4-01"
+            },
+            {
+              "action": "Oak-smoked cheddar 2 kg",
+              "target": "SCR-01.4-02"
+            },
+            {
+              "action": "Cultured butter 250 g",
+              "target": "SCR-01.4-02"
+            },
+            {
+              "action": "Whole milk 2 L",
+              "target": "SCR-01.4-02"
+            },
+            {
+              "action": "Start a declaration",
+              "target": "SCR-01.4-02"
+            },
+            {
+              "action": "Traceability records",
+              "target": "Text: Traceability records (F-01.3)"
+            },
+            {
+              "action": "Traceability records",
+              "target": "Text: Traceability records (F-01.3)"
+            }
+          ],
+          "jira_keys": [
+            "HL-123",
+            "HL-125"
+          ],
+          "blocked_by": null
+        },
+        {
+          "screen_id": "SCR-01.4-02",
+          "kind": "screen",
+          "status": "drawn",
+          "frame": "web",
+          "states_rendered": [
+            "default",
+            "error"
+          ],
+          "components": [
+            "CMP-02",
+            "CMP-03",
+            "CMP-05",
+            "CMP-07",
+            "CMP-08",
+            "CMP-12",
+            "CMP-13"
+          ],
+          "nav_links": [
+            {
+              "action": "Allergen declarations",
+              "target": "SCR-01.4-01"
+            },
+            {
+              "action": "Attest and sign off",
+              "target": "SCR-01.4-03"
+            },
+            {
+              "action": "Save as pending",
+              "target": "SCR-01.4-01"
+            },
+            {
+              "action": "Traceability records",
+              "target": "Text: Traceability records (F-01.3)"
+            },
+            {
+              "action": "Traceability records",
+              "target": "Text: Traceability records (F-01.3)"
+            }
+          ],
+          "jira_keys": [
+            "HL-123",
+            "HL-125"
+          ],
+          "blocked_by": null
+        },
+        {
+          "screen_id": "SCR-01.4-03",
+          "kind": "screen",
+          "status": "drawn",
+          "frame": "web",
+          "states_rendered": [
+            "success"
+          ],
+          "components": [
+            "CMP-02",
+            "CMP-03",
+            "CMP-04",
+            "CMP-05",
+            "CMP-07",
+            "CMP-13"
+          ],
+          "nav_links": [
+            {
+              "action": "Allergen declarations",
+              "target": "SCR-01.4-01"
+            },
+            {
+              "action": "Back to declarations",
+              "target": "SCR-01.4-01"
+            },
+            {
+              "action": "Traceability records",
+              "target": "Text: Traceability records (F-01.3)"
+            }
+          ],
+          "jira_keys": [
+            "HL-123",
+            "HL-125"
+          ],
+          "blocked_by": null
+        }
+      ],
+      "reused_frames": [
+        {
+          "screen_id": "SCR-01.1-01",
+          "frame_id": "ref-F-01.4-SCR-01.1-01",
+          "defined_in": "F-01.1",
+          "links_to_defining_tab": true,
+          "used_by": [
+            "J-01.4-01.S1"
+          ]
+        }
+      ],
+      "ds_gaps": [],
+      "open_items": [
+        {
+          "id": "UQ-01.4-01",
+          "item": "Allergen fields under the labelling baseline, and whether a finalised declaration can change",
+          "owner": "Compliance",
+          "resolved_when": "The field list and change rule are set",
+          "blocks": "none",
+          "blocked_screens": []
+        }
+      ],
+      "decisions": [
+        {
+          "id": "WD-01.4-01",
+          "decision": "Pending and finalised are a `CMP-07` Badge with a text label",
+          "basis": "`FR-004` Usability: a clear pending and finalised distinction",
+          "status": "drawn"
+        },
+        {
+          "id": "WD-01.4-02",
+          "decision": "The Producer web app's top navigation links Allergen declarations and Traceability records; the second is text here",
+          "basis": "`J-01.4-01` and F-01.3's journeys start from these lists",
+          "status": "drawn"
+        },
+        {
+          "id": "WD-01.4-03",
+          "decision": "The allergen fields are one marked placeholder, not guessed fields",
+          "basis": "`UQ-01.4-01`",
+          "status": "drawn"
+        }
+      ],
+      "inventory_check": {
+        "defined": 3,
+        "drawn": 3,
+        "stubbed": 0,
+        "reused": 1
+      },
+      "self_check": {
+        "fidelity": "pass",
+        "design_system": "pass",
+        "navigation": "pass",
+        "accessibility": "pass",
+        "grounding": "pass",
+        "summary": "pass",
+        "quality_findings": [
+          "The journeys are Draft, so gate_ready is false."
+        ]
+      }
+    },
+    "artifacts": [
+      {
+        "id": "artifact-hl-wf-f-014-html",
+        "type": "prototype",
+        "name": "wireframes.html",
+        "format": "html",
+        "content": "",
+        "storage": {
+          "provider": "s3",
+          "bucket": "aava-sdlc-artifacts",
+          "key": "HarvestLink/wf-hl-design-f014-9d21/wireframes.html",
+          "folder": "HarvestLink/wf-hl-design-f014-9d21",
+          "size_bytes": 29331,
+          "uploaded_at": "2026-12-02T11:40:00Z",
+          "write_mode": "saved",
+          "reason": null,
+          "action": "added",
+          "tabs": [
+            "F-01.1",
+            "F-01.4"
+          ],
+          "source_key": "HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html",
+          "sha256": "ff62c2d254f49d1f2cfb97932b30d2b46bf0d2761b6298bb16b177636c7ee1bd"
+        },
+        "description": "HarvestLink's product prototype after F-01.4's run (F-01.4 tab added; F-01.1 tab unchanged); rendered in examples/artifacts/wireframes-after-F-01.4.html.",
+        "produced_by": "L0-design-ux-wireframe"
+      },
+      {
+        "id": "artifact-hl-wf-f-014-md",
+        "type": "document",
+        "name": "wireframes-F-01.4.md",
+        "format": "markdown",
+        "content": "",
+        "storage": {
+          "provider": "s3",
+          "bucket": "aava-sdlc-artifacts",
+          "key": "HarvestLink/wf-hl-design-f014-9d21/wireframes-F-01.4.md",
+          "folder": "HarvestLink/wf-hl-design-f014-9d21",
+          "size_bytes": 12470,
+          "uploaded_at": "2026-12-02T11:40:00Z",
+          "write_mode": "saved",
+          "reason": null
+        },
+        "description": "Summary for HarvestLink F-01.4; rendered in examples/artifacts/wireframes-F-01.4.md.",
+        "produced_by": "L0-design-ux-wireframe"
+      }
+    ],
+    "execution_summary": "• Feature F-01.4 'Producer-attested allergen declarations' (Jira HL-104). Journeys from confluence:608214471 (Draft).\n• Jira: call 1 read HL-104 → 4 linked issues (HL-123, HL-124, HL-125, HL-126, Relates); call 2 read them → HL-123 T-01.4.1 design (in scope), HL-125 T-01.4.3 frontend (related), HL-124 backend and HL-126 qa ignored.\n• Drawn 3 and stubbed 0 of the 3 screens the journeys define; 1 reused reference frame(s); 5 states drawn; 0 design-system gaps; 1 open items carried or raised.\n• Design system: HarvestLink Design System (SAMPLE) 0.1-sample, from GitHub GGM-Agentic-COE/agent-factory@main kb-L0-design-system-sample; design-system.css pasted verbatim. Templates: GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main '3. design-and-architecture/wireframes/templates' (wireframes-template.md, wireframes-shell-template.html).\n• gate_ready false (the journeys are Draft); all_drawn true.\n• Tab added: tool-L0-wireframe-tab-merger merged the F-01.4 tab into HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html; tabs F-01.1, F-01.4; F-01.1 unchanged.\n• Tab added: tool-L0-wireframe-tab-merger merged the F-01.4 tab into HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html; tabs F-01.1, F-01.4; F-01.1 unchanged.\n• Tools: tool-L0-jira-linked-issue-reader (2 calls), tool-L0-confluence-reader (journeys page), tool-L0-github-reader-using-app, tool-L0-wireframe-tab-merger (1 call), tool-L0-s3-writer (wireframes-F-01.4.md). Not published; the evaluator publishes."
+  }
+}

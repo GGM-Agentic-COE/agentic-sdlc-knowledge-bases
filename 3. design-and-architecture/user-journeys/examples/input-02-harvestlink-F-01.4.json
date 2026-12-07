@@ -1,0 +1,15 @@
+{
+  "_comment": "A later feature. The F-01.1 journeys are uploaded as an earlier feature, so this run REUSES P-01.1-01 Producer and SCR-01.1-01 Sign in instead of defining its own, and mints only 01.4-numbered ids. The feature is read from Jira by its key HL-104 (one tool-L0-jira-linked-issue-reader call); no acceptance criteria are available, so coverage is shown on FR-004 alone.",
+  "workflow_execution_id": "wf-hl-design-f014-9d21",
+  "feature_key": "HL-104",
+  "journey_method_kb_page_id": "P607188205",
+  "template_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
+  "template_branch": "main",
+  "template_folder": "3. design-and-architecture/user-journeys/templates",
+  "uploads": [
+    "HarvestLink-prd.md",
+    "user-journeys-F-01.1.md"
+  ],
+  "vision_output": "<L0-vision-statement-generator-evaluator output for HarvestLink, passed directly>",
+  "target_architecture_output": "<HarvestLink target-architecture 4.2 output, passed directly; experience components only>"
+}

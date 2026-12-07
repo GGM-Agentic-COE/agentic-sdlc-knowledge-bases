@@ -1,0 +1,14 @@
+{
+  "_comment": "Edge case: no feature named. feature_key still shows its placeholder, so it counts as NOT SUPPLIED. This agent maps one feature per run, so it returns INSUFFICIENT_CONTEXT and derives nothing, even though the PRD is uploaded.",
+  "workflow_execution_id": "wf-hl-design-nofeat-0b3e",
+  "feature_key": "{{feature_key}}",
+  "journey_method_kb_page_id": "P607188205",
+  "template_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
+  "template_branch": "main",
+  "template_folder": "3. design-and-architecture/user-journeys/templates",
+  "uploads": [
+    "HarvestLink-prd.md"
+  ],
+  "vision_output": "<L0-vision-statement-generator-evaluator output for HarvestLink, passed directly>",
+  "target_architecture_output": "<HarvestLink target-architecture 4.2 output, passed directly; experience components only>"
+}

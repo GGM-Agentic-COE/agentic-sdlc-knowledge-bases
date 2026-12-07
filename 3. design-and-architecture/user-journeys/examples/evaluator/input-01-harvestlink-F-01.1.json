@@ -1,0 +1,31 @@
+{
+  "_comment": "F-01.1, fixed_and_approved. The S3 copy the evaluator reads is the generator's DRAFT (examples/artifacts/user-journeys-F-01.1-generator-draft.md), which has two defects the generator's self-check missed: the status line omits approval blocker UQ-01.1-04, and SCR-01.1-02's Used by omits J-01.1-02.E1. Both are fixed from the document's own Section 7 and steps; the corrected document published is examples/artifacts/user-journeys-F-01.1.md of the generator.",
+  "generator_output": {
+    "agent_id": "L0-design-user-journey-mapper",
+    "workflow_execution_id": "wf-hl-design-f011-4a7c",
+    "status": "success",
+    "content": {
+      "items": "<the generator's items: L0-design-user-journey-mapper/examples/output-01-harvestlink-F-01.1.json>",
+      "artifacts": [
+        {
+          "name": "user-journeys-F-01.1.md",
+          "content": "",
+          "storage": {
+            "provider": "s3",
+            "key": "HarvestLink/wf-hl-design-f011-4a7c/user-journeys-F-01.1.md",
+            "folder": "HarvestLink/wf-hl-design-f011-4a7c",
+            "write_mode": "saved"
+          }
+        }
+      ]
+    }
+  },
+  "rubric_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
+  "rubric_branch": "main",
+  "journeys_rubric_folder": "3. design-and-architecture/user-journeys/L0-design-user-journey-mapper",
+  "journey_method_kb_page_id": "P607188205",
+  "confluence_space_key": "GGMDEMOS",
+  "uploads": [
+    "HarvestLink-prd.md"
+  ]
+}

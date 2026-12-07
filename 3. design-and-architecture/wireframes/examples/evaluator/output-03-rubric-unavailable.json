@@ -1,0 +1,15 @@
+{
+  "agent_id": "L0-design-ux-wireframe-evaluator",
+  "agent_version": "1.0.0",
+  "execution_id": "exec-hl-wfe-norubric",
+  "workflow_execution_id": "wf-hl-design-f014-9d21",
+  "status": "failed",
+  "failure_reason": "REFERENCE_UNAVAILABLE",
+  "content": {
+    "type": "wireframes",
+    "schema_version": "1.0",
+    "items": {},
+    "artifacts": [],
+    "execution_summary": "• REFERENCE_UNAVAILABLE: no evaluation.md in GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main '3. design-and-architecture/wireframes/L0-design-ux-wireframe'.\n• Read once and retried; both returned no evaluation.md entry.\n• Nothing evaluated, published or linked; the generator's files in S3 are unchanged.\n• Restore the rubric at that path, or upload evaluation.md, and re-run."
+  }
+}

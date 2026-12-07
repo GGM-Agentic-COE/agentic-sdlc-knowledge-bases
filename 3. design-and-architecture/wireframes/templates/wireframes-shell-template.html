@@ -1,0 +1,221 @@
+<!--
+wireframes-shell-template.html — the prototype skeleton for L0-design-ux-wireframe. ONE PROTOTYPE PER PRODUCT,
+wireframes.html, with ONE TAB PER FEATURE. Read with the GitHub reader at every run, next to wireframes-template.md.
+Copy the markup; every {…} is a fill rule, never text to copy. Rules the evaluator checks:
+  - Each run owns ONE tab: its feature's <section class="wf-tab" id="{feature id}">. It adds that tab (first run of
+    the feature) or replaces it (a re-run), adds or keeps its link in the tab bar, and leaves every other tab, the
+    head, the stylesheet and the chrome byte-for-byte as it found them. The first feature's run creates the file.
+  - Tabs are ordered by feature id; the tab bar lists them in the same order.
+  - A tab holds the screens and messages its feature's journeys define (DRAWN, STUB, MESSAGE, MESSAGE STUB blocks).
+    A screen the feature reuses gets a REUSED reference frame (id "ref-{feature id}-{SCR-…}") that links to the real
+    screen in the defining feature's tab; it is never redrawn.
+  - Ids are copied from the journeys verbatim and are feature-scoped (SCR-01.4-01), so they are unique across tabs.
+    A link to any screen in the file works across tabs: the tab holding the target opens.
+  - Tabs need no JavaScript: a tab shows when it is the URL target or contains it (:target, :has(:target)); with no
+    target the first tab shows. Needs a browser with :has() support (all current browsers).
+  - The design system's design-system.css is pasted ONCE, verbatim, where marked. Never regenerate or edit it.
+  - Product screens use ONLY design-system component markup and classes, and ONLY its tokens (var(--…)).
+    A raw colour value outside :root is a defect. Icons use only the design system's icon names.
+  - The prototype chrome (tab bar, tabs, rail, frames, annotation strips, stubs) uses only the .wf- classes below.
+  - No JavaScript, no external requests other than the design system's stated icon source.
+  - Sample data is fictional. No real names, phone numbers or ids.
+  - Every frame carries its annotation strip; every blocked screen gets a stub, never a design.
+  - One <main> for the file; inside a frame the screen's landmarks are <header> and <div>; its title is an <h3>.
+Worked examples (style reference only, never a source of facts), in ../examples/harvestlink/:
+  - wireframes.html: HarvestLink with two tabs. F-01.1 (design task HL-111; three screens drawn, the sign-in method a marked "To be set" placeholder) and F-01.4
+    (design task HL-123; three screens drawn, and a reference frame linking to SCR-01.1-01 Sign in in F-01.1's tab).
+  - wireframes-F-01.1.md, wireframes-F-01.4.md: the per-feature summaries.
+-->
+<!doctype html>
+<html lang="{language code of the product's primary language, else en}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wireframes: {Product}</title>
+<style>
+/* ===== design-system.css — pasted verbatim from the design system KB, version {version} ===== */
+{design-system.css}
+/* ===== end of design-system.css ===== */
+
+/* ===== Prototype chrome — fixed, do not edit ===== */
+:root {
+  --wf-rail-bg: #F4F5F7; --wf-rail-text: #1F2933; --wf-line: #CBD2D9; --wf-note-bg: #FFF8E1;
+  --wf-note-text: #5D4037; --wf-stub-bg: #ECEFF1; --wf-target: #1E88E5; --wf-page-bg: #FAFAFA;
+  --wf-frame-bg: #FFFFFF; --wf-bar-bg: #1F2933; --wf-bar-text: #FFFFFF; --wf-bar-h: 48px;
+}
+body.wf { margin: 0; min-height: 100vh; background: var(--wf-page-bg); font-family: system-ui, sans-serif; }
+.wf-tabbar { position: sticky; top: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; min-height: var(--wf-bar-h); padding: 0 16px; background: var(--wf-bar-bg); color: var(--wf-bar-text); box-sizing: border-box; }
+.wf-tabbar nav { display: flex; flex-wrap: wrap; gap: 4px; }
+.wf-tabbar nav a { color: inherit; font-size: 13px; padding: 6px 10px; border-radius: 6px; text-decoration: none; border: 1px solid transparent; }
+.wf-tabbar nav a:hover, .wf-tabbar nav a:focus { border-color: var(--wf-bar-text); }
+.wf-tabbar__meta { font-size: 12px; opacity: .8; margin-left: auto; }
+.wf-tab { display: none; scroll-margin-top: var(--wf-bar-h); }
+.wf-tab:target, .wf-tab:has(:target) { display: block; }
+body.wf:not(:has(:target)) .wf-tab:first-of-type { display: block; }
+.wf-tab__grid { display: grid; grid-template-columns: 260px 1fr; }
+.wf-tab__title { margin: 0 0 16px; font-size: 18px; font-weight: 600; }
+.wf-tab__body { padding: 24px; min-width: 0; }
+.wf-rail { background: var(--wf-rail-bg); color: var(--wf-rail-text); padding: 16px; position: sticky; top: var(--wf-bar-h); height: calc(100vh - var(--wf-bar-h)); overflow-y: auto; border-right: 1px solid var(--wf-line); box-sizing: border-box; }
+.wf-rail h2 { font-size: 14px; margin: 16px 0 4px; } .wf-rail h3 { font-size: 13px; margin: 8px 0 2px; font-weight: normal; font-style: italic; }
+.wf-rail a { display: block; font-size: 13px; padding: 2px 0; color: inherit; }
+.wf-rail .wf-stub-link::after { content: " (blocked)"; opacity: .6; }
+.wf-rail .wf-reused-link::after { content: " (reused)"; opacity: .6; }
+.wf-scope { font-size: 13px; border: 1px solid var(--wf-line); padding: 12px 16px; margin-bottom: 32px; }
+.wf-scope table { border-collapse: collapse; } .wf-scope td, .wf-scope th { border: 1px solid var(--wf-line); padding: 4px 8px; text-align: left; }
+.wf-screen { margin-bottom: 48px; padding-top: 8px; border-top: 1px solid var(--wf-line); scroll-margin-top: var(--wf-bar-h); }
+.wf-screen:target { outline: 3px solid var(--wf-target); outline-offset: 8px; }
+.wf-note { background: var(--wf-note-bg); color: var(--wf-note-text); font: 12px/1.4 monospace; padding: 6px 10px; margin: 8px 0 16px; }
+.wf-states { display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.wf-state { margin: 0; }
+.wf-state figcaption { font: 12px monospace; margin-top: 6px; }
+.wf-frame { border: 1px solid var(--wf-line); overflow: hidden; background: var(--wf-frame-bg); box-sizing: border-box; }
+.wf-frame--mobile { width: 360px; min-height: 720px; border-radius: 24px; display: flex; flex-direction: column; }
+.wf-frame--web { width: 1024px; min-height: 560px; display: flex; flex-direction: column; }
+.wf-frame--mobile > *, .wf-frame--web > * { flex: 1; }
+.wf-frame--console { width: 1280px; min-height: 720px; }
+.wf-frame--message { width: 360px; padding: 12px; border-radius: 12px; }
+.wf-stub, .wf-reused { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 24px; }
+.wf-stub > *, .wf-reused > * { flex: none; }
+.wf-stub { background: var(--wf-stub-bg); }
+.wf-reused { background: var(--wf-page-bg); border-style: dashed; }
+.wf-gap { border: 2px dashed var(--wf-note-text); padding: 12px; font: 12px monospace; color: var(--wf-note-text); }
+@media (max-width: 900px) { .wf-tab__grid { grid-template-columns: 1fr; } .wf-rail { position: static; height: auto; } }
+</style>
+</head>
+<body class="wf">
+
+{Icon source from the design system, pasted once here when it is an inline SVG sprite (<svg width="0" height="0"
+ style="position:absolute" aria-hidden="true"> with one <symbol id="icon-…"> per icon). Icons are then used as
+ <svg class="{design system icon class}"><use href="#icon-{name}"/></svg>. A CDN icon font goes in <head> instead.}
+
+<header class="wf-tabbar">
+  <strong>{Product} · Wireframes</strong>
+  <nav aria-label="Features">
+    {One link per tab, in feature id order:}
+    <a href="#{feature id}">{feature id} · {feature title}</a>
+  </nav>
+  <span class="wf-tabbar__meta">Draft · {design system name} {version}</span>
+</header>
+
+<main>
+
+  {One TAB per feature drawn so far, in feature id order. This run writes only its own:}
+  <section class="wf-tab" id="{feature id}" aria-label="{feature id} {feature title}">
+    <div class="wf-tab__grid">
+
+      <nav class="wf-rail" aria-label="{feature id} screens">
+        <strong>{feature id}</strong>
+        <p>{feature title}</p>
+        {Repeat per persona of the feature's journeys (defined or reused):}
+        <h2>{P-…} {Persona role}</h2>
+          {Repeat per journey of that persona:}
+          <h3>{J-…} {Journey title}</h3>
+            {Repeat per screen or message the journey reaches, in the order it first reaches it:}
+            <a href="#{SCR-… | MSG-… | ref-{feature id}-SCR-…}" class="{wf-stub-link when Stub, wf-reused-link when Reused, else omit the attribute}">{SCR-… | MSG-…} {Name}</a>
+      </nav>
+
+      <div class="wf-tab__body">
+        <p class="wf-tab__title">{feature id} · {feature title}</p>
+
+        <section class="wf-scope" aria-label="Scope of {feature id}">
+          <strong>Scope · {feature id} {feature title}</strong>
+          <table>
+            <tr><th>Jira key</th><th>Task</th><th>Screens</th><th>Outcome</th></tr>
+            {One row per design task of the feature, as in Section 2 of wireframes-{feature id}.md:}
+            <tr><td>{Jira key} · {T- id}</td><td>{task title}</td><td>{SCR-/MSG- ids}</td><td>{Drawn | Stubbed | Finding}</td></tr>
+          </table>
+          <p>{"Related frontend task(s): {keys}." when any. "Reused, drawn in their own feature's tab: {SCR ids and features}." when any.}</p>
+        </section>
+
+        {Then one section per screen the feature defines, in inventory order, using the DRAWN or the STUB block; one
+         per message, using the MESSAGE or the MESSAGE STUB block; then one REUSED block per reused screen or message.}
+
+        <!-- DRAWN screen -->
+        <section class="wf-screen" id="{SCR-…}" aria-labelledby="{SCR-…}-h">
+          <h2 id="{SCR-…}-h">{SCR-…} {Screen name}</h2>
+          <p class="wf-note">{SCR-…} · {Jira keys, joined by ", "} · Steps {the inventory row's Used by ids} · {FR ids} · {F- ids} · Release {MVP | Phase n} · {channel}</p>
+          <div class="wf-states">
+            {Repeat per state in the inventory row, in the order listed:}
+            <figure class="wf-state">
+              <div class="wf-frame wf-frame--{mobile | web | console, from the screen's channel}">
+                <div class="{design system screen class}">
+                  <header class="{design system app bar}">
+                    {Back link to the screen the user came from, when there is one: <a href="#{SCR-…}" aria-label="Back to {name}">…icon…</a>}
+                    <h3 class="{design system app bar title}">{screen title, with fictional sample data}</h3>
+                  </header>
+                  <div class="{design system content class}">
+                    {The screen in this state, built only from design-system component markup and tokens.
+                     The first state: every Data shown field and every Action of the inventory row.
+                     loading: the design system's skeleton pattern; actions shown disabled (aria-disabled="true").
+                     empty: the design system's empty-state pattern, saying what will appear here.
+                     error: the field or banner error pattern, with a message saying how to recover.
+                     success: the success banner and the next action.
+                     offline / no-permission: the warning banner, then what the user can still do.
+                     An action leading to another touchpoint: <a href="#{SCR-… | MSG-…}">{verb}</a>; it may be in
+                     another feature's tab when that tab exists. A screen of a feature with no tab yet: plain text,
+                     <span aria-disabled="true" title="Drawn in {feature id}">{verb}</span>.
+                     A "To be set" value or behaviour: the design system's placeholder, reading "To be set (UQ-…): {what}".
+                     A need the design system does not cover: <div class="wf-gap">DSG-… · {need} — {why no component fits}</div>
+                     Every input has a <label for>; every icon-only link has an aria-label; decorative icons are aria-hidden.}
+                  </div>
+                </div>
+              </div>
+              <figcaption>{state name}</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- STUB screen (blocked) -->
+        <section class="wf-screen" id="{SCR-…}" aria-labelledby="{SCR-…}-h">
+          <h2 id="{SCR-…}-h">{SCR-…} {Screen name}</h2>
+          <p class="wf-note">{SCR-…} · {Jira keys} · Steps {ids} · {FR ids} · {F- ids} · Release {release} · STUB</p>
+          <div class="wf-frame wf-frame--{channel, or the product's main frame when the channel is To be decided} wf-stub">
+            <p><strong>{Screen name}</strong></p>
+            <p>{Purpose, from the inventory row}</p>
+            <p>Blocked by {UQ-…}: {the open question in one clause}</p>
+            <p>{Keeps navigation unbroken: "Continues to: <a href="#{SCR-…}">{SCR-…} {name}</a>" for each touchpoint the
+                journeys reach next, and "Back to: <a href="#{SCR-…}">{SCR-…} {name}</a>" for the one before}</p>
+          </div>
+        </section>
+
+        <!-- MESSAGE -->
+        <section class="wf-screen" id="{MSG-…}" aria-labelledby="{MSG-…}-h">
+          <h2 id="{MSG-…}-h">{MSG-…} {Message name}</h2>
+          <p class="wf-note">{MSG-…} · {channel: push | SMS | email} · Trigger: {trigger} · Steps {ids} · {FR ids} · {Jira keys}</p>
+          <div class="wf-frame wf-frame--message">
+            {The message as the design system's notification, SMS or email pattern, containing every Must include item,
+             with fictional sample values. A tap target leading to a screen is <a href="#{SCR-…}">…</a>.}
+          </div>
+        </section>
+
+        <!-- REUSED screen or message (defined and drawn in an earlier feature's tab) -->
+        <section class="wf-screen" id="ref-{feature id}-{SCR-…}" aria-labelledby="ref-{feature id}-{SCR-…}-h">
+          <h2 id="ref-{feature id}-{SCR-…}-h">{SCR-…} {Screen name}</h2>
+          <p class="wf-note">{SCR-…} · Reused from {defining feature id} · Used here by {this feature's step and path ids} · REUSED</p>
+          <div class="wf-frame wf-frame--{channel} wf-reused">
+            <p><strong>{Screen name}</strong></p>
+            <p>Defined and drawn in {defining feature id}: <a href="#{SCR-…}">open {SCR-…} {Screen name}</a></p>
+            <p>{Keeps navigation unbroken: "Continues to: <a href="#{SCR-…}">{SCR-…} {name}</a>" for each of this feature's
+                touchpoints the journeys reach next}</p>
+          </div>
+        </section>
+
+        <!-- MESSAGE STUB (channel or content blocked) -->
+        <section class="wf-screen" id="{MSG-…}" aria-labelledby="{MSG-…}-h">
+          <h2 id="{MSG-…}-h">{MSG-…} {Message name}</h2>
+          <p class="wf-note">{MSG-…} · channel To be decided · Trigger: {trigger} · Steps {ids} · {FR ids} · STUB</p>
+          <div class="wf-frame wf-frame--message wf-stub">
+            <p><strong>{Message name}</strong></p>
+            <p>Must include: {the Must include items}</p>
+            <p>Blocked by {UQ-…}: {the open question in one clause}</p>
+            <p>Back to: <a href="#{SCR-…}">{SCR-…} {name}</a></p>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

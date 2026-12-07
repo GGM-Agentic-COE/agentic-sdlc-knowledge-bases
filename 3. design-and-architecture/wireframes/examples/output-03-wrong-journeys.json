@@ -1,0 +1,15 @@
+{
+  "agent_id": "L0-design-ux-wireframe",
+  "agent_version": "1.0.0",
+  "execution_id": "exec-hl-wf-wrong-journeys",
+  "workflow_execution_id": "wf-hl-design-f014-bad-77e2",
+  "status": "failed",
+  "failure_reason": "INSUFFICIENT_CONTEXT",
+  "content": {
+    "type": "wireframes",
+    "schema_version": "1.0",
+    "items": {},
+    "artifacts": [],
+    "execution_summary": "• INSUFFICIENT_CONTEXT: feature_key 'F-01.4', but the supplied journeys (upload user-journeys-F-01.1.md) are for F-01.1. This agent draws only the screens the feature's own journeys define.\n• No tool was called; nothing was drawn or saved.\n• Supply the F-01.4 user journeys (journeys_output, an upload of user-journeys-F-01.4.md, or journeys_page_id) and re-run. If they do not exist yet, run L0-design-user-journey-mapper for F-01.4 first."
+  }
+}

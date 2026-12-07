@@ -1,0 +1,453 @@
+{
+  "agent_id": "L0-design-user-journey-mapper-evaluator",
+  "agent_version": "1.0.0",
+  "execution_id": "exec-hl-uje-f-014",
+  "workflow_execution_id": "wf-hl-design-f014-9d21",
+  "status": "success",
+  "failure_reason": null,
+  "content": {
+    "type": "user_journeys",
+    "schema_version": "2.0",
+    "items": {
+      "document_control": {
+        "document": "user-journeys",
+        "status": "DRAFT",
+        "product": "HarvestLink",
+        "feature": {
+          "feature_id": "F-01.4",
+          "title": "Producer-attested allergen declarations",
+          "jira_key": "HL-104",
+          "parent_epic_id": "EP-01",
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "resolved_from": [
+            "R4"
+          ],
+          "acceptance_criteria_ids": []
+        },
+        "prd_status_read": "Draft",
+        "prd_source": "upload:HarvestLink-prd.md",
+        "feature_source": "jira:HL-104",
+        "prior_features_read": [
+          {
+            "feature_id": "F-01.1",
+            "source": "upload:user-journeys-F-01.1.md"
+          }
+        ],
+        "vision_source": "direct",
+        "target_source": "direct",
+        "user_context_source": "none",
+        "no_ui_feature": false,
+        "gate_ready": false,
+        "wireframe_ready": true,
+        "blocked_screens": []
+      },
+      "personas": [],
+      "referenced_personas": [
+        {
+          "persona_id": "P-01.1-01",
+          "name": "Producer",
+          "defined_in": "F-01.1"
+        }
+      ],
+      "journeys": [
+        {
+          "journey_id": "J-01.4-01",
+          "title": "Declare allergens for a product",
+          "persona_id": "P-01.1-01",
+          "trigger": "A product needs an allergen declaration",
+          "outcome": "Declaration finalised with the producer's attestation",
+          "channels": [
+            "Producer web app"
+          ],
+          "preconditions": [
+            "the producer's attestation is recorded (`J-01.1-01`, F-01.1)."
+          ],
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "mvp": "yes",
+          "moment_of_truth": "J-01.4-01.S5",
+          "hands_off_to": []
+        }
+      ],
+      "steps": [
+        {
+          "step_id": "J-01.4-01.S1",
+          "journey_id": "J-01.4-01",
+          "stage": "trigger",
+          "user_action": "Signs in",
+          "system_response": "Verifies the producer's identity",
+          "touchpoint_ref": "SCR-01.1-01",
+          "off_product_act": null,
+          "requirement_refs": [],
+          "acceptance_criteria_refs": [],
+          "emotion": 3,
+          "pain_point": null,
+          "opportunity": "Reuse the sign-in every producer already knows",
+          "open_item_refs": []
+        },
+        {
+          "step_id": "J-01.4-01.S2",
+          "journey_id": "J-01.4-01",
+          "stage": "orient",
+          "user_action": "Opens allergen declarations",
+          "system_response": "Lists each declaration as pending or finalised",
+          "touchpoint_ref": "SCR-01.4-01",
+          "off_product_act": null,
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "emotion": 3,
+          "pain_point": null,
+          "opportunity": "Pending and finalised must never look alike",
+          "open_item_refs": []
+        },
+        {
+          "step_id": "J-01.4-01.S3",
+          "journey_id": "J-01.4-01",
+          "stage": "act",
+          "user_action": "Starts a declaration for a product",
+          "system_response": "Shows the declaration form",
+          "touchpoint_ref": "SCR-01.4-02",
+          "off_product_act": null,
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "emotion": 2,
+          "pain_point": "Allergen liability rests with the producer",
+          "opportunity": null,
+          "open_item_refs": []
+        },
+        {
+          "step_id": "J-01.4-01.S4",
+          "journey_id": "J-01.4-01",
+          "stage": "act",
+          "user_action": "Enters the product's allergens",
+          "system_response": "Holds the declaration as pending",
+          "touchpoint_ref": "SCR-01.4-02",
+          "off_product_act": null,
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "emotion": 3,
+          "pain_point": null,
+          "opportunity": "Fields follow the labelling baseline: To be set (`UQ-01.4-01`)",
+          "open_item_refs": [
+            "UQ-01.4-01"
+          ]
+        },
+        {
+          "step_id": "J-01.4-01.S5",
+          "journey_id": "J-01.4-01",
+          "stage": "act",
+          "user_action": "Attests and signs off the declaration",
+          "system_response": "Finalises the declaration against the producer's identity",
+          "touchpoint_ref": "SCR-01.4-02",
+          "off_product_act": null,
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "emotion": 3,
+          "pain_point": null,
+          "opportunity": "Signing must read as a legal act",
+          "open_item_refs": []
+        },
+        {
+          "step_id": "J-01.4-01.S6",
+          "journey_id": "J-01.4-01",
+          "stage": "confirm",
+          "user_action": "Sees the declaration finalised",
+          "system_response": "Shows the declaration, its finalised state, who attested and when",
+          "touchpoint_ref": "SCR-01.4-03",
+          "off_product_act": null,
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "emotion": 4,
+          "pain_point": null,
+          "opportunity": "Make the finalised state unmistakable",
+          "open_item_refs": []
+        }
+      ],
+      "paths": [
+        {
+          "path_id": "J-01.4-01.A1",
+          "journey_id": "J-01.4-01",
+          "kind": "alternate",
+          "branches_from": "J-01.4-01.S4",
+          "condition": "The producer leaves before attesting",
+          "handling": "The declaration stays pending",
+          "touchpoint_ref": "SCR-01.4-01",
+          "also_touches": [],
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "open_item_ref": null
+        },
+        {
+          "path_id": "J-01.4-01.A2",
+          "journey_id": "J-01.4-01",
+          "kind": "alternate",
+          "branches_from": "J-01.4-01.S6",
+          "condition": "A finalised declaration needs to change",
+          "handling": "To be decided (`UQ-01.4-01`)",
+          "touchpoint_ref": null,
+          "also_touches": [],
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "open_item_ref": "UQ-01.4-01"
+        },
+        {
+          "path_id": "J-01.4-01.E1",
+          "journey_id": "J-01.4-01",
+          "kind": "error",
+          "branches_from": "J-01.4-01.S5",
+          "condition": "The sign-off cannot be recorded",
+          "handling": "Shows that the declaration is not finalised and offers to try again",
+          "touchpoint_ref": "SCR-01.4-02",
+          "also_touches": [],
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "open_item_ref": null
+        }
+      ],
+      "screens": [
+        {
+          "screen_id": "SCR-01.4-01",
+          "name": "Allergen declarations",
+          "channels": [
+            "Producer web app"
+          ],
+          "persona_ids": [
+            "P-01.1-01"
+          ],
+          "purpose": "List the producer's declarations and their state",
+          "data_shown": [
+            "Each declaration's product",
+            "pending or finalised state"
+          ],
+          "actions": [
+            "Open a declaration",
+            "Start a declaration"
+          ],
+          "states": [
+            "default",
+            "empty"
+          ],
+          "used_by": [
+            "J-01.4-01.S2",
+            "J-01.4-01.A1"
+          ],
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "release": "MVP",
+          "blocked_by": null
+        },
+        {
+          "screen_id": "SCR-01.4-02",
+          "name": "Allergen declaration",
+          "channels": [
+            "Producer web app"
+          ],
+          "persona_ids": [
+            "P-01.1-01"
+          ],
+          "purpose": "Enter, attest and sign off one declaration",
+          "data_shown": [
+            "Product",
+            "declared allergens: To be set (`UQ-01.4-01`)",
+            "pending or finalised state",
+            "what the producer attests"
+          ],
+          "actions": [
+            "Save as pending",
+            "Attest and sign off"
+          ],
+          "states": [
+            "default",
+            "error"
+          ],
+          "used_by": [
+            "J-01.4-01.S3",
+            "J-01.4-01.S4",
+            "J-01.4-01.S5",
+            "J-01.4-01.E1"
+          ],
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "release": "MVP",
+          "blocked_by": null
+        },
+        {
+          "screen_id": "SCR-01.4-03",
+          "name": "Declaration finalised",
+          "channels": [
+            "Producer web app"
+          ],
+          "persona_ids": [
+            "P-01.1-01"
+          ],
+          "purpose": "Confirm the declaration is finalised",
+          "data_shown": [
+            "Product",
+            "finalised state",
+            "who attested",
+            "date and time"
+          ],
+          "actions": [
+            "Back to declarations"
+          ],
+          "states": [
+            "success"
+          ],
+          "used_by": [
+            "J-01.4-01.S6"
+          ],
+          "requirement_refs": [
+            "FR-004"
+          ],
+          "acceptance_criteria_refs": [],
+          "release": "MVP",
+          "blocked_by": null
+        }
+      ],
+      "messages": [],
+      "referenced_touchpoints": [
+        {
+          "touchpoint_id": "SCR-01.1-01",
+          "name": "Sign in",
+          "defined_in": "F-01.1",
+          "used_by": [
+            "J-01.4-01.S1"
+          ],
+          "note": "Used as defined; its sign-in method is open in `F-01.1` (`UQ-01.1-01`)",
+          "open_item_ref": null
+        }
+      ],
+      "coverage": [
+        {
+          "requirement_id": "FR-004",
+          "title": "Producer-attested allergen declaration workflow",
+          "status": "covered",
+          "step_refs": [
+            "J-01.4-01.S2",
+            "J-01.4-01.S3",
+            "J-01.4-01.S4",
+            "J-01.4-01.S5",
+            "J-01.4-01.S6"
+          ],
+          "touchpoint_refs": [
+            "SCR-01.4-01",
+            "SCR-01.4-02",
+            "SCR-01.4-03"
+          ],
+          "reason": null,
+          "open_item_ref": null
+        }
+      ],
+      "acceptance_coverage": [],
+      "open_items": [
+        {
+          "id": "UQ-01.4-01",
+          "question": "Which allergen fields does a declaration hold under the labelling baseline, and can a finalised declaration be changed?",
+          "raised_by": [
+            "SCR-01.4-02",
+            "J-01.4-01.S4",
+            "J-01.4-01.A2"
+          ],
+          "owner": "Compliance",
+          "resolved_when": "The field list and the change rule are set",
+          "blocks": "approval",
+          "blocked_touchpoints": []
+        }
+      ],
+      "assumptions": [],
+      "self_check": {
+        "content_boundary": "pass",
+        "completeness": "pass",
+        "grounding": "pass",
+        "style": "pass",
+        "quality_findings": [
+          "The PRD has no approval recorded, so gate_ready is false."
+        ]
+      },
+      "evaluation": {
+        "run_mode": "workflow",
+        "rubric_source": "github",
+        "document_source": "s3:HarvestLink/wf-hl-design-f014-9d21/user-journeys-F-01.4.md",
+        "chunks_published": 2,
+        "scores": {
+          "faithfulness": 0.96,
+          "hallucination": 0.02,
+          "consistency": 0.97,
+          "relevance": 0.93,
+          "reasoning_quality": 0.9,
+          "citation_completeness": 0.97,
+          "traceability_completeness": 1.0,
+          "readability": 0.9
+        },
+        "overall_score": 9.5,
+        "findings": [],
+        "fixes_applied": [],
+        "coverage_check": {
+          "frs_resolved": [
+            "FR-004"
+          ],
+          "missing_frs": [],
+          "extra_frs": [],
+          "out_of_scope_refs": [],
+          "acs_in_feature": [],
+          "missing_acs": [],
+          "extra_acs": [],
+          "undefined_touchpoints": [],
+          "unused_touchpoints": [],
+          "used_by_mismatches": [],
+          "reuse_errors": [],
+          "unlisted_foreign_ids": [],
+          "duplicate_screens": [],
+          "id_errors": [],
+          "undefined_open_items": [],
+          "status_line_errors": [],
+          "checks_not_performed": []
+        },
+        "final_decision": "approved"
+      }
+    },
+    "artifacts": [
+      {
+        "id": "artifact-hl-uje-f-014",
+        "type": "document",
+        "name": "HarvestLink-user-journeys-F-01.4",
+        "format": "confluence_storage",
+        "content": "",
+        "storage": {
+          "provider": "confluence",
+          "space_key": "GGMDEMOS",
+          "page_id": "608214471",
+          "title": "HarvestLink-user-journeys-F-01.4",
+          "version": "2",
+          "location": "https://example.atlassian.net/wiki/spaces/GGMDEMOS/pages/608214471/HarvestLink-user-journeys-F-01.4",
+          "write_mode": "created"
+        },
+        "produced_by": "L0-design-user-journey-mapper-evaluator"
+      }
+    ],
+    "execution_summary": "• overall_score 9.5, approved.\n• FRs FR-004 resolved by position; 6.1 complete. Acceptance criteria not available (feature read from Jira HL-104; customfield_10240 is not returned): 6.2 is the not-available line and the document cites no AC id.\n• Reuse of P-01.1-01 and SCR-01.1-01 verified against the F-01.1 page (608214470).\n• Feature read from Jira: one tool-L0-jira-linked-issue-reader call for HL-104 (the key in the generator's document_control).\n• Rubric read from GitHub; method KB page 607188205 read.\n• Published 'HarvestLink-user-journeys-F-01.4' (page 608214471) in 2 chunks to space GGMDEMOS."
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "agent_id": "L0-design-ux-wireframe-evaluator",
+  "agent_version": "1.0.0",
+  "execution_id": "exec-hl-wfe-f-011",
+  "workflow_execution_id": "wf-hl-design-f011-4a7c",
+  "status": "success",
+  "failure_reason": null,
+  "content": {
+    "type": "wireframes",
+    "schema_version": "1.0",
+    "items": {
+      "document_control": {
+        "document": "wireframes",
+        "status": "DRAFT",
+        "product": "HarvestLink",
+        "feature": {
+          "feature_id": "F-01.1",
+          "title": "Facilitation-only role attestation",
+          "jira_key": "HL-101"
+        },
+        "journeys_source": "upload:user-journeys-F-01.1.md",
+        "journeys_status_read": "Draft",
+        "tasks_source": "direct",
+        "design_system": {
+          "name": "HarvestLink Design System (SAMPLE)",
+          "version": "0.1-sample",
+          "source": "github:GGM-Agentic-COE/agent-factory@main/greenfield-sdlc/greenfield-sdlc-kbs/usecase-specific-kbs/Harvestlink/kb-L0-design-system-sample/content"
+        },
+        "prototype": {
+          "file": "wireframes.html",
+          "tab": "F-01.1",
+          "action": "created",
+          "source_key": null,
+          "tabs": [
+            "F-01.1"
+          ]
+        },
+        "no_ui_feature": false,
+        "gate_ready": false,
+        "all_drawn": true
+      },
+      "tasks_in_scope": [
+        {
+          "jira_key": "HL-111",
+          "task_id": "T-01.1.1",
+          "title": "Wireframes for sign-in and role attestation",
+          "screen_refs": [
+            "SCR-01.1-01",
+            "SCR-01.1-02",
+            "SCR-01.1-03"
+          ],
+          "outcome": "drawn"
+        }
+      ],
+      "related_frontend_tasks": [
+        {
+          "jira_key": "HL-113",
+          "task_id": "T-01.1.3",
+          "title": "Role attestation screens",
+          "screen_refs": [
+            "SCR-01.1-01",
+            "SCR-01.1-02",
+            "SCR-01.1-03"
+          ]
+        }
+      ],
+      "screens_rendered": [
+        {
+          "screen_id": "SCR-01.1-01",
+          "kind": "screen",
+          "status": "drawn",
+          "frame": "web",
+          "states_rendered": [
+            "default",
+            "error"
+          ],
+          "components": [
+            "CMP-02",
+            "CMP-05",
+            "CMP-12",
+            "CMP-13"
+          ],
+          "nav_links": [
+            {
+              "action": "Sign in",
+              "target": "SCR-01.1-02"
+            }
+          ],
+          "jira_keys": [
+            "HL-111",
+            "HL-113"
+          ],
+          "blocked_by": null
+        },
+        {
+          "screen_id": "SCR-01.1-02",
+          "kind": "screen",
+          "status": "drawn",
+          "frame": "web",
+          "states_rendered": [
+            "default",
+            "error"
+          ],
+          "components": [
+            "CMP-02",
+            "CMP-03",
+            "CMP-04",
+            "CMP-05",
+            "CMP-13"
+          ],
+          "nav_links": [
+            {
+              "action": "Attest",
+              "target": "SCR-01.1-03"
+            }
+          ],
+          "jira_keys": [
+            "HL-111",
+            "HL-113"
+          ],
+          "blocked_by": null
+        },
+        {
+          "screen_id": "SCR-01.1-03",
+          "kind": "screen",
+          "status": "drawn",
+          "frame": "web",
+          "states_rendered": [
+            "success"
+          ],
+          "components": [
+            "CMP-02",
+            "CMP-03",
+            "CMP-04",
+            "CMP-05",
+            "CMP-13"
+          ],
+          "nav_links": [
+            {
+              "action": "Continue",
+              "target": "Text: Continue (F-01.4)"
+            }
+          ],
+          "jira_keys": [
+            "HL-111",
+            "HL-113"
+          ],
+          "blocked_by": null
+        }
+      ],
+      "reused_frames": [],
+      "ds_gaps": [],
+      "open_items": [
+        {
+          "id": "UQ-01.1-01",
+          "item": "Sign-in method",
+          "owner": "Solution Architect",
+          "resolved_when": "The sign-in method is decided",
+          "blocks": "none",
+          "blocked_screens": []
+        },
+        {
+          "id": "UQ-01.1-02",
+          "item": "The distributors' channel for these screens",
+          "owner": "Product Owner",
+          "resolved_when": "A distributor channel is named",
+          "blocks": "none",
+          "blocked_screens": []
+        },
+        {
+          "id": "UQ-01.1-03",
+          "item": "What follows when a user declines to attest",
+          "owner": "Product Owner",
+          "resolved_when": "The decline outcome is set",
+          "blocks": "none",
+          "blocked_screens": []
+        },
+        {
+          "id": "WQ-01.1-01",
+          "item": "Where does Continue on `SCR-01.1-03` lead? The F-01.1 journeys end there; allergen declarations is one of several next features",
+          "owner": "UX Lead",
+          "resolved_when": "The journeys name a landing screen after onboarding",
+          "blocks": "none",
+          "blocked_screens": []
+        }
+      ],
+      "decisions": [
+        {
+          "id": "WD-01.1-01",
+          "decision": "Every screen is drawn in a 1024 px web frame",
+          "basis": "The channel is a web app; device is not stated",
+          "status": "requires_validation"
+        },
+        {
+          "id": "WD-01.1-02",
+          "decision": "Shared producer and distributor screens are drawn once, in the Producer web app frame",
+          "basis": "`AS-01.1-01` in the journeys; the distributor channel is open (`UQ-01.1-02`)",
+          "status": "drawn"
+        },
+        {
+          "id": "WD-01.1-03",
+          "decision": "Continue on `SCR-01.1-03` is drawn as the way into allergen declarations, which F-01.4 draws",
+          "basis": "Hand-off `J-01.1-01.S4` → `J-01.4-01` in the F-01.4 journeys",
+          "status": "requires_validation"
+        },
+        {
+          "id": "WD-01.1-04",
+          "decision": "Decline on `SCR-01.1-02` is drawn with no destination and marked \"To be decided (`UQ-01.1-03`)\"",
+          "basis": "`J-01.1-01.A1`",
+          "status": "drawn"
+        }
+      ],
+      "inventory_check": {
+        "defined": 3,
+        "drawn": 3,
+        "stubbed": 0,
+        "reused": 0
+      },
+      "self_check": {
+        "fidelity": "pass",
+        "design_system": "pass",
+        "navigation": "pass",
+        "accessibility": "pass",
+        "grounding": "pass",
+        "summary": "pass",
+        "quality_findings": [
+          "The journeys are Draft, so gate_ready is false."
+        ]
+      },
+      "evaluation": {
+        "run_mode": "workflow",
+        "rubric_source": "github",
+        "files_source": {
+          "html": "s3:HarvestLink/wf-hl-design-f011-4a7c/wireframes.html",
+          "md": "s3:HarvestLink/wf-hl-design-f011-4a7c/wireframes-F-01.1.md"
+        },
+        "chunks_published": 2,
+        "scores": {
+          "faithfulness": 0.97,
+          "hallucination": 0.02,
+          "consistency": 0.86,
+          "relevance": 0.9,
+          "design_system_conformance": 1.0,
+          "navigation_integrity": 1.0,
+          "accessibility": 0.95,
+          "readability": 0.9
+        },
+        "overall_score": 9.3,
+        "findings": [
+          {
+            "id": "FND-01",
+            "check": "Summary: strips carry design and frontend task keys",
+            "detail": "SCR-01.1-01 strip lacks frontend task HL-113"
+          },
+          {
+            "id": "FND-02",
+            "check": "Summary: Section 5 lists components each screen uses",
+            "detail": "SCR-01.1-03 row omits CMP-03 Card, used on the frame"
+          }
+        ],
+        "fixes_applied": [
+          {
+            "id": "FIX-01",
+            "finding_id": "FND-01",
+            "file": "html",
+            "description": "Added HL-113 to SCR-01.1-01 annotation strip",
+            "before": "SCR-01.1-01 · HL-111 ·",
+            "after": "SCR-01.1-01 · HL-111, HL-113 ·"
+          },
+          {
+            "id": "FIX-02",
+            "finding_id": "FND-02",
+            "file": "md",
+            "description": "Added CMP-03 Card to SCR-01.1-03 components",
+            "before": "`CMP-13` Top navigation, `CMP-02` Banner, `CMP-04` …",
+            "after": "`CMP-13` Top navigation, `CMP-02` Banner, `CMP-03` Card, `CMP-04` …"
+          }
+        ],
+        "coverage_check": {
+          "defined_in_journeys": [
+            "SCR-01.1-01",
+            "SCR-01.1-02",
+            "SCR-01.1-03"
+          ],
+          "sections_in_prototype": [
+            "SCR-01.1-01",
+            "SCR-01.1-02",
+            "SCR-01.1-03"
+          ],
+          "missing_sections": [],
+          "extra_sections": [],
+          "stub_mismatches": [],
+          "reused_mismatches": [],
+          "state_mismatches": [],
+          "content_gaps": [],
+          "filled_placeholders": [],
+          "css_altered": false,
+          "unknown_classes": [],
+          "raw_colours": [],
+          "unknown_icons": [],
+          "gap_mismatches": [],
+          "broken_links": [],
+          "missing_links": [],
+          "a11y_errors": [],
+          "design_tasks_in_jira": [
+            "HL-111"
+          ],
+          "missing_tasks": [],
+          "extra_tasks": [],
+          "strip_key_mismatches": [
+            "SCR-01.1-01: ['HL-111'] vs ['HL-111', 'HL-113']"
+          ],
+          "component_mismatches": [
+            "SCR-01.1-03: summary ['CMP-02', 'CMP-04', 'CMP-05', 'CMP-13'] vs prototype ['CMP-02', 'CMP-03', 'CMP-04', 'CMP-05', 'CMP-13']"
+          ],
+          "id_errors": [],
+          "checks_not_performed": [],
+          "other_tabs_changed": [],
+          "head_changed": false
+        },
+        "jira_links": [
+          {
+            "jira_key": "HL-111",
+            "role": "design",
+            "outcome": "embedded",
+            "detail": "Jira issue macro in Section 2 of the published page"
+          },
+          {
+            "jira_key": "HL-113",
+            "role": "frontend",
+            "outcome": "embedded",
+            "detail": "Jira issue macro in Section 2 of the published page"
+          }
+        ],
+        "final_decision": "fixed_and_approved"
+      }
+    },
+    "artifacts": [
+      {
+        "id": "artifact-hl-wfe-f-011",
+        "type": "document",
+        "name": "HarvestLink-wireframes-F-01.1",
+        "format": "confluence_storage",
+        "content": "",
+        "storage": {
+          "provider": "confluence",
+          "space_key": "GGMDEMOS",
+          "page_id": "608301122",
+          "title": "HarvestLink-wireframes-F-01.1",
+          "version": "2",
+          "location": "https://example.atlassian.net/wiki/spaces/GGMDEMOS/pages/608301122/HarvestLink-wireframes-F-01.1",
+          "write_mode": "created"
+        },
+        "produced_by": "L0-design-ux-wireframe-evaluator"
+      },
+      {
+        "id": "artifact-hl-wfe-f-011-html",
+        "type": "prototype",
+        "name": "wireframes-evaluated.html",
+        "format": "html",
+        "content": "",
+        "storage": {
+          "provider": "s3",
+          "key": "HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html",
+          "tabs": [
+            "F-01.1"
+          ],
+          "write_mode": "saved"
+        },
+        "produced_by": "L0-design-ux-wireframe-evaluator"
+      }
+    ],
+    "execution_summary": "• overall_score 9.3, fixed_and_approved.\n• FND-01: SCR-01.1-01 strip lacks frontend task HL-113; fixed in html (FIX-01).\n• FND-02: SCR-01.1-03 row omits CMP-03 Card, used on the frame; fixed in md (FIX-02).\n• Sections match the journeys: SCR-01.1-01, SCR-01.1-02, SCR-01.1-03.\n• Design tasks in Jira: HL-111; Section 2 agrees.\n• Prototype of record: HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html (tab corrected via tab merger; draft kept).\n• Published 'HarvestLink-wireframes-F-01.1' (page 608301122) in 2 chunks to space GGMDEMOS.\n• HL-111, HL-113 embedded as Jira issue macros; Confluence links the page."
+  }
+}
