@@ -24,7 +24,7 @@
 - [ ] With no Jira key or no design task, every screen the feature defines is drawn, and the summary says so
 
 **Design system (BLOCKING)**
-- [ ] `design-system.css` is pasted once, unchanged; the shell’s `.wf-` chrome is unchanged
+- [ ] The tab holds no style, script or raw colour; the page stylesheet and chrome are unchanged (built by the tab merger, checked by its read)
 - [ ] Screens use only the design system’s component classes and tokens; no raw colour value outside `:root`; no invented class or icon
 - [ ] Every need the design system does not cover is a marked `DSG-` placeholder with a row in Section 6
 

@@ -373,6 +373,6 @@
         "produced_by": "L0-design-ux-wireframe-evaluator"
       }
     ],
-    "execution_summary": "• overall_score 9.6, approved.\n• Sections match the journeys: SCR-01.4-01, SCR-01.4-02, SCR-01.4-03, SCR-01.1-01.\n• Design tasks in Jira: HL-123; Section 2 agrees.\n• Prototype of record: HarvestLink/wf-hl-design-f014-9d21/wireframes.html (unchanged; F-01.1 tab verified identical).\n• Published 'HarvestLink-wireframes-F-01.4' (page 608301123) in 2 chunks to space GGMDEMOS.\n• HL-123, HL-125 embedded as Jira issue macros; Confluence links the page."
+    "execution_summary": "• overall_score 9.6, approved.\n• Read through tool-L0-wireframe-tab-merger (action read): tab, summary and page checks; stylesheet matches the design system, frame matches the built-in one, F-01.1 tab and frame unchanged against F-01.1's wireframes-evaluated.html.\n• Sections match the journeys: SCR-01.4-01, SCR-01.4-02, SCR-01.4-03, SCR-01.1-01.\n• Design tasks in Jira: HL-123; Section 2 agrees.\n• Prototype of record: HarvestLink/wf-hl-design-f014-9d21/wireframes.html (unchanged; F-01.1 tab verified identical).\n• Published 'HarvestLink-wireframes-F-01.4' (page 608301123) in 2 chunks to space GGMDEMOS.\n• HL-123, HL-125 embedded as Jira issue macros; Confluence links the page."
   }
 }

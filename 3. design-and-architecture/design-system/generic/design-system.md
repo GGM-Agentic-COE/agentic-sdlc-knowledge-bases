@@ -3,7 +3,8 @@
 > **Generic, version 1.0.** A product-neutral design system for wireframes, used when a product has no design
 > system of its own. To adapt it, copy this folder to `design-system/<product>/` and change the tokens, components
 > and patterns, keeping the section codes DS1–DS7 and the `CMP-` ids: the wireframe agent reads this structure.
-> Stylesheet: `design-system.css` in this folder, pasted verbatim into every prototype.
+> Stylesheet: `../stylesheets/generic/design-system.css`, kept outside this folder. No agent reads it: the tab
+> merger adds it to every prototype.
 
 ## DS1 Tokens
 - Colour tokens: `--color-primary`, `--color-on-primary`, `--color-surface`, `--color-surface-alt`, `--color-text`, `--color-text-muted`, `--color-border` (→ DS1)

@@ -370,6 +370,6 @@
         "produced_by": "L0-design-ux-wireframe-evaluator"
       }
     ],
-    "execution_summary": "• overall_score 9.3, fixed_and_approved.\n• FND-01: SCR-01.1-01 strip lacks frontend task HL-113; fixed in html (FIX-01).\n• FND-02: SCR-01.1-03 row omits CMP-03 Card, used on the frame; fixed in md (FIX-02).\n• Sections match the journeys: SCR-01.1-01, SCR-01.1-02, SCR-01.1-03.\n• Design tasks in Jira: HL-111; Section 2 agrees.\n• Prototype of record: HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html (tab corrected via tab merger; draft kept).\n• Published 'HarvestLink-wireframes-F-01.1' (page 608301122) in 2 chunks to space GGMDEMOS.\n• HL-111, HL-113 embedded as Jira issue macros; Confluence links the page."
+    "execution_summary": "• overall_score 9.3, fixed_and_approved.\n• Read through tool-L0-wireframe-tab-merger (action read): tab, summary and page checks; stylesheet matches the design system, frame matches the built-in one.\n• FND-01: SCR-01.1-01 strip lacks frontend task HL-113; fixed in html (FIX-01).\n• FND-02: SCR-01.1-03 row omits CMP-03 Card, used on the frame; fixed in md (FIX-02).\n• Sections match the journeys: SCR-01.1-01, SCR-01.1-02, SCR-01.1-03.\n• Design tasks in Jira: HL-111; Section 2 agrees.\n• Prototype of record: HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html (tab corrected via tab merger; draft kept).\n• Published 'HarvestLink-wireframes-F-01.1' (page 608301122) in 2 chunks to space GGMDEMOS.\n• HL-111, HL-113 embedded as Jira issue macros; Confluence links the page."
   }
 }

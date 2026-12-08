@@ -1,5 +1,5 @@
 {
-  "_comment": "F-01.1, fixed_and_approved. The S3 files are the generator's DRAFTS: the product file wireframes.html with one tab (examples/artifacts/wireframes-F-01.1-generator-draft.html) and the summary (…-generator-draft.md) with the two defects found while building the wireframe agent: SCR-01.1-01's annotation strip lacks frontend task HL-113, and Section 5 omits the Card (CMP-03) that SCR-01.1-03 uses. Both are fixed; the tab changed, so the corrected tab is merged with tool-L0-wireframe-tab-merger into wireframes-evaluated.html beside the draft, the prototype of record F-01.4 builds on; the summary is published. The design and frontend task keys are embedded in Section 2 as Jira issue macros, so Confluence links the page from each task; no Jira write tool is used.",
+  "_comment": "F-01.1, fixed_and_approved. The S3 files are the generator's DRAFTS: the product file wireframes.html with one tab (examples/artifacts/wireframes-F-01.1-generator-draft.html) and the summary (…-generator-draft.md) with the two defects found while building the wireframe agent: SCR-01.1-01's annotation strip lacks frontend task HL-113, and Section 5 omits the Card (CMP-03) that SCR-01.1-03 uses. Both are fixed; the tab changed, so the corrected tab is merged with tool-L0-wireframe-tab-merger into wireframes-evaluated.html beside the draft, the prototype of record F-01.4 builds on; the summary is published. The design and frontend task keys are embedded in Section 2 as Jira issue macros, so Confluence links the page from each task; no Jira write tool is used. The generator's files are read with ONE tool-L0-wireframe-tab-merger call (action read): this feature's tab, the summary and the page checks as JSON; no template, page head or stylesheet is read.",
   "generator_output": {
     "agent_id": "L0-design-ux-wireframe",
     "workflow_execution_id": "wf-hl-design-f011-4a7c",
@@ -41,8 +41,5 @@
   "design_system_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
   "design_system_branch": "main",
   "design_system_folder": "3. design-and-architecture/design-system/generic",
-  "template_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
-  "template_branch": "main",
-  "template_folder": "3. design-and-architecture/wireframes/templates",
   "confluence_space_key": "GGMDEMOS"
 }

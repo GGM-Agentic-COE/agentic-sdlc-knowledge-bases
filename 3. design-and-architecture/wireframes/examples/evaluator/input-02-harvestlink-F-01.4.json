@@ -1,5 +1,5 @@
 {
-  "_comment": "F-01.4, approved. The tasks are re-read from Jira from the feature key (two calls, as the wireframe agent read them). Every check passes, including the F-01.1 tab byte-identical to the file it was merged into (F-01.1's wireframes-evaluated.html); the prototype is unchanged, so the generator's wireframes.html is the prototype of record and only the summary is published. The task keys are embedded in Section 2 as Jira issue macros.",
+  "_comment": "F-01.4, approved. The tasks are re-read from Jira from the feature key (two calls, as the wireframe agent read them). Every check passes, including the F-01.1 tab byte-identical to the file it was merged into (F-01.1's wireframes-evaluated.html); the prototype is unchanged, so the generator's wireframes.html is the prototype of record and only the summary is published. The task keys are embedded in Section 2 as Jira issue macros. The generator's files are read with ONE tool-L0-wireframe-tab-merger call (action read): this feature's tab, the summary and the page checks as JSON; no template, page head or stylesheet is read.",
   "generator_output": {
     "agent_id": "L0-design-ux-wireframe",
     "workflow_execution_id": "wf-hl-design-f014-9d21",
@@ -37,8 +37,5 @@
   "design_system_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
   "design_system_branch": "main",
   "design_system_folder": "3. design-and-architecture/design-system/generic",
-  "template_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
-  "template_branch": "main",
-  "template_folder": "3. design-and-architecture/wireframes/templates",
   "confluence_space_key": "GGMDEMOS"
 }
