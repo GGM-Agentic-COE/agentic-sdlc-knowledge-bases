@@ -562,7 +562,7 @@
           "bucket": "aava-sdlc-artifacts",
           "key": "HarvestLink/wf-hl-design-f011-4a7c/user-journeys-F-01.1.md",
           "folder": "HarvestLink/wf-hl-design-f011-4a7c",
-          "size_bytes": 22181,
+          "size_bytes": 22160,
           "uploaded_at": "2026-12-02T10:15:00Z",
           "write_mode": "saved",
           "reason": null

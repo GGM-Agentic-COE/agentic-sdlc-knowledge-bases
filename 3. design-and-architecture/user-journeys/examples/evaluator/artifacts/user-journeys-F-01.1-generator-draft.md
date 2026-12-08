@@ -136,25 +136,25 @@ flowchart LR
 ```mermaid
 flowchart LR
   subgraph TRIGGER["Trigger"]
-    S1["J-01.1-01.S1 · Signs in to start onboarding<br/>SCR-01.1-01 Sign in<br/>Emotion 3 Neutral"]
+    S1["J-01.1-01.S1 · Signs in to start onboarding · SCR-01.1-01 Sign in · Emotion 3 Neutral"]
   end
   subgraph ORIENT["Orient"]
-    S2["J-01.1-01.S2 · Reads the attestation<br/>SCR-01.1-02 Role attestation<br/>Emotion 2 Concerned"]
+    S2["J-01.1-01.S2 · Reads the attestation · SCR-01.1-02 Role attestation · Emotion 2 Concerned"]
   end
   subgraph ACT["Act"]
-    S3["J-01.1-01.S3 · Attests FBO status<br/>SCR-01.1-02 Role attestation<br/>Emotion 3 Neutral"]
+    S3["J-01.1-01.S3 · Attests FBO status · SCR-01.1-02 Role attestation · Emotion 3 Neutral"]
   end
   subgraph CONFIRM["Confirm"]
-    S4["J-01.1-01.S4 · Sees the attestation recorded<br/>SCR-01.1-03 Attestation recorded<br/>Emotion 4 Confident"]
+    S4["J-01.1-01.S4 · Sees the attestation recorded · SCR-01.1-03 Attestation recorded · Emotion 4 Confident"]
   end
   S1 -->|Shows the attestation| S2
   S2 -->|Records it against the identity| S3
   S3 -->|Shows who attested and when| S4
-  A1["J-01.1-01.A1 · The producer declines to attest<br/>→ To be decided (UQ-01.1-03)"]
+  A1["J-01.1-01.A1 · The producer declines to attest · → To be decided (UQ-01.1-03)"]
   S3 -.->|alternate| A1
-  E1["J-01.1-01.E1 · Sign-in fails<br/>→ SCR-01.1-01 Sign in"]
+  E1["J-01.1-01.E1 · Sign-in fails · → SCR-01.1-01 Sign in"]
   S1 -.->|error| E1
-  E2["J-01.1-01.E2 · The attestation cannot be recorded<br/>→ SCR-01.1-02 Role attestation"]
+  E2["J-01.1-01.E2 · The attestation cannot be recorded · → SCR-01.1-02 Role attestation"]
   S3 -.->|error| E2
   classDef mot stroke-width:3px
   classDef alt stroke-dasharray:5 5
@@ -208,23 +208,23 @@ journey
 ```mermaid
 flowchart LR
   subgraph TRIGGER["Trigger"]
-    S1["J-01.1-02.S1 · Signs in to start onboarding<br/>SCR-01.1-01 Sign in<br/>Emotion 3 Neutral"]
+    S1["J-01.1-02.S1 · Signs in to start onboarding · SCR-01.1-01 Sign in · Emotion 3 Neutral"]
   end
   subgraph ORIENT["Orient"]
-    S2["J-01.1-02.S2 · Reads the attestation<br/>SCR-01.1-02 Role attestation<br/>Emotion 2 Concerned"]
+    S2["J-01.1-02.S2 · Reads the attestation · SCR-01.1-02 Role attestation · Emotion 2 Concerned"]
   end
   subgraph ACT["Act"]
-    S3["J-01.1-02.S3 · Attests FBO status<br/>SCR-01.1-02 Role attestation<br/>Emotion 3 Neutral"]
+    S3["J-01.1-02.S3 · Attests FBO status · SCR-01.1-02 Role attestation · Emotion 3 Neutral"]
   end
   subgraph CONFIRM["Confirm"]
-    S4["J-01.1-02.S4 · Sees the attestation recorded<br/>SCR-01.1-03 Attestation recorded<br/>Emotion 4 Confident"]
+    S4["J-01.1-02.S4 · Sees the attestation recorded · SCR-01.1-03 Attestation recorded · Emotion 4 Confident"]
   end
   S1 -->|Shows the attestation| S2
   S2 -->|Records it against the identity| S3
   S3 -->|Shows who attested and when| S4
-  A1["J-01.1-02.A1 · The distributor declines to attest<br/>→ To be decided (UQ-01.1-03)"]
+  A1["J-01.1-02.A1 · The distributor declines to attest · → To be decided (UQ-01.1-03)"]
   S3 -.->|alternate| A1
-  E1["J-01.1-02.E1 · The attestation cannot be recorded<br/>→ SCR-01.1-02 Role attestation"]
+  E1["J-01.1-02.E1 · The attestation cannot be recorded · → SCR-01.1-02 Role attestation"]
   S3 -.->|error| E1
   classDef mot stroke-width:3px
   classDef alt stroke-dasharray:5 5

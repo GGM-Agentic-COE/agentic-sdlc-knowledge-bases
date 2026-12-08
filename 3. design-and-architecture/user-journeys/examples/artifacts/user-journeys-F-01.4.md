@@ -137,29 +137,29 @@ flowchart LR
 ```mermaid
 flowchart LR
   subgraph TRIGGER["Trigger"]
-    S1["J-01.4-01.S1 · Signs in<br/>SCR-01.1-01 Sign in (F-01.1)<br/>Emotion 3 Neutral"]
+    S1["J-01.4-01.S1 · Signs in · SCR-01.1-01 Sign in (F-01.1) · Emotion 3 Neutral"]
   end
   subgraph ORIENT["Orient"]
-    S2["J-01.4-01.S2 · Opens allergen declarations<br/>SCR-01.4-01 Allergen declarations<br/>Emotion 3 Neutral"]
+    S2["J-01.4-01.S2 · Opens allergen declarations · SCR-01.4-01 Allergen declarations · Emotion 3 Neutral"]
   end
   subgraph ACT["Act"]
-    S3["J-01.4-01.S3 · Starts a declaration for a product<br/>SCR-01.4-02 Allergen declaration<br/>Emotion 2 Concerned"]
-    S4["J-01.4-01.S4 · Enters the product's allergens<br/>SCR-01.4-02 Allergen declaration<br/>Emotion 3 Neutral"]
-    S5["J-01.4-01.S5 · Attests and signs off the declaration<br/>SCR-01.4-02 Allergen declaration<br/>Emotion 3 Neutral"]
+    S3["J-01.4-01.S3 · Starts a declaration for a product · SCR-01.4-02 Allergen declaration · Emotion 2 Concerned"]
+    S4["J-01.4-01.S4 · Enters the product's allergens · SCR-01.4-02 Allergen declaration · Emotion 3 Neutral"]
+    S5["J-01.4-01.S5 · Attests and signs off the declaration · SCR-01.4-02 Allergen declaration · Emotion 3 Neutral"]
   end
   subgraph CONFIRM["Confirm"]
-    S6["J-01.4-01.S6 · Sees the declaration finalised<br/>SCR-01.4-03 Declaration finalised<br/>Emotion 4 Confident"]
+    S6["J-01.4-01.S6 · Sees the declaration finalised · SCR-01.4-03 Declaration finalised · Emotion 4 Confident"]
   end
   S1 -->|Lists declarations by state| S2
   S2 -->|Shows the declaration form| S3
   S3 -->|Holds it as pending| S4
   S4 -->|Finalises against the identity| S5
   S5 -->|Shows it finalised, by whom| S6
-  A1["J-01.4-01.A1 · The producer leaves before attesting<br/>→ SCR-01.4-01 Allergen declarations"]
+  A1["J-01.4-01.A1 · The producer leaves before attesting · → SCR-01.4-01 Allergen declarations"]
   S4 -.->|alternate| A1
-  A2["J-01.4-01.A2 · A finalised declaration needs to change<br/>→ To be decided (UQ-01.4-01)"]
+  A2["J-01.4-01.A2 · A finalised declaration needs to change · → To be decided (UQ-01.4-01)"]
   S6 -.->|alternate| A2
-  E1["J-01.4-01.E1 · The sign-off cannot be recorded<br/>→ SCR-01.4-02 Allergen declaration"]
+  E1["J-01.4-01.E1 · The sign-off cannot be recorded · → SCR-01.4-02 Allergen declaration"]
   S5 -.->|error| E1
   X1["J-01.1-01 (F-01.1)"] -.->|before| S1
   classDef mot stroke-width:3px

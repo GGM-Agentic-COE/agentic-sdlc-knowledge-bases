@@ -86,7 +86,7 @@ id}) · **Document type** (UX design: one feature’s journeys and screens) ·
 **Feature** ("{feature id} {title} · {Jira key, when known} · epic
 {parent epic id}") · **Requirements** (the FR ids the feature implements,
 and the Rn ids they were resolved from: "FR-004 (R4)") · **Based on**
-("{Product} PRD ({status as read})", "feature backlog" or "Jira {key}";
+("{Product} PRD ({status as read})", "Jira {key}", else "feature backlog",
 then, each only when read: "vision statement", "target architecture
 ({version})", "user-context reference") · **Earlier features read** (the
 feature ids whose journeys were read for reuse, e.g. "F-01.1", or "None —
@@ -123,7 +123,7 @@ the inventory is buildable). Signature and Date are left blank.}
 | --- | --- | --- | --- | --- |
 {One row per persona this feature’s journeys use. Defined here: "`P-…`
 Role name", Stated before Assumed; goals and pain points from the
-source’s words; **Basis** "**Stated** — {FR ids or PRD section}" or
+source’s words; **Basis** "**Stated** — {FR ids or PRD section}", else
 "**Assumed** — `UQ-…`". Reused: "`P-01.1-01` Role name", goals and pain
 points copied, **Basis** "**Reused from F-01.1**". Never an invented
 human name. A feature with no user interface writes "None." under the
@@ -193,7 +193,7 @@ flowchart LR
  - One subgraph per stage the journey uses, in stage order, titled with the
    stage name ("Trigger", "Orient", "Act", "Confirm", "Follow-up").
  - One node per happy-path step inside its stage, id the step’s short code
-   (S1, S2 …), label on three lines joined by <br/>:
+   (S1, S2 …), label on ONE line, its three parts joined by " · " (no line-break tags):
      "{step id} · {user action, short}"
      "{touchpoint id and name}" — or "Off-product: {act}"; a reused
        touchpoint adds "(F-…)"
@@ -201,9 +201,9 @@ flowchart LR
  - Solid arrows between consecutive steps, labelled with the system
    response in at most five words.
  - One node per alternate or error path, outside the stages, id its short
-   code (A1, E1 …), label "{path id} · {condition, short}<br/>→ {landing
+   code (A1, E1 …), label "{path id} · {condition, short} → {landing
    touchpoint, or To be decided (UQ-…)}"; a dashed arrow from the step it
-   branches from (-.->), labelled "alternate" or "error".
+   branches from (-.->), labelled alternate for an alternate path and error for an error path.
  - A dashed node for a journey of another feature this one starts from or
    hands off to, labelled "{journey id} ({feature})".
  - classDef lines, always these four, then class assignments:
@@ -232,7 +232,7 @@ order.}
 | Step | Stage | User action | System response | Touchpoint | Requirements | Emotion | Pain point or opportunity |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 {One row per happy-path step. **Touchpoint**: "`SCR-…` Name", "`MSG-…`
-Name" or "Off-product: {act}"; a reused touchpoint adds " · F-01.1".
+Name", else "Off-product: {act}", and a reused touchpoint adds " · F-01.1".
 **Requirements**: FR ids, then " · " and the feature id and the AC ids the
 step realises (AC ids only when the feature’s criteria were supplied; from
 Jira they are not). **Emotion**: "{n} {word}". A score below 3 names its pain
