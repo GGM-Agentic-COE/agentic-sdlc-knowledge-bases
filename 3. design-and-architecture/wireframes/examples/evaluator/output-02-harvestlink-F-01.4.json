@@ -24,7 +24,7 @@
         "design_system": {
           "name": "HarvestLink Design System (SAMPLE)",
           "version": "0.1-sample",
-          "source": "github:GGM-Agentic-COE/agent-factory@main/greenfield-sdlc/greenfield-sdlc-kbs/usecase-specific-kbs/Harvestlink/kb-L0-design-system-sample/content"
+          "source": "github:GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main/3. design-and-architecture/design-system/harvestlink-sample"
         },
         "prototype": {
           "file": "wireframes.html",
