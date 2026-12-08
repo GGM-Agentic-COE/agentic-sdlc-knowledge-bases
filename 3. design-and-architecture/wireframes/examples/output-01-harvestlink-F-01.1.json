@@ -22,9 +22,9 @@
         "journeys_status_read": "Draft",
         "tasks_source": "direct",
         "design_system": {
-          "name": "HarvestLink Design System (SAMPLE)",
-          "version": "0.1-sample",
-          "source": "github:GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main/3. design-and-architecture/design-system/harvestlink-sample"
+          "name": "Generic Design System",
+          "version": "1.0",
+          "source": "github:GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main/3. design-and-architecture/design-system/generic"
         },
         "prototype": {
           "file": "wireframes.html",
@@ -240,7 +240,7 @@
           "bucket": "aava-sdlc-artifacts",
           "key": "HarvestLink/wf-hl-design-f011-4a7c/wireframes.html",
           "folder": "HarvestLink/wf-hl-design-f011-4a7c",
-          "size_bytes": 19012,
+          "size_bytes": 19005,
           "uploaded_at": "2026-12-02T11:40:00Z",
           "write_mode": "saved",
           "reason": null
@@ -268,6 +268,6 @@
         "produced_by": "L0-design-ux-wireframe"
       }
     ],
-    "execution_summary": "• Feature F-01.1 'Facilitation-only role attestation' (Jira HL-101). Journeys from upload:user-journeys-F-01.1.md (Draft).\n• Jira: task_keys given; one tool-L0-jira-linked-issue-reader call for HL-111 and HL-113 → HL-111 T-01.1.1 design (in scope), HL-113 T-01.1.3 frontend (related); both of feature F-01.1.\n• Drawn 3 and stubbed 0 of the 3 screens the journeys define; 0 reused reference frame(s); 5 states drawn; 0 design-system gaps; 4 open items carried or raised.\n• Design system: HarvestLink Design System (SAMPLE) 0.1-sample, from GitHub GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main design-system/harvestlink-sample; design-system.css pasted verbatim. Templates: GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main '3. design-and-architecture/wireframes/templates' (wireframes-template.md, wireframes-shell-template.html).\n• gate_ready false (the journeys are Draft); all_drawn true; the sign-in method is a marked placeholder (UQ-01.1-01).\n• Prototype created: no prior prototype, so wireframes.html written with one tab (F-01.1) by tool-L0-s3-writer at HarvestLink/wf-hl-design-f011-4a7c/wireframes.html.\n• Prototype created: no prior prototype, so wireframes.html written with one tab (F-01.1) by tool-L0-s3-writer at HarvestLink/wf-hl-design-f011-4a7c/wireframes.html.\n• Tools: tool-L0-jira-linked-issue-reader (1 call), tool-L0-github-reader-using-app (design system and templates), tool-L0-s3-writer (wireframes.html, wireframes-F-01.1.md). Not published; the evaluator publishes."
+    "execution_summary": "• Feature F-01.1 'Facilitation-only role attestation' (Jira HL-101). Journeys from upload:user-journeys-F-01.1.md (Draft).\n• Jira: task_keys given; one tool-L0-jira-linked-issue-reader call for HL-111 and HL-113 → HL-111 T-01.1.1 design (in scope), HL-113 T-01.1.3 frontend (related); both of feature F-01.1.\n• Drawn 3 and stubbed 0 of the 3 screens the journeys define; 0 reused reference frame(s); 5 states drawn; 0 design-system gaps; 4 open items carried or raised.\n• Design system: Generic Design System 1.0, from GitHub GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main design-system/generic; design-system.css pasted verbatim. Templates: GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main '3. design-and-architecture/wireframes/templates' (wireframes-template.md, wireframes-shell-template.html).\n• gate_ready false (the journeys are Draft); all_drawn true; the sign-in method is a marked placeholder (UQ-01.1-01).\n• Prototype created: no prior prototype, so wireframes.html written with one tab (F-01.1) by tool-L0-s3-writer at HarvestLink/wf-hl-design-f011-4a7c/wireframes.html.\n• Prototype created: no prior prototype, so wireframes.html written with one tab (F-01.1) by tool-L0-s3-writer at HarvestLink/wf-hl-design-f011-4a7c/wireframes.html.\n• Tools: tool-L0-jira-linked-issue-reader (1 call), tool-L0-github-reader-using-app (design system and templates), tool-L0-s3-writer (wireframes.html, wireframes-F-01.1.md). Not published; the evaluator publishes."
   }
 }

@@ -1,8 +1,8 @@
-# HarvestLink Design System (SAMPLE)
+# Generic Design System
 
-> **ILLUSTRATIVE, version 0.1-sample.** HarvestLink has no approved design system. This sample exists so that the
-> L0-design-ux-wireframe examples are reproducible. Replace it with the client’s design system, keeping the
-> section codes DS1–DS7 and the `CMP-` ids: the wireframe agent reads this structure.
+> **Generic, version 1.0.** A product-neutral design system for wireframes, used when a product has no design
+> system of its own. To adapt it, copy this folder to `design-system/<product>/` and change the tokens, components
+> and patterns, keeping the section codes DS1–DS7 and the `CMP-` ids: the wireframe agent reads this structure.
 > Stylesheet: `design-system.css` in this folder, pasted verbatim into every prototype.
 
 ## DS1 Tokens
@@ -13,7 +13,7 @@
 - Screens use tokens only; a raw colour value outside `:root` is a defect (→ DS1)
 
 ## DS2 Icons
-- No icon set in this sample; screens use text labels only (→ DS2)
+- No icon set; screens use text labels only (→ DS2)
 - A need for an icon is a design-system gap (DSG), never an invented icon name (→ DS2)
 
 ## DS3 Components
@@ -25,7 +25,7 @@
 | **CMP-05** | Button | `ds-button`, `ds-button--primary` / `--secondary` / `--ghost`, `aria-disabled="true"` | primary, secondary, ghost, disabled | An action; one primary per screen | Navigation inside text |
 | **CMP-07** | Badge | `ds-badge`, `ds-badge--pending` / `--final` / `--score` | pending, final, score | A status or score label, always with text | Colour alone |
 | **CMP-08** | Form field | `ds-field`, `ds-label`, `ds-input`, `ds-select`, `ds-field--error`, `ds-field__error` | default, error | An editable value with a visible label | Read-only values (use CMP-04) |
-| **CMP-10** | Empty state | `ds-empty`, `ds-empty__title` | default | A list or search with nothing to show; an explicit refusal | Loading (no skeleton in this sample) |
+| **CMP-10** | Empty state | `ds-empty`, `ds-empty__title` | default | A list or search with nothing to show; an explicit refusal | Loading (no skeleton pattern) |
 | **CMP-12** | Placeholder | `ds-placeholder` | default | A "To be set (UQ-…)" value or behaviour | Any real content |
 | **CMP-13** | Top navigation | `ds-topnav`, `ds-topnav__brand`, `aria-current="page"` | default | The web apps’ header with links to the main lists | Mobile apps |
 | **CMP-14** | Data table | `ds-table` with `th scope="col"` | default | A list of records with several columns | Fewer than two columns |
@@ -42,7 +42,7 @@ Canonical markup is the class structure above, as used in `design-system.css`; t
 
 ## DS5 Layout Shells
 - **Web app:** CMP-13 top navigation, then a centred page (`ds-page`, max 880px) with a `ds-page__title`; frame 1024px wide (→ DS5)
-- No mobile, console or message shells in this sample: a screen on such a channel is a design-system gap (→ DS5)
+- No mobile, console or message shells: a screen on such a channel is a design-system gap (→ DS5)
 
 ## DS6 Content
 - Sentence case; buttons are verbs ("Attest", "Save as pending") (→ DS6)

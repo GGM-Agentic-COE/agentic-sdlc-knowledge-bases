@@ -22,9 +22,9 @@
         "journeys_status_read": "Draft",
         "tasks_source": "jira:HL-104",
         "design_system": {
-          "name": "HarvestLink Design System (SAMPLE)",
-          "version": "0.1-sample",
-          "source": "github:GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main/3. design-and-architecture/design-system/harvestlink-sample"
+          "name": "Generic Design System",
+          "version": "1.0",
+          "source": "github:GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main/3. design-and-architecture/design-system/generic"
         },
         "prototype": {
           "file": "wireframes.html",

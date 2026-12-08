@@ -1,6 +1,6 @@
 # Design system KBs
 
-One folder per product. The wireframe agent (`L0-design-ux-wireframe`) and its evaluator read the two files in the
+One generic design system, used by default, and a folder per product that has its own. The wireframe agent (`L0-design-ux-wireframe`) and its evaluator read the two files in the
 folder named by `design_system_folder`, with the GitHub reader:
 
 | File | Read as |
@@ -8,14 +8,14 @@ folder named by `design_system_folder`, with the GitHub reader:
 | `design-system.md` | DS1 tokens, DS2 icons, DS3 components (`CMP-` ids, classes, when to use), DS4 patterns, DS5 layout shells, DS6 content, DS7 accessibility |
 | `design-system.css` | The stylesheet pasted verbatim into every prototype |
 
-Keep only these two files in a product folder: the reader returns every file in it.
+Keep only these two files in a design system folder: the reader returns every file in it.
 
 | Folder | Status |
 | --- | --- |
-| `harvestlink-sample/` | **Illustrative, version 0.1-sample.** HarvestLink has no approved design system. Extracted from the HarvestLink wireframe examples so the agents run end to end; it shows the structure a real design system KB must have |
+| `generic/` | **Generic, version 1.0.** Product-neutral: tokens, ten components (`CMP-02` to `CMP-14`), patterns, a web shell, content and accessibility rules. The default for any product without its own design system |
+| `<product>/` | A product with its own design system: copy `generic/` and adapt it |
 
-Replace a sample with the client design system before any real run, keeping the DS1 to DS7 section codes and the
-`CMP-` ids. Any need the design system does not cover (an icon, a mobile shell, a skeleton) becomes a `DSG-` gap in
+A product design system keeps the DS1 to DS7 section codes and the `CMP-` ids of the generic one. Any need the design system does not cover (an icon, a mobile shell, a skeleton) becomes a `DSG-` gap in
 the wireframes, never improvised markup.
 
 Example inputs:
@@ -23,5 +23,5 @@ Example inputs:
 ```
 design_system_repo:   GGM-Agentic-COE/agentic-sdlc-knowledge-bases
 design_system_branch: architecture-kb
-design_system_folder: 3. design-and-architecture/design-system/harvestlink-sample
+design_system_folder: 3. design-and-architecture/design-system/generic
 ```
