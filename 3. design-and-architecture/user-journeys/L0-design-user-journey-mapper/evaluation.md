@@ -69,6 +69,7 @@
 - [ ] No screen defined here duplicates one an earlier feature defines
 - [ ] Hand-offs to and from other features' journeys appear as preconditions or dashed Figure 1 nodes, never redrawn
 - [ ] items.document_control.wireframe_ready and blocked_screens match Section 7's Blocks column
+- [ ] An open item that asks only which channel a screen or persona uses blocks Approval, never Wireframes
 - [ ] No `*_summary` field in items silently contains the full artifact text
 
 ## Reflection Process

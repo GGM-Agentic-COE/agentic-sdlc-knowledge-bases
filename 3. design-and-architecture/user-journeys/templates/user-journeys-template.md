@@ -355,8 +355,9 @@ mint a risk. "None." when none applies.}
 {UQ-…-01 onward, without gaps: wireframe blockers first, then approval,
 then none. **Owner**: Product Owner, UX Lead, User Research, Compliance or
 Solution Architect. **Resolved when**: a condition, never a date.
-**Blocks**: **Wireframes** ({SCR and MSG ids defined here}), **Approval**
-or —. An open item an earlier feature already raises is cited by its id
+**Blocks**: **Wireframes** ({SCR and MSG ids defined here}) only when what
+a screen shows or does is undecided, **Approval** for anything else,
+including an undecided channel, or —. An open item an earlier feature already raises is cited by its id
 in the cell that needs it, never restated here.}
 
 ---
