@@ -11,13 +11,13 @@ Copy the markup; every {…} is a fill rule, never text to copy. Rules the evalu
     screen in the defining feature’s tab; it is never redrawn.
   - Ids are copied from the journeys verbatim and are feature-scoped (SCR-01.4-01), so they are unique across tabs.
     A link to any screen in the file works across tabs: the tab holding the target opens.
-  - Tabs need no JavaScript: a tab shows when it is the URL target or contains it (:target, :has(:target)); with no
+  - Tabs need no scripts. A tab shows when it is the URL target or contains it (:target, :has(:target)); with no
     target the first tab shows. Needs a browser with :has() support (all current browsers).
   - The design system’s design-system.css is pasted ONCE, verbatim, where marked. Never regenerate or edit it.
   - Product screens use ONLY design-system component markup and classes, and ONLY its tokens (var(--…)).
     A raw colour value outside :root is a defect. Icons use only the design system’s icon names.
   - The prototype chrome (tab bar, tabs, rail, frames, annotation strips, stubs) uses only the .wf- classes below.
-  - No JavaScript, no external requests other than the design system’s stated icon source.
+  - No scripts, and no external requests other than the design system’s stated icon source.
   - Sample data is fictional. No real names, phone numbers or ids.
   - Every frame carries its annotation strip; every blocked screen gets a stub, never a design.
   - One <main> for the file; inside a frame the screen’s landmarks are <header> and <div>; its title is an <h3>.
@@ -84,9 +84,8 @@ body.wf:not(:has(:target)) .wf-tab:first-of-type { display: block; }
 </head>
 <body class="wf">
 
-{Icon source from the design system, pasted once here when it is an inline SVG sprite (<svg width="0" height="0"
- style="position:absolute" aria-hidden="true"> with one <symbol id="icon-…"> per icon). Icons are then used as
- <svg class="{design system icon class}"><use href="#icon-{name}"/></svg>. A CDN icon font goes in <head> instead.}
+{Icon source from the design system, pasted once here exactly as the design system states it, only when it has one.
+ The generic design system has no icons, so this line is omitted.}
 
 <header class="wf-tabbar">
   <strong>{Product} · Wireframes</strong>
