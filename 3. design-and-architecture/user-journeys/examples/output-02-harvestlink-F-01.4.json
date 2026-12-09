@@ -1,5 +1,5 @@
 {
-  "agent_id": "L0-design-user-journey-mapper",
+  "agent_id": "L0-user-journey-mapper",
   "agent_version": "2.0.0",
   "execution_id": "exec-hl-uj-f-014",
   "workflow_execution_id": "wf-hl-design-f014-9d21",
@@ -406,7 +406,7 @@
           "reason": null
         },
         "description": "User journeys for HarvestLink F-01.4; rendered in examples/artifacts/user-journeys-F-01.4.md.",
-        "produced_by": "L0-design-user-journey-mapper"
+        "produced_by": "L0-user-journey-mapper"
       }
     ],
     "execution_summary": "• Feature F-01.4 'Producer-attested allergen declarations' (Jira HL-104, epic EP-01): R4 resolved by position to FR-004; acceptance criteria not available: the feature was read from Jira, and the reader does not return customfield_10240 (Section 6.2 says so; no AC id cited).\n• Produced: 0 personas defined and 1 reused, 1 journeys, 6 steps, 3 paths, 3 screens and 0 messages defined, 1 touchpoints reused, 1 open items. Requirements: 1 covered, 0 cross_cutting, 0 no_ui, 0 unresolved. Acceptance criteria: not available.\n• gate_ready false (the PRD records no approval, so it is read as Draft); wireframe_ready true.\n• Earlier features read: F-01.1; reused P-01.1-01 and SCR-01.1-01 unchanged.\n• Conditions handled by other features, named in Section 1 and not drawn: onboarding and attestation (F-01.1).\n• Inputs: PRD upload HarvestLink-prd.md (status not recorded, read as Draft); feature_key 'HL-104' read from Jira; vision and target passed directly. Earlier feature upload user-journeys-F-01.1.md.\n• KB: journey_method_kb_page_id 'P607188205' read as 607188205 (kb-L0-ux-journey-mapping-standard; UJ1–UJ12 applied); no user-context KB. Template: GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main '3. design-and-architecture/user-journeys/templates/user-journeys-template.md'. Reference example not configured.\n• Tools: tool-L0-jira-linked-issue-reader (HL-104, includeChildren false, success), tool-L0-confluence-reader (method KB, success), tool-L0-github-reader-using-app (template, success), tool-L0-s3-writer (saved HarvestLink/wf-hl-design-f014-9d21/user-journeys-F-01.4.md). Not published; the evaluator publishes."

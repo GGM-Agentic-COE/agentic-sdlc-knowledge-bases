@@ -1,5 +1,5 @@
 TEMPLATE NOTES: rules for the agent, not output. The document starts at the first # heading.
-user-journeys-template.md — the Document Template for L0-design-user-journey-mapper. ONE DOCUMENT PER FEATURE.
+user-journeys-template.md — the Document Template for L0-user-journey-mapper. ONE DOCUMENT PER FEATURE.
 Read by the agent with the GitHub reader at every run (template_repo / template_branch / template_folder).
 Everything after these notes is the document skeleton. Headings, table headers and callout titles are fixed;
 each {…} block is a fill rule the agent must follow, not text to copy. Layout follows
@@ -15,7 +15,7 @@ Per-feature rules:
   - Define once, reference later: a persona, screen or message an EARLIER feature’s journeys define is
     referenced with its own id ("SCR-01.1-01 Sign in · defined in F-01.1"), never redefined, renumbered or
     redrawn. A persona, screen or message no earlier feature defines is defined here.
-Ids and section numbers are a contract read by L0-design-ux-wireframe, L0-design-ui-hld, the test-case writer
+Ids and section numbers are a contract read by L0-ux-wireframe, L0-ui-hld, the test-case writer
 and the evaluator (Section 5 is the feature’s inventory): never rename or renumber them.
 END OF TEMPLATE NOTES
 

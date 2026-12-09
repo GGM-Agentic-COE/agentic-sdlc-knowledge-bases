@@ -1,5 +1,5 @@
 {
-  "agent_id": "L0-design-ux-wireframe-evaluator",
+  "agent_id": "L0-ux-wireframe-evaluator",
   "agent_version": "1.0.0",
   "execution_id": "exec-hl-wfe-f-014",
   "workflow_execution_id": "wf-hl-design-f014-9d21",
@@ -353,7 +353,7 @@
           "location": "https://example.atlassian.net/wiki/spaces/GGMDEMOS/pages/608301123/HarvestLink-wireframes-F-01.4",
           "write_mode": "created"
         },
-        "produced_by": "L0-design-ux-wireframe-evaluator"
+        "produced_by": "L0-ux-wireframe-evaluator"
       },
       {
         "id": "artifact-hl-wfe-f-014-html",
@@ -370,7 +370,7 @@
           ],
           "write_mode": "unchanged"
         },
-        "produced_by": "L0-design-ux-wireframe-evaluator"
+        "produced_by": "L0-ux-wireframe-evaluator"
       }
     ],
     "execution_summary": "• overall_score 9.6, approved.\n• Tab from the generator's output, summary from S3; the page is not read. The merger's reply lists F-01.1 and F-01.4, so the F-01.1 tab was verified unchanged when merged.\n• Sections match the journeys: SCR-01.4-01, SCR-01.4-02, SCR-01.4-03, SCR-01.1-01.\n• Design tasks in Jira: HL-123; Section 2 agrees.\n• Prototype of record: HarvestLink/wf-hl-design-f014-9d21/wireframes.html (unchanged; F-01.1 tab verified identical).\n• Published 'HarvestLink-wireframes-F-01.4' (page 608301123) in 2 chunks to space GGMDEMOS.\n• HL-123, HL-125 embedded as Jira issue macros; Confluence links the page."

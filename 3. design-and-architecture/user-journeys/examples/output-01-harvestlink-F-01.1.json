@@ -1,5 +1,5 @@
 {
-  "agent_id": "L0-design-user-journey-mapper",
+  "agent_id": "L0-user-journey-mapper",
   "agent_version": "2.0.0",
   "execution_id": "exec-hl-uj-f-011",
   "workflow_execution_id": "wf-hl-design-f011-4a7c",
@@ -568,7 +568,7 @@
           "reason": null
         },
         "description": "User journeys for HarvestLink F-01.1; rendered in examples/artifacts/user-journeys-F-01.1.md.",
-        "produced_by": "L0-design-user-journey-mapper"
+        "produced_by": "L0-user-journey-mapper"
       }
     ],
     "execution_summary": "• Feature F-01.1 'Facilitation-only role attestation' (Jira HL-101, epic EP-01): R1 resolved by position to FR-001; acceptance criteria not available: the feature was read from Jira, and the reader does not return customfield_10240 (Section 6.2 says so; no AC id cited).\n• Produced: 2 personas defined and 0 reused, 2 journeys, 8 steps, 5 paths, 3 screens and 0 messages defined, 0 touchpoints reused, 4 open items. Requirements: 1 covered, 0 cross_cutting, 0 no_ui, 0 unresolved. Acceptance criteria: not available.\n• gate_ready false (the PRD records no approval, so it is read as Draft); wireframe_ready true.\n• No earlier features' journeys supplied: first feature mapped; every persona and screen it needs is defined here.\n• Conditions handled by other features, named in Section 1 and not drawn: the not-in-cohort response at sign-in (F-01.6).\n• Inputs: PRD upload HarvestLink-prd.md (status not recorded, read as Draft); feature_key 'HL-101' read from Jira; vision and target passed directly.\n• KB: journey_method_kb_page_id 'P607188205' read as 607188205 (kb-L0-ux-journey-mapping-standard; UJ1–UJ12 applied); no user-context KB. Template: GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main '3. design-and-architecture/user-journeys/templates/user-journeys-template.md'. Reference example not configured.\n• Tools: tool-L0-jira-linked-issue-reader (HL-101, includeChildren false, success), tool-L0-confluence-reader (method KB, success), tool-L0-github-reader-using-app (template, success), tool-L0-s3-writer (saved HarvestLink/wf-hl-design-f011-4a7c/user-journeys-F-01.1.md). Not published; the evaluator publishes."

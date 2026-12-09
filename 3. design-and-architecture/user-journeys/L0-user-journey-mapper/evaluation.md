@@ -1,8 +1,8 @@
-# Evaluation — L0-design-user-journey-mapper
+# Evaluation — L0-user-journey-mapper
 
 > **Self-check and evaluator rubric, ONE FEATURE PER DOCUMENT.** The real gates are human: the UX Lead and the
 > Product Owner approve each feature’s document. The prompt’s Reflection block runs these gates before delivery,
-> and L0-design-user-journey-mapper-evaluator re-runs them independently against the same PRD, feature, earlier
+> and L0-user-journey-mapper-evaluator re-runs them independently against the same PRD, feature, earlier
 > features’ journeys and method KB. The reference renderings are `examples/artifacts/user-journeys-F-01.1.md`
 > (first feature mapped) and `examples/artifacts/user-journeys-F-01.4.md` (a later feature that reuses).
 

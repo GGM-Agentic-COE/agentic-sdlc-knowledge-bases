@@ -1,11 +1,11 @@
 {
   "_comment": "F-01.4, approved. The tasks are re-read from Jira from the feature key (two calls, as the wireframe agent read them). Every check passes, including the F-01.1 tab byte-identical to the file it was merged into (F-01.1's wireframes-evaluated.html); the prototype is unchanged, so the generator's wireframes.html is the prototype of record and only the summary is published. The task keys are embedded in Section 2 as Jira issue macros. The tab is taken from the generator's prototype artifact content and the summary from S3 (one S3 files reader call); no HTML, template or stylesheet is read through a tool.",
   "generator_output": {
-    "agent_id": "L0-design-ux-wireframe",
+    "agent_id": "L0-ux-wireframe",
     "workflow_execution_id": "wf-hl-design-f014-9d21",
     "status": "success",
     "content": {
-      "items": "<the generator's items: L0-design-ux-wireframe/examples/output-02-harvestlink-F-01.4.json; document_control.prototype.source_key = HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html, the 'before' file read for the other-tabs check>",
+      "items": "<the generator's items: L0-ux-wireframe/examples/output-02-harvestlink-F-01.4.json; document_control.prototype.source_key = HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html, the 'before' file read for the other-tabs check>",
       "artifacts": [
         {
           "name": "wireframes.html",
@@ -33,7 +33,7 @@
   "journeys_page_id": "P608214471",
   "rubric_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
   "rubric_branch": "main",
-  "wireframe_rubric_folder": "3. design-and-architecture/wireframes/L0-design-ux-wireframe",
+  "wireframe_rubric_folder": "3. design-and-architecture/wireframes/L0-ux-wireframe",
   "design_system_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
   "design_system_branch": "main",
   "design_system_folder": "3. design-and-architecture/design-system/generic",

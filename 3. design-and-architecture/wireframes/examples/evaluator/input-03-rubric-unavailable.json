@@ -1,11 +1,11 @@
 {
   "_comment": "Edge case: the rubric is unreadable. The GitHub reader returns no evaluation.md in the folder (it was moved), and the retry fails. An evaluator that invents its own bar is worse than none: REFERENCE_UNAVAILABLE, nothing evaluated, published or linked.",
   "generator_output": {
-    "agent_id": "L0-design-ux-wireframe",
+    "agent_id": "L0-ux-wireframe",
     "workflow_execution_id": "wf-hl-design-f014-9d21",
     "status": "success",
     "content": {
-      "items": "<the generator's items: L0-design-ux-wireframe/examples/output-02-harvestlink-F-01.4.json; document_control.prototype.source_key = HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html, the 'before' file read for the other-tabs check>",
+      "items": "<the generator's items: L0-ux-wireframe/examples/output-02-harvestlink-F-01.4.json; document_control.prototype.source_key = HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html, the 'before' file read for the other-tabs check>",
       "artifacts": [
         {
           "name": "wireframes.html",
@@ -33,7 +33,7 @@
   "journeys_page_id": "P608214471",
   "rubric_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
   "rubric_branch": "main",
-  "wireframe_rubric_folder": "3. design-and-architecture/wireframes/L0-design-ux-wireframe",
+  "wireframe_rubric_folder": "3. design-and-architecture/wireframes/L0-ux-wireframe",
   "design_system_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
   "design_system_branch": "main",
   "design_system_folder": "3. design-and-architecture/design-system/generic",

@@ -1,5 +1,5 @@
 TEMPLATE NOTES: rules for the agent, not output. The document starts at the first # heading.
-ui-hld-template.md — the Document Template for L0-design-ui-hld (UX/UI High-Level Design). ONE DOCUMENT PER FEATURE.
+ui-hld-template.md — the Document Template for L0-ui-hld (UX/UI High-Level Design). ONE DOCUMENT PER FEATURE.
 Read by the agent with the GitHub reader at every run (template_repo / template_branch / template_folder).
 Everything after these notes is the document skeleton. Headings, table headers and callout titles are fixed;
 each {…} block is a fill rule the agent must follow, not text to copy. Layout follows
@@ -20,7 +20,7 @@ Per-feature rules:
     Architect, never an invented endpoint.
 Ids copied verbatim: P-, J-, SCR-, MSG-, UQ- (journeys); FR-, NFR rows (PRD); F-, AC-, T- and Jira keys (backlog and
 Jira); APL-, DAT-, INT-, PLT-, SEC-, TB-, SD-, PEND- (solution architecture); CMP-, DSG-, WD- (design system,
-wireframes). L0-design-ui-hld-evaluator checks the document and publishes it as <product>-ui-hld-<feature id>.
+wireframes). L0-ui-hld-evaluator checks the document and publishes it as <product>-ui-hld-<feature id>.
 END OF TEMPLATE NOTES
 
 # {Product} UI High-Level Design: {feature id} {feature title}

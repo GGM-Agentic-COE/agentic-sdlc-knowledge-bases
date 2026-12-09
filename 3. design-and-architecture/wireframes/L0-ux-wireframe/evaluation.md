@@ -1,8 +1,8 @@
-# Evaluation — L0-design-ux-wireframe
+# Evaluation — L0-ux-wireframe
 
 > **Self-check and evaluator rubric, ONE FEATURE PER RUN.** The real gates are human: the UX Lead and the Product
 > Owner approve each feature’s wireframes. The prompt’s Reflection block runs these gates before saving, and
-> L0-design-ux-wireframe-evaluator re-runs them independently against the same journeys, design tasks, design system
+> L0-ux-wireframe-evaluator re-runs them independently against the same journeys, design tasks, design system
 > and templates. The workflow gate is `qg-L0-ux-completeness`. Reference renderings:
 > `examples/artifacts/wireframes-after-F-01.1.html` (the product file created with one tab; a stub) and
 > `examples/artifacts/wireframes-after-F-01.4.html` (F-01.4’s tab added; a reference frame linking into F-01.1’s

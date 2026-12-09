@@ -1,5 +1,5 @@
 {
-  "agent_id": "L0-design-user-journey-mapper-evaluator",
+  "agent_id": "L0-user-journey-mapper-evaluator",
   "agent_version": "1.0.0",
   "execution_id": "exec-hl-uje-f-011",
   "workflow_execution_id": "wf-hl-design-f011-4a7c",
@@ -637,7 +637,7 @@
           "location": "https://example.atlassian.net/wiki/spaces/GGMDEMOS/pages/608214470/HarvestLink-user-journeys-F-01.1",
           "write_mode": "created"
         },
-        "produced_by": "L0-design-user-journey-mapper-evaluator"
+        "produced_by": "L0-user-journey-mapper-evaluator"
       }
     ],
     "execution_summary": "• overall_score 9.2, fixed_and_approved.\n• FND-01: UQ-01.1-04 blocks approval but is missing from the status line; fixed (FIX-01).\n• FND-02: SCR-01.1-02 Used by lacks J-01.1-02.E1, which lands on it; fixed (FIX-02).\n• FRs FR-001 resolved by position; 6.1 complete. Acceptance criteria not available (feature read from Jira HL-101; customfield_10240 is not returned): 6.2 is the not-available line and the document cites no AC id.\n• No reuse: first feature mapped.\n• Feature read from Jira: one tool-L0-jira-linked-issue-reader call for HL-101 (the key in the generator's document_control).\n• Rubric read from GitHub; method KB page 607188205 read.\n• Published 'HarvestLink-user-journeys-F-01.1' (page 608214470) in 2 chunks to space GGMDEMOS."

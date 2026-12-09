@@ -1,5 +1,5 @@
 {
-  "agent_id": "L0-design-ux-wireframe",
+  "agent_id": "L0-ux-wireframe",
   "agent_version": "1.0.0",
   "execution_id": "exec-hl-wf-f-014",
   "workflow_execution_id": "wf-hl-design-f014-9d21",
@@ -286,7 +286,7 @@
           "sha256": "ddcb63731edbbd12c18bf8aad22c531faf37c133710ec970532ae65a43869054"
         },
         "description": "HarvestLink's product prototype after F-01.4's run (F-01.4 tab added; F-01.1 tab unchanged); rendered in examples/artifacts/wireframes-after-F-01.4.html.",
-        "produced_by": "L0-design-ux-wireframe"
+        "produced_by": "L0-ux-wireframe"
       },
       {
         "id": "artifact-hl-wf-f-014-md",
@@ -305,7 +305,7 @@
           "reason": null
         },
         "description": "Summary for HarvestLink F-01.4; rendered in examples/artifacts/wireframes-F-01.4.md.",
-        "produced_by": "L0-design-ux-wireframe"
+        "produced_by": "L0-ux-wireframe"
       }
     ],
     "execution_summary": "• Feature F-01.4 'Producer-attested allergen declarations' (Jira HL-104). Journeys from confluence:608214471 (Draft).\n• Jira: call 1 read HL-104 → 4 linked issues (HL-123, HL-124, HL-125, HL-126, Relates); call 2 read them → HL-123 T-01.4.1 design (in scope), HL-125 T-01.4.3 frontend (related), HL-124 backend and HL-126 qa ignored.\n• Drawn 3 and stubbed 0 of the 3 screens the journeys define; 1 reused reference frame(s); 5 states drawn; 0 design-system gaps; 1 open items carried or raised.\n• Design system: Generic Design System 1.0, from GitHub GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main design-system/generic; stylesheet not read: it is in the PAGE FRAME of the instructions. Templates: GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main '3. design-and-architecture/wireframes/templates' (wireframes-template.md, wireframes-tab-template.md).\n• gate_ready false (the journeys are Draft); all_drawn true.\n• Tab added: tool-L0-wireframe-tab-merger merged the F-01.4 tab into HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html; tabs F-01.1, F-01.4; F-01.1 unchanged.\n• Tab added: tool-L0-wireframe-tab-merger merged the F-01.4 tab into HarvestLink/wf-hl-design-f011-4a7c/wireframes-evaluated.html; tabs F-01.1, F-01.4; F-01.1 unchanged.\n• Tools: tool-L0-jira-linked-issue-reader (2 calls), tool-L0-confluence-reader (journeys page), tool-L0-github-reader-using-app, tool-L0-wireframe-tab-merger (1 call), tool-L0-s3-writer (wireframes-F-01.4.md). Not published; the evaluator publishes."

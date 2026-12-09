@@ -1,11 +1,11 @@
 {
   "_comment": "F-01.1, fixed_and_approved. The S3 files are the generator's DRAFTS: the product file wireframes.html with one tab (examples/artifacts/wireframes-F-01.1-generator-draft.html) and the summary (…-generator-draft.md) with the two defects found while building the wireframe agent: SCR-01.1-01's annotation strip lacks frontend task HL-113, and Section 5 omits the Card (CMP-03) that SCR-01.1-03 uses. Both are fixed; the tab changed, so the corrected tab is merged with tool-L0-wireframe-tab-merger into wireframes-evaluated.html beside the draft, the prototype of record F-01.4 builds on; the summary is published. The design and frontend task keys are embedded in Section 2 as Jira issue macros, so Confluence links the page from each task; no Jira write tool is used. The tab is taken from the generator's prototype artifact content and the summary from S3 (one S3 files reader call); no HTML, template or stylesheet is read through a tool.",
   "generator_output": {
-    "agent_id": "L0-design-ux-wireframe",
+    "agent_id": "L0-ux-wireframe",
     "workflow_execution_id": "wf-hl-design-f011-4a7c",
     "status": "success",
     "content": {
-      "items": "<the generator's items: L0-design-ux-wireframe/examples/output-01-harvestlink-F-01.1.json>",
+      "items": "<the generator's items: L0-ux-wireframe/examples/output-01-harvestlink-F-01.1.json>",
       "artifacts": [
         {
           "name": "wireframes.html",
@@ -37,7 +37,7 @@
   ],
   "rubric_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
   "rubric_branch": "main",
-  "wireframe_rubric_folder": "3. design-and-architecture/wireframes/L0-design-ux-wireframe",
+  "wireframe_rubric_folder": "3. design-and-architecture/wireframes/L0-ux-wireframe",
   "design_system_repo": "GGM-Agentic-COE/agentic-sdlc-knowledge-bases",
   "design_system_branch": "main",
   "design_system_folder": "3. design-and-architecture/design-system/generic",

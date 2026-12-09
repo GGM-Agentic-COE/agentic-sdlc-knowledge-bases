@@ -1,5 +1,5 @@
 {
-  "agent_id": "L0-design-ux-wireframe",
+  "agent_id": "L0-ux-wireframe",
   "agent_version": "1.0.0",
   "execution_id": "exec-hl-wf-f-011",
   "workflow_execution_id": "wf-hl-design-f011-4a7c",
@@ -247,7 +247,7 @@
           "sha256": "dff4f1187b6f1d34e2df3e443ca0aa6bbdc12e25fdd96fadb03ad95dfc755bae"
         },
         "description": "HarvestLink's product prototype after F-01.1's run (created with one tab); rendered in examples/artifacts/wireframes-after-F-01.1.html.",
-        "produced_by": "L0-design-ux-wireframe"
+        "produced_by": "L0-ux-wireframe"
       },
       {
         "id": "artifact-hl-wf-f-011-md",
@@ -266,7 +266,7 @@
           "reason": null
         },
         "description": "Summary for HarvestLink F-01.1; rendered in examples/artifacts/wireframes-F-01.1.md.",
-        "produced_by": "L0-design-ux-wireframe"
+        "produced_by": "L0-ux-wireframe"
       }
     ],
     "execution_summary": "• Feature F-01.1 'Facilitation-only role attestation' (Jira HL-101). Journeys from upload:user-journeys-F-01.1.md (Draft).\n• Jira: task_keys given; one tool-L0-jira-linked-issue-reader call for HL-111 and HL-113 → HL-111 T-01.1.1 design (in scope), HL-113 T-01.1.3 frontend (related); both of feature F-01.1.\n• Drawn 3 and stubbed 0 of the 3 screens the journeys define; 0 reused reference frame(s); 5 states drawn; 0 design-system gaps; 4 open items carried or raised.\n• Design system: Generic Design System 1.0, from GitHub GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main design-system/generic; stylesheet not read: it is in the PAGE FRAME of the instructions. Templates: GGM-Agentic-COE/agentic-sdlc-knowledge-bases@main '3. design-and-architecture/wireframes/templates' (wireframes-template.md, wireframes-tab-template.md).\n• gate_ready false (the journeys are Draft); all_drawn true; the sign-in method is a marked placeholder (UQ-01.1-01).\n• Prototype created: no prior prototype, so wireframes.html written with one tab (F-01.1) by tool-L0-s3-writer, from the PAGE FRAME of the instructions, at HarvestLink/wf-hl-design-f011-4a7c/wireframes.html.\n• Prototype created: no prior prototype, so wireframes.html written with one tab (F-01.1) by tool-L0-s3-writer, from the PAGE FRAME of the instructions, at HarvestLink/wf-hl-design-f011-4a7c/wireframes.html.\n• Tools: tool-L0-jira-linked-issue-reader (1 call), tool-L0-github-reader-using-app (design-system.md and the two templates), tool-L0-s3-writer (wireframes.html, wireframes-F-01.1.md). Not published; the evaluator publishes."

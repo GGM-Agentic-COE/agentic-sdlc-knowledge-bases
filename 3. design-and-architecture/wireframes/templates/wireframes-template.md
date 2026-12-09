@@ -1,5 +1,5 @@
 TEMPLATE NOTES: rules for the agent, not output. The document starts at the first # heading.
-wireframes-template.md — the Document Template for L0-design-ux-wireframe. ONE DOCUMENT PER FEATURE: the summary
+wireframes-template.md — the Document Template for L0-ux-wireframe. ONE DOCUMENT PER FEATURE: the summary
 (wireframes-<feature id>.md) of the feature’s tab in the product’s one prototype (wireframes.html, one tab per
 feature: the tab markup is in wireframes-tab-template.md in this folder, and tool-L0-wireframe-tab-merger builds the page).
 Read by the agent with the GitHub reader at every run (template_repo / template_branch / template_folder).
@@ -25,7 +25,7 @@ Per-feature rules:
   - Ids from the journeys (P-, J-, SCR-, MSG-, UQ- with their feature numbers), the PRD (FR-), the backlog (F-,
     AC-, T-) and the design system (CMP-) are copied verbatim. Ids minted here are feature-scoped:
     DSG-<feature number>-nn (design-system gaps), WA-…, WQ-…, WD-… (assumptions, open items, decisions).
-L0-design-ux-wireframe-evaluator checks this document against the layout and the prototype, then publishes both
+L0-ux-wireframe-evaluator checks this document against the layout and the prototype, then publishes both
 as <product>-wireframes-<feature id>: never rename or reorder the headings.
 END OF TEMPLATE NOTES
 
