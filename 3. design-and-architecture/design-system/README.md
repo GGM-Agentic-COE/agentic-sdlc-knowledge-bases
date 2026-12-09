@@ -21,10 +21,12 @@ A product design system keeps the DS1 to DS7 section codes and the `CMP-` ids of
 system does not cover (an icon, a mobile shell, a skeleton) becomes a `DSG-` gap in the wireframes, never improvised
 markup.
 
-Inputs for both wireframe agents:
+Not an input: both wireframe agents read design-system.md from a fixed location written in their prompts:
 
 ```
-design_system_repo:   GGM-Agentic-COE/agentic-sdlc-knowledge-bases
-design_system_branch: architecture-kb
-design_system_folder: 3. design-and-architecture/design-system/generic
+repo:   aava-skills
+branch: main
+folder: L0-ux-wireframe/design-system/generic
 ```
+
+That folder must hold only Markdown. The GitHub reader is recursive and the system guardrail blocks HTML and CSS.

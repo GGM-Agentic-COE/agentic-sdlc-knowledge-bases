@@ -1,6 +1,6 @@
 TEMPLATE NOTES: rules for the agent, not output. The document starts at the first # heading.
 user-journeys-template.md — the Document Template for L0-user-journey-mapper. ONE DOCUMENT PER FEATURE.
-Read by the agent with the GitHub reader at every run (template_repo / template_branch / template_folder).
+Read by the agent with the GitHub reader at every run, from aava-skills, main, L0-user-journey-mapper/templates.
 Everything after these notes is the document skeleton. Headings, table headers and callout titles are fixed;
 each {…} block is a fill rule the agent must follow, not text to copy. Layout follows
 solution-architecture-template.md: status line, Purpose and Scope, Document Control and Contents, numbered

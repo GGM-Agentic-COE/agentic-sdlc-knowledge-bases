@@ -2,7 +2,7 @@ TEMPLATE NOTES: rules for the agent, not output. The document starts at the firs
 wireframes-template.md — the Document Template for L0-ux-wireframe. ONE DOCUMENT PER FEATURE: the summary
 (wireframes-<feature id>.md) of the feature’s tab in the product’s one prototype (wireframes.html, one tab per
 feature: the tab markup is in wireframes-tab-template.md in this folder, and tool-L0-wireframe-tab-merger builds the page).
-Read by the agent with the GitHub reader at every run (template_repo / template_branch / template_folder).
+Read by the agent with the GitHub reader at every run, from aava-skills, main, L0-ux-wireframe/templates.
 Everything after these notes is the document skeleton. Headings, table headers and callout titles are fixed;
 each {…} block is a fill rule the agent must follow, not text to copy. Layout follows
 solution-architecture-template.md: status line, Purpose and Scope, Document Control and Contents, numbered
