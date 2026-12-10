@@ -3,7 +3,8 @@ wireframes-tab-template.md — the markup of ONE feature’s tab in the product 
 feature). Read by L0-ux-wireframe with wireframes-template.md. Every {…} is a fill rule, never text to copy.
   - The agent writes ONLY its feature’s tab: one section element, class wf-tab, id the feature id. It is sent to
     tool-L0-wireframe-tab-merger as tab_html, with tab_label "{feature id} · {feature title}", and the tool puts it in feature-id order. The page head, the
-    stylesheets and the tab bar are in the agent instructions (PAGE FRAME), used only by the first feature. The agent
+    chrome and the tab bar are in the agent instructions (PAGE FRAME) and the design-system stylesheet is
+    design-system.css, both used only by the first feature. The agent
     never writes a style rule into a tab.
   - A tab holds the screens and messages its feature’s journeys define (DRAWN, STUB, MESSAGE, MESSAGE STUB blocks).
     A screen the feature reuses gets a REUSED reference frame (id ref-{feature id}-{SCR-…}) that links to the real

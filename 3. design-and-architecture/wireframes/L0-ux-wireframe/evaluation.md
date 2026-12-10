@@ -24,7 +24,7 @@
 - [ ] With no Jira key or no design task, every screen the feature defines is drawn, and the summary says so
 
 **Design system (BLOCKING)**
-- [ ] The tab holds no style, script or raw colour; the page head, stylesheet and chrome come only from the PAGE FRAME in the instructions
+- [ ] The tab holds no style, script or raw colour; the page head and chrome come only from the PAGE FRAME in the instructions, and the design-system stylesheet is design-system.css verbatim
 - [ ] Screens use only the design system’s component classes and tokens; no raw colour value outside `:root`; no invented class or icon
 - [ ] Every need the design system does not cover is a marked `DSG-` placeholder with a row in Section 6
 

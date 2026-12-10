@@ -96,8 +96,9 @@ their summary) · **Feature** ("{feature id} {title} · {Jira key}") ·
 **Draws** ("{Product} User Journeys: {feature id} ({status as read})") ·
 **Design tasks** (the Jira keys and T- ids in scope, or "None in Jira —
 every screen the feature defines") · **Design system** (name, version) ·
-**Prototype** ("wireframes.html, tab {feature id}"; the file of record’s
-name when the evaluator saved a corrected copy) ·
+**Prototype** ("wireframes.html, tab {feature id}", then the file’s full
+URL as a link, https://{bucket}.s3.amazonaws.com/{key}; the file of
+record’s name and URL when the evaluator saved a corrected copy) ·
 **Status** (Draft, for review, and the open items that stub screens) ·
 **Lifecycle** (redrawn when this feature’s journeys or the design system
 change) · **Section owners** (UX Lead: 1–9 · Design System Owner: Section
