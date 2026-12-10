@@ -1,6 +1,6 @@
 <!--
 solution-architecture-template.md — the Document Template for L0-solution-architect.
-Read by the agent with the GitHub reader at every run (template_repo / template_branch / template_folder).
+Read by the agent with the GitHub reader at every run, from aava-skills, main, L0-solution-architect/templates (fixed in the prompt, not an input).
 Everything after this comment is the document skeleton. Headings, table headers and callout titles are fixed;
 each {…} block is a fill rule the agent must follow, not text to copy. Section keys are a contract cited by
 change briefs, HLDs, the impact assessor and conformance: never rename or renumber them.
