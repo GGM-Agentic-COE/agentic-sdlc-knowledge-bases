@@ -11,7 +11,7 @@
 **Content boundary (BLOCKING)**
 - [ ] No visual design: no colour, font, layout, component or widget name, icon name or pixel size
 - [ ] No API path, payload, data model or final UI copy beyond what a message must include
-- [ ] No business rule, option list, threshold, timing, channel, language, device or count that the PRD, the feature, the vision, the target, an earlier feature’s journeys or a KB does not state. A gap reads "To be set" / "To be decided" with a `UQ-` id
+- [ ] No business rule, option list, threshold, timing, channel, language, device or count that the PRD, the feature, an earlier feature’s journeys or a KB does not state. A gap reads "To be set" / "To be decided" with a `UQ-` id
 - [ ] Source ids (FR-, F-, AC-, EP-, NSM-, CON-, RISK-, OR-) are verbatim; minted ids are feature-scoped and carry THIS feature’s number (`P-01.4-01`, `J-01.4-01.S1`, `SCR-01.4-01`, `UQ-01.4-01`)
 - [ ] No persona has a human name, age, photo description or backstory
 
@@ -41,7 +41,7 @@
 - [ ] Every defined persona is Stated by a named source or Assumed with an open item
 - [ ] Every context field of a defined persona is sourced or "Not stated", covered by one User Research open item; reused personas keep their defining feature’s context
 - [ ] Every channel is named by a source, carried by a reused screen, or "To be decided" with an open item
-- [ ] Every emotion score below 3 names a pain point traced to the PRD, the vision or the feature
+- [ ] Every emotion score below 3 names a pain point traced to the PRD or the feature
 - [ ] Every screen’s Release is the later of its FRs’ MVP flags and its channel’s own release
 - [ ] Every "To be set" / "To be decided" cites an open item defined here, or in the feature that defines the reused touchpoint
 

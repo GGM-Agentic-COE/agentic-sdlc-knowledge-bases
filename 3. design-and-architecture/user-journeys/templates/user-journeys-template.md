@@ -71,7 +71,7 @@ design**; **Client architecture**; **Business rules the PRD leaves open**
 > minted here (P-, J-, SCR-, MSG-, UQ-, AS- with this feature’s number),
 > that ids with another feature’s number are defined in that feature’s
 > document, and that FR- ids refer to the PRD, F- and AC- ids to the
-> feature backlog{, RISK-/OR- ids to the PRD’s or vision’s risks}.}
+> feature backlog{, RISK-/OR- ids to the PRD’s risks}.}
 
 ---
 
@@ -87,8 +87,7 @@ id}) · **Document type** (UX design: one feature’s journeys and screens) ·
 {parent epic id}") · **Requirements** (the FR ids the feature implements,
 and the Rn ids they were resolved from: "FR-004 (R4)") · **Based on**
 ("{Product} PRD ({status as read})", "Jira {key}", else "feature backlog",
-then, each only when read: "vision statement", "target architecture
-({version})", "user-context reference") · **Earlier features read** (the
+then, only when read: "user-context reference") · **Earlier features read** (the
 feature ids whose journeys were read for reuse, e.g. "F-01.1", or "None —
 first feature mapped" when none) · **Status** (Draft, for review, and what
 blocks wireframes and approval, by `UQ-…`) · **Lifecycle** (written for
@@ -340,7 +339,7 @@ feature."}
 ### Risks
 | Key | Risk | Affects | How the journeys respond |
 | --- | --- | --- | --- |
-{One row per PRD, vision or feature critical risk (RISK-, OR- ids, copied
+{One row per PRD or feature critical risk (RISK-, OR- ids, copied
 verbatim) that changes what a user of THIS feature sees or does. Never
 mint a risk. "None." when none applies.}
 

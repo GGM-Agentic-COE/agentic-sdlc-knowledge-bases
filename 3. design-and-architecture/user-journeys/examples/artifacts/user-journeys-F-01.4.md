@@ -34,7 +34,7 @@
 
 > **READING THIS DOCUMENT**
 >
-> **Section 2** gives the personas · **Section 3** lists the journey and how it connects · **Section 4** walks it step by step · **Section 5** is the feature's screen inventory · **Section 6** shows how its requirement reaches a user · **Section 7** gives the risks, assumptions and open items · **Section 8** sums up what the journey means for design and delivery · **Appendix A** is the glossary. Keys minted here: `J-01.4-`, `SCR-01.4-`, `UQ-01.4-`. Ids numbered `01.1` are defined in the `F-01.1` journeys. `FR-` ids refer to the HarvestLink PRD, `F-` and `AC-` ids to the feature backlog, `OR-` ids to the vision's open risks.
+> **Section 2** gives the personas · **Section 3** lists the journey and how it connects · **Section 4** walks it step by step · **Section 5** is the feature's screen inventory · **Section 6** shows how its requirement reaches a user · **Section 7** gives the risks, assumptions and open items · **Section 8** sums up what the journey means for design and delivery · **Appendix A** is the glossary. Keys minted here: `J-01.4-`, `SCR-01.4-`, `UQ-01.4-`. Ids numbered `01.1` are defined in the `F-01.1` journeys. `FR-` ids refer to the HarvestLink PRD, `F-` and `AC-` ids to the feature backlog, `OR-` ids to the PRD's risks.
 
 ---
 
@@ -48,7 +48,7 @@
 | **Document type** | UX design: one feature's journeys and screens |
 | **Feature** | F-01.4 Producer-attested allergen declarations · HL-104 · epic EP-01 |
 | **Requirements** | FR-004 (R4) |
-| **Based on** | HarvestLink PRD (draft, no approval recorded); feature F-01.4 in Jira (HL-104); vision statement; target architecture (4.2), experience components only |
+| **Based on** | HarvestLink PRD (draft, no approval recorded); feature F-01.4 in Jira (HL-104) |
 | **Earlier features read** | F-01.1 |
 | **Status** | Draft, for review. Approval is blocked by `UQ-01.4-01` |
 | **Lifecycle** | Written for this feature; re-run when the feature, its requirements or a reused screen changes; versioned by git |
@@ -323,4 +323,4 @@ None.
 | **EU FIC Reg. 1169/2011** | The EU food information to consumers regulation, the allergen labelling baseline |
 | **MVP** | The pilot release, the only release this PRD scopes |
 | **Natasha's Law** | The UK allergen labelling law named in the PRD's compliance baseline |
-| **Producer web app** | The producers' web application (the target architecture's producer-spa) |
+| **Producer web app** | The producers' web application |

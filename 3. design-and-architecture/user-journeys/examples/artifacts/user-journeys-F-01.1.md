@@ -34,7 +34,7 @@
 
 > **READING THIS DOCUMENT**
 >
-> **Section 2** gives the personas and their context of use · **Section 3** lists the journeys and how they connect · **Section 4** walks each journey step by step · **Section 5** is the feature's screen inventory · **Section 6** shows how its requirement reaches a user · **Section 7** gives the risks, assumptions and open items · **Section 8** sums up what the journeys mean for design and delivery · **Appendix A** is the glossary. Keys minted here: `P-01.1-`, `J-01.1-`, `SCR-01.1-`, `UQ-01.1-`, `AS-01.1-`. `FR-` ids refer to the HarvestLink PRD, `F-` and `AC-` ids to the feature backlog, `OR-` ids to the vision's open risks.
+> **Section 2** gives the personas and their context of use · **Section 3** lists the journeys and how they connect · **Section 4** walks each journey step by step · **Section 5** is the feature's screen inventory · **Section 6** shows how its requirement reaches a user · **Section 7** gives the risks, assumptions and open items · **Section 8** sums up what the journeys mean for design and delivery · **Appendix A** is the glossary. Keys minted here: `P-01.1-`, `J-01.1-`, `SCR-01.1-`, `UQ-01.1-`, `AS-01.1-`. `FR-` ids refer to the HarvestLink PRD, `F-` and `AC-` ids to the feature backlog, `OR-` ids to the PRD's risks.
 
 ---
 
@@ -48,7 +48,7 @@
 | **Document type** | UX design: one feature's journeys and screens |
 | **Feature** | F-01.1 Facilitation-only role attestation · HL-101 · epic EP-01 |
 | **Requirements** | FR-001 (R1) |
-| **Based on** | HarvestLink PRD (draft, no approval recorded); feature F-01.1 in Jira (HL-101); vision statement; target architecture (4.2), experience components only |
+| **Based on** | HarvestLink PRD (draft, no approval recorded); feature F-01.1 in Jira (HL-101) |
 | **Earlier features read** | None — first feature mapped |
 | **Status** | Draft, for review. Approval is blocked by `UQ-01.1-01`–`UQ-01.1-04`; no screen is blocked for wireframes |
 | **Lifecycle** | Written for this feature; re-run when the feature, its requirements or a reused screen changes; versioned by git |
@@ -86,8 +86,8 @@
 
 | Persona | Role | Goals | Pain points | Basis |
 |---|---|---|---|---|
-| **`P-01.1-01` Producer** | Independent UK food producer, the Food Business Operator for its own trades | Win foodservice contracts; attest its role once and move on | No in-house compliance team; loses contracts despite quality | **Stated** — `FR-001`; vision Target Users |
-| **`P-01.1-02` Distributor** | Distributor moving producers' goods, the Food Business Operator for its own trades | Attest its role and start working with producers | Same compliance gap as producers | **Stated** — `FR-001`; vision Target Users |
+| **`P-01.1-01` Producer** | Independent UK food producer, the Food Business Operator for its own trades | Win foodservice contracts; attest its role once and move on | No in-house compliance team; loses contracts despite quality | **Stated** — `FR-001` |
+| **`P-01.1-02` Distributor** | Distributor moving producers' goods, the Food Business Operator for its own trades | Attest its role and start working with producers | Same compliance gap as producers | **Stated** — `FR-001` |
 
 ### Context of use
 
@@ -385,5 +385,5 @@ Acceptance criteria were not available for this feature.
 | **Emotion scale** | 1 Frustrated · 2 Concerned · 3 Neutral · 4 Confident · 5 Relieved or delighted |
 | **FBO** | Food Business Operator; producers and distributors hold this status, HarvestLink never does |
 | **MVP** | The pilot release, the only release this PRD scopes |
-| **Producer web app** | The producers' web application (the target architecture's producer-spa) |
+| **Producer web app** | The producers' web application |
 | **Role attestation** | A producer's or distributor's explicit statement that they, not HarvestLink, hold FBO status |
