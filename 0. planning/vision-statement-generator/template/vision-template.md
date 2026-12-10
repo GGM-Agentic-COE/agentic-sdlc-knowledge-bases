@@ -103,7 +103,7 @@
 
 ### Product principles
 
-- **{short imperative}.** {one sentence ending with its key: (`CON-NN`), (`OR-NN`) or (idea brief)}
+- **{short imperative}.** {one sentence ending with the key it rests on: a CON key, an OR key, or the words idea brief, in brackets}
 {3-6, each restating a position a later section takes}
 
 ### Feasibility position
@@ -201,7 +201,7 @@
 
 *Deliberate boundaries*
 
-- {a boundary the brief states or regulatory-feasibility.md relies on, e.g. "Operating X, unless `OR-NN` decides otherwise"}
+- {a boundary the brief states or regulatory-feasibility.md relies on, for example: Operating X, unless the open risk named by its OR key decides otherwise}
 
 ---
 

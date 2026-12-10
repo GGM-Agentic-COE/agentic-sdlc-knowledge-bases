@@ -8,7 +8,7 @@
 - [ ] Where a regime binds at sub-national as well as national level (licensing, labour, workplace safety, weights and measures, local trading permissions), that layer is a constraint or an open_item — not silently folded into the national answer
 - [ ] Every Amber/Red constraint has a non-null mitigation OR requires_legal_review: true — schema-enforced, must not be bypassed
 - [ ] overall_status.rationale references the specific constraint(s) driving the verdict, not a vague summary
-- [ ] Every applicable category in the index KB page's `#coverage-categories` (read from Confluence) is either a constraint or a categories_not_applicable entry — a silently absent category is a coverage failure, not a shorter output. That KB section is the single source for both the sweep and its audit; neither agent keeps its own copy
+- [ ] Every applicable category in the attached index KB's `#coverage-categories` is either a constraint or a categories_not_applicable entry — a silently absent category is a coverage failure, not a shorter output. That KB section is the single source for both the sweep and its audit; neither agent keeps its own copy
 - [ ] IDs sequential (CON-01...; OI-01...; VC-01, VC-02), no gaps or duplicates
 - [ ] **BLOCKER:** no Red constraint present in reasoning/analysis is missing from the final constraints list — cross-check against KB coverage
 - [ ] **BLOCKER — Viability derivation:** weighted_score equals (regulatory_posture × 0.60) + (idea_clarity × 0.40) to one decimal; every qualifying cap appears in caps_applied; final_score is the LOWEST of weighted_score and every cap; recommendation agrees with final_score against the threshold of 7
