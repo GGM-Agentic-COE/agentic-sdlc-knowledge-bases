@@ -1,12 +1,11 @@
-# Evaluation — L0-solution-architect
+# Evaluation — L0-solution-architecture-generator
 
 > **Self-check and evaluator rubric.** The real gates are human: the Solution
 > Architect signs Sections 2–7 and 9–12, and the Platform Lead signs
 > Section 8 and the Cycle 0 exit proof. The prompt's Reflection block runs
-> these gates before delivery, and L0-solution-architect-evaluator
+> these gates before delivery, and L0-solution-architecture-generator-evaluator
 > re-runs them independently. `gr-L0-architecture-conformance` later checks
 > Section 10 and "Constraints honoured" mechanically, but it is not built.
-> The reference rendering is `examples/artifacts/solution-architecture.md`.
 
 ## Quality Gates
 
@@ -67,7 +66,7 @@
 | Evaluator | >= | Checks |
 |-----------|---|--------|
 | Faithfulness | 0.90 | Every entity, edge, demand, constraint and budget matches the target verbatim |
-| Hallucination | <= 0.10 | No technology, region, number, module name or lifecycle status that neither EA11, the target nor the PRD supports |
+| Hallucination | <= 0.10 | No technology, region, number, module name or lifecycle status that neither EA11 nor the target supports |
 | Consistency | 0.90 | DAT-1 agrees with DAT-3; INT-1 agrees with INT-2 and INT-3; PLT-6 agrees with Section 10; the technology view, PLT-1 and Section 12 name the same decisions |
 | Relevance | 0.85 | The impact assessor can answer "do we have this?" from PLT-6 alone; HLD and API-spec agents can start from APL-2, DAT-1 and INT-1 without re-deriving |
 | Reasoning quality | 0.80 | Each rejected alternative names the budget, lifecycle or estate rule it lost on |
