@@ -15,7 +15,7 @@ No evaluation knowledge base is attached. This file is the only source of dimens
 
 - `product-name`: the workflow input. The brief must use it verbatim as `product_name`, and the blob folder starts with it.
 - `idea-note`: the workflow input, typed text. An uploaded file is optional; when given, its text is part of the idea note. Together they are the original input, the only evidence a brief item may rest on.
-- `idea-brief.json`: read from Azure Blob Storage at `<product-name>/wf-<run-id>/idea-brief.json`, the folder L0-idea-intake reports in `content.document_reference.folder`.
+- `idea-brief.json`: read from blob storage at `<product-name>/wf-<run-id>/idea-brief.json`, the folder L0-idea-intake reports in `content.document_reference.folder`.
 - `generator_output`: the L0-idea-intake agent output in the request, holding `workflow_execution_id`, `document_reference` and `execution_summary`.
 
 ---
@@ -94,9 +94,8 @@ No template placeholder text in angle brackets may remain in any value.
 
 ### 12. Execution reporting
 In the agent output, not the file:
-- `document_reference.provider` is `azure_blob`. A `bucket` field or an `amazon_s3` provider is a defect.
-- `folder` is `<product-name>/wf-<run-id>`, `file_name` is `idea-brief.json`, and `key` is folder plus file name.
-- `container` and `blob_storage_url` come from the writer reply, or are null.
+- `document_reference.folder` is `<product-name>/wf-<run-id>`, `file_name` is `idea-brief.json`, and `key` is folder plus file name.
+- `store` and `url` come from the writer reply, or are null; `workflow_id` equals `workflow_execution_id`.
 - `workflow_execution_id` is `wf-` plus the run id from the `/app/<run-id>/` path.
 - `execution_summary` counts match the file, it names the idea note source (typed text, uploaded file, or both), the template read, the run id and the jurisdiction basis, and it reports only tools that ran.
 
